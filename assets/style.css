@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Manrope", sans-serif;
+}
+
+p {
+    font-family: "Book Antiqua", Palatino, "Palatino Linotype", serif;
+}
+
+:root{
+    --primary-color: #aceef9;
+    --secondary-color: #0A0F1C;
+    --accent-color: #6C63FF;
+    --bg-color:#243a6e;
+    --text-white: #FFFFFF;
+    --text-light: #D1D5DB;
+    --text-dark: #111827;
+
+    --overlay-color: rgba(0,0,0,0.5);
+
+    --border-color: rgba(255,255,255,0.2);
+}
+
