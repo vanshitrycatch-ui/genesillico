@@ -1,0 +1,119 @@
+
+// section 5
+document.addEventListener("DOMContentLoaded", () => {
+
+    const section5 = document.querySelector(".section5");
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (!entry.isIntersecting) return;
+
+            document.querySelectorAll(".section5-fill").forEach(bar => {
+
+                const width = bar.dataset.width;
+
+                bar.style.width = width + "%";
+            });
+
+            document.querySelectorAll(".section5-count").forEach(counter => {
+
+                const target = +counter.dataset.target;
+
+                let current = 0;
+
+                const increment = target / 60;
+
+                const timer = setInterval(() => {
+
+                    current += increment;
+
+                    if (current >= target) {
+
+                        counter.textContent = target + "%";
+                        clearInterval(timer);
+
+                    } else {
+
+                        counter.textContent = Math.floor(current) + "%";
+
+                    }
+
+                }, 20);
+
+            });
+
+            observer.unobserve(section5);
+
+        });
+
+    }, {
+        threshold: 0.5
+    });
+
+    observer.observe(section5);
+
+});
+
+
+window.addEventListener("DOMContentLoaded", () => {
+
+    const statsGrid = document.querySelector(".statsGrid");
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (!entry.isIntersecting) return;
+
+            document.querySelectorAll(".statCounter").forEach(counter => {
+
+                const target = Number(counter.dataset.target);
+                const suffix = counter.dataset.suffix || "";
+
+                let current = 0;
+                const increment = target / 80;
+
+                const updateCounter = () => {
+
+                    current += increment;
+
+                    if (current < target) {
+
+                        counter.textContent =
+                            Math.floor(current) + suffix;
+
+                        requestAnimationFrame(updateCounter);
+
+                    } else {
+
+                        counter.textContent =
+                            target + suffix;
+                    }
+                };
+
+                updateCounter();
+
+            });
+
+            observer.unobserve(statsGrid);
+
+        });
+
+    }, {
+        threshold: 0.8
+    });
+
+    observer.observe(statsGrid);
+
+});
+
+// section 3 js
+const particles = document.querySelectorAll(".homeSection3Particle");
+
+particles.forEach((particle, index) => {
+
+    particle.style.animationDelay = `${index * 0.3}s`;
+
+});
