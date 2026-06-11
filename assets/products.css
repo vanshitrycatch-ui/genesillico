@@ -981,7 +981,7 @@ h6 {
    SECTION 5
 ========================== */
 
-.section5 {
+.cta {
     position: relative;
     overflow: hidden;
     padding: var(--section-pad);
@@ -993,7 +993,7 @@ h6 {
 
 /* Glow Effect */
 
-.section5::before {
+.cta::before {
 
     content: "";
 
@@ -1212,9 +1212,19 @@ h6 {
 
 .section2_tabs {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 12px;
     margin-bottom: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-bottom: 10px;
+    /* Space for scrollbar if visible/needed */
+}
+
+.section2_tabs::-webkit-scrollbar {
+    display: none;
 }
 
 .section2_tab {
@@ -1231,6 +1241,8 @@ h6 {
     font-weight: 600;
     transition: .25s;
     font-family: "Manrope", sans-serif;
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .section2_tab:hover {
@@ -1315,9 +1327,26 @@ h6 {
     top: 0;
     left: 0;
     width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding-right: 15px;
     opacity: 0;
     visibility: hidden;
-    /* Removed max-height/overflow to prevent clipping content */
+    scrollbar-width: thin;
+}
+
+/* Custom scrollbar for better aesthetics */
+.section2_panel::-webkit-scrollbar {
+    width: 4px;
+}
+
+.section2_panel::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.section2_panel::-webkit-scrollbar-thumb {
+    background: rgba(7, 29, 70, 0.1);
+    border-radius: 10px;
 }
 
 .section2_panel_active {
@@ -1631,6 +1660,8 @@ h6 {
         top: 0;
         left: 0;
         width: 100%;
+        height: auto !important;
+        overflow: visible !important;
         opacity: 0;
         visibility: hidden;
     }
@@ -1703,7 +1734,9 @@ h6 {
 
     .section2_tabs {
         gap: 8px;
-        justify-content: center;
+        justify-content: flex-start;
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     .section2_tab {
