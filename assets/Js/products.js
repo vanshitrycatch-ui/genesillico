@@ -174,29 +174,31 @@ function initCardInteractions() {
 }
 
 /* ── Navigation Actions ───────────────────────────── */
+window.switchTab = function (index) {
+    if (window.innerWidth > 800 && scrollTrack) {
+        const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
+        if (st) {
+            const label = `tab-${index}`;
+            const targetScroll = st.labelToScroll(label);
+            gsap.to(window, {
+                scrollTo: targetScroll,
+                duration: 0.8,
+                ease: "power3.inOut",
+                overwrite: true
+            });
+        }
+    } else {
+        // Mobile behavior: direct toggle
+        tabs.forEach(t => t.classList.remove('section2_tab_active'));
+        panels.forEach(p => p.classList.remove('section2_panel_active'));
+        tabs[index].classList.add('section2_tab_active');
+        if (panels[index]) panels[index].classList.add('section2_panel_active');
+    }
+}
+
 function initNavigation() {
     tabs.forEach((tab, index) => {
-        tab.addEventListener('click', () => {
-            if (window.innerWidth > 800 && scrollTrack) {
-                const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
-                if (st) {
-                    const label = `tab-${index}`;
-                    const targetScroll = st.labelToScroll(label);
-                    gsap.to(window, {
-                        scrollTo: targetScroll,
-                        duration: 0.8,
-                        ease: "power3.inOut",
-                        overwrite: true
-                    });
-                }
-            } else {
-                // Mobile behavior: direct toggle
-                tabs.forEach(t => t.classList.remove('section2_tab_active'));
-                panels.forEach(p => p.classList.remove('section2_panel_active'));
-                tab.classList.add('section2_tab_active');
-                if (panels[index]) panels[index].classList.add('section2_panel_active');
-            }
-        });
+        tab.addEventListener('click', () => switchTab(index));
     });
 
     // Keyboard navigation
@@ -208,11 +210,11 @@ function initNavigation() {
         if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
             e.preventDefault();
             const next = Math.min(currentTabIndex + 1, tabs.length - 1);
-            tabs[next]?.click();
+            switchTab(next);
         } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
             e.preventDefault();
             const prev = Math.max(currentTabIndex - 1, 0);
-            tabs[prev]?.click();
+            switchTab(prev);
         }
     });
 }
