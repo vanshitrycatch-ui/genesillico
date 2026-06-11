@@ -71,7 +71,7 @@
         inset 0 0 20px rgba(83, 208, 165, 0.03);
 
     color: #b8f6ff;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 300;
     font-family: "Manrope", sans-serif;
     letter-spacing: .3px;
@@ -935,7 +935,7 @@ section 2 css start============
     align-items: stretch;
 }
 
-.section4-card {
+.section4_card {
     height: 300px;
     padding: 24px;
     border-radius: 28px;
@@ -959,31 +959,21 @@ section 2 css start============
     transition: .35s;
 }
 
-.section4-card h3 {
+.section4_card h3 {
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 10px;
     font-family: "Manrope", sans-serif;
 }
 
-.section4-card p {
+.section4_card p {
     font-size: 15px;
     line-height: 1.5;
     color: #334155;
     max-width: 240px;
 }
 
-/* ==========================
-   CARD HOVER
-========================== */
 
-.section4-card:hover {
-    transform: translateY(-6px);
-}
-
-.section4-card:hover .card-icon {
-    transform: scale(1.1);
-}
 
 /* ==========================
    PRODUCT CARD COLORS
