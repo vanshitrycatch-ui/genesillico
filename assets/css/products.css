@@ -273,6 +273,7 @@ h6 {
     /* Masks out the inner body so only the outer padded rim (the border) remains visible */
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask-composite: exclude;
 
     pointer-events: none;
@@ -448,6 +449,7 @@ h6 {
     /* Mask out the center fill area to form a clean line circle */
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask-composite: exclude;
 
     pointer-events: none;
@@ -1173,10 +1175,9 @@ h6 {
 ────────────────────────────────────────────────────────────────────────── */
 @media screen and (min-width: 801px) {
     .section2_sticky_inner {
-        padding: 70px 0 60px;
+        padding: 50px 0 20px;
+        /* Reduced from 70px 0 60px */
         background: #fff;
-        /* background remains while pinned by GSAP */
-        /* padding-top: 70px ensures tabs clear the ~60px fixed header when pinned */
     }
 }
 
@@ -1324,8 +1325,9 @@ h6 {
 /* Container for absolute panels */
 .section2_panels {
     position: relative;
-    height: 80vh;
-    /* Fixed height to reserve space for absolute children */
+    height: 600px;
+    /* Switched from 70vh to fixed 600px to tighten up the layout */
+    min-height: 500px;
 }
 
 /* Panel — absolute to allow overlapping cross-fades */
@@ -1365,8 +1367,8 @@ h6 {
     display: flex;
     gap: 60px;
     align-items: flex-start;
-    /* Align to top to ensure images are visible when text is long */
-    padding-bottom: 40px;
+    padding-bottom: 10px;
+    /* Reduced further to eliminate bottom space */
     will-change: transform;
 }
 
@@ -1423,7 +1425,8 @@ h6 {
 }
 
 .section2_panel_title_accent {
-    /* display: block; */
+    color: inherit;
+    /* Refilled to avoid empty ruleset warning */
 }
 
 .section2_accent_casebook {
@@ -1756,5 +1759,75 @@ h6 {
         gap: 15px;
 
         flex-direction: column;
+    }
+}
+
+/* ==========================
+   SECTION 2 — CLICK-ONLY VERSION
+   Desktop only (> 1024px). Hidden on tablet & phone.
+========================== */
+
+/* Hide on tablet and phone */
+.section2_clickonly {
+    display: none;
+}
+
+/* Show only on desktop (above 1024px) */
+@media screen and (min-width: 1025px) {
+    .section2_clickonly {
+        display: block;
+        padding: 70px 0 60px;
+        background: #f9fbfd;
+        border-top: 1px solid #e8edf4;
+    }
+
+    /* Inner wrapper shares same styling as sticky inner but is NOT sticky */
+    .section2_clickonly_inner {
+        padding: 0;
+        /* override: no sticky padding needed */
+    }
+
+    /* Panels container — auto height, no fixed viewport height */
+    .section2_clickonly .section2_panels {
+        height: auto;
+        position: relative;
+        min-height: 520px;
+    }
+
+    /* All panels hidden by default */
+    .section2_clickonly .section2_panel {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0;
+        visibility: hidden;
+        overflow: visible;
+        padding-right: 0;
+        transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    /* Active panel is visible and in flow */
+    .section2_clickonly .section2_panel.section2_panel_active {
+        position: relative;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Panel inner: horizontal layout on desktop */
+    .section2_clickonly .section2_panel_inner {
+        flex-direction: row;
+        gap: 60px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .section2_clickonly .section2_left {
+        flex: 0 0 41%;
+    }
+
+    .section2_clickonly .section2_right {
+        flex: 0 0 57%;
     }
 }

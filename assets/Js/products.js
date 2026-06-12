@@ -7,9 +7,11 @@ gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 /* ── DOM Selectors ────────────────────────────────── */
 const scrollTrack = document.querySelector('.section2_scroll_track');
-const tabs = document.querySelectorAll('.section2_tab');
-const panels = document.querySelectorAll('.section2_panel');
+// Narrow selectors to only target the scroll-driven version
+const scrollTabs = document.querySelectorAll('.section2_scroll_track .section2_tab');
+const scrollPanels = document.querySelectorAll('.section2_scroll_track .section2_panel');
 let currentTabIndex = 0;
+let isProgrammaticScrolling = false;
 
 /* ── GSAP ScrollTrigger Setup (Section 2 Tabs) ────── */
 function initScrollTabs() {
@@ -24,68 +26,60 @@ function initScrollTabs() {
         scrollTrigger: {
             trigger: scrollTrack,
             start: "top top",
-            end: () => {
-                let totalOverflow = 0;
-                panels.forEach(p => {
-                    const inner = p.querySelector('.section2_panel_inner');
-                    const overflow = Math.max(0, inner.offsetHeight - p.offsetHeight);
-                    totalOverflow += (overflow / window.innerHeight) * 100;
-                });
-                return `+=${200 + totalOverflow}%`;
-            },
+            end: () => `+=${scrollPanels.length * 85}%`, // Reduced from 100% to tighten scroll distance
             pin: ".section2_sticky_inner",
-            scrub: 0.5,
+            scrub: 0.3, // Snappier response
             anticipatePin: 1,
             invalidateOnRefresh: true
         }
     });
 
-    panels.forEach((panel, i) => {
+    scrollPanels.forEach((panel, i) => {
         const inner = panel.querySelector('.section2_panel_inner');
         const label = `tab-${i}`;
 
-        tl.addLabel(label);
-
-        // UI Update hook
-        tl.add(() => {
-            activateTabState(i);
-        }, "+=0");
-
-        // Overlapping Cross-fade
+        // Panel Fade-In (overlaps with previous fade-out)
         tl.to(panel, {
             autoAlpha: 1,
-            duration: 0.25,
-            ease: "none"
+            duration: 0.35,
+            ease: "power2.inOut"
+        }, i === 0 ? 0 : "-=0.2");
+
+        // UI Update + Label (Placed AFTER fade-in for visibility)
+        tl.addLabel(label);
+        tl.add(() => {
+            if (!isProgrammaticScrolling) {
+                activateTabState(i);
+            }
         }, label);
 
-        // Internal Content Scroll
+        // Internal Content Scroll (sticky duration)
         const getOverflow = () => Math.max(0, inner.offsetHeight - panel.offsetHeight);
-        tl.to(inner, {
-            y: () => -getOverflow(),
-            duration: () => {
-                const ov = getOverflow();
-                return ov > 0 ? (ov / 1000) + 0.3 : 0.05;
-            },
-            ease: "none"
-        });
+        if (getOverflow() > 0) {
+            tl.to(inner, {
+                y: () => -getOverflow(),
+                duration: () => (getOverflow() / 1000) + 0.4,
+                ease: "none"
+            });
+        }
 
-        // Retention Pause
-        tl.to({}, { duration: 0.1 });
+        // Retention Pause — keeps content visible
+        tl.to({}, { duration: 0.2 });
 
         // Fade out unless it's the last panel
-        if (i < panels.length - 1) {
+        if (i < scrollPanels.length - 1) {
             tl.to(panel, {
                 autoAlpha: 0,
-                duration: 0.25,
-                ease: "none"
+                duration: 0.3,
+                ease: "power2.inOut"
             });
         }
     });
 
     function activateTabState(index) {
         currentTabIndex = index;
-        tabs.forEach(t => t.classList.remove('section2_tab_active'));
-        if (tabs[index]) tabs[index].classList.add('section2_tab_active');
+        scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
+        if (scrollTabs[index]) scrollTabs[index].classList.add('section2_tab_active');
     }
 }
 
@@ -180,24 +174,89 @@ window.switchTab = function (index) {
         if (st) {
             const label = `tab-${index}`;
             const targetScroll = st.labelToScroll(label);
+
+            isProgrammaticScrolling = true;
+
+            // Immediately update tab state for feel of "directness"
+            scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
+            scrollTabs[index].classList.add('section2_tab_active');
+
             gsap.to(window, {
-                scrollTo: targetScroll,
-                duration: 0.8,
-                ease: "power3.inOut",
-                overwrite: true
+                scrollTo: { y: targetScroll, autoKill: false },
+                duration: 0.8, // Slightly faster for responsiveness
+                ease: "expo.inOut",
+                overwrite: "auto",
+                onUpdate: () => {
+                    // Critical: Update ScrollTrigger to force the timeline to sync 
+                    // this removes the "white screen" delay
+                    st.update();
+                },
+                onComplete: () => {
+                    isProgrammaticScrolling = false;
+                    currentTabIndex = index;
+                    // Ensure final state is correct
+                    ScrollTrigger.refresh();
+                }
             });
         }
     } else {
         // Mobile behavior: direct toggle
-        tabs.forEach(t => t.classList.remove('section2_tab_active'));
-        panels.forEach(p => p.classList.remove('section2_panel_active'));
-        tabs[index].classList.add('section2_tab_active');
-        if (panels[index]) panels[index].classList.add('section2_panel_active');
+        scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
+        scrollPanels.forEach(p => p.classList.remove('section2_panel_active'));
+        scrollTabs[index].classList.add('section2_tab_active');
+        if (scrollPanels[index]) scrollPanels[index].classList.add('section2_panel_active');
     }
 }
 
+/* ── Click-Only Version Smooth Toggle ──────────────── */
+window.switchTabClickOnly = function (index) {
+    const clickOnlyContainer = document.querySelector('.section2_clickonly');
+    if (!clickOnlyContainer) return;
+
+    const coTabs = clickOnlyContainer.querySelectorAll('.section2_tab');
+    const coPanels = clickOnlyContainer.querySelectorAll('.section2_panel');
+
+    // Update Tab UI
+    coTabs.forEach(t => t.classList.remove('section2_tab_active'));
+    coTabs[index].classList.add('section2_tab_active');
+
+    // Smooth Panel Transition
+    const currentPanel = clickOnlyContainer.querySelector('.section2_panel_active');
+    const targetPanel = coPanels[index];
+
+    if (currentPanel === targetPanel) return;
+
+    // Use GSAP for smooth cross-fade
+    const tl = gsap.timeline();
+
+    if (currentPanel) {
+        tl.to(currentPanel, {
+            opacity: 0,
+            duration: 0.3,
+            ease: "power2.inOut",
+            onComplete: () => {
+                currentPanel.classList.remove('section2_panel_active');
+                gsap.set(currentPanel, { visibility: "hidden" });
+            }
+        });
+    }
+
+    tl.fromTo(targetPanel,
+        { opacity: 0, visibility: "visible" },
+        {
+            opacity: 1,
+            duration: 0.4,
+            ease: "power2.out",
+            onStart: () => {
+                targetPanel.classList.add('section2_panel_active');
+            }
+        },
+        "-=0.1"
+    );
+}
+
 function initNavigation() {
-    tabs.forEach((tab, index) => {
+    scrollTabs.forEach((tab, index) => {
         tab.addEventListener('click', () => switchTab(index));
     });
 
@@ -209,7 +268,7 @@ function initNavigation() {
 
         if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
             e.preventDefault();
-            const next = Math.min(currentTabIndex + 1, tabs.length - 1);
+            const next = Math.min(currentTabIndex + 1, scrollTabs.length - 1);
             switchTab(next);
         } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
             e.preventDefault();
