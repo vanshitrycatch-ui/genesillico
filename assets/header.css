@@ -15,12 +15,23 @@ body {
 /* --- Header Global Structural Layout --- */
 .gs_header {
     width: 100%;
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     z-index: 1000;
+
     padding: 30px 0;
-    /* Elegant vertical positioning padding spacing */
+
+    background: transparent;
+    transition: all 0.4s ease;
+}
+
+.gs_header.scrolled {
+    background: rgba(13, 43, 87, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
 .gs_nav_container {

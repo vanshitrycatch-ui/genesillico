@@ -1,3 +1,17 @@
+// Header
+
+window.addEventListener("scroll", () => {
+
+    const header = document.querySelector(".gs_header");
+
+    if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+    } else {
+        header.classList.remove("scrolled");
+    }
+
+});
+
 
 // section 5
 document.addEventListener("DOMContentLoaded", () => {
