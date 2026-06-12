@@ -95,6 +95,13 @@ body {
     opacity: 1;
 }
 
+.gs_nav_link.active {
+    opacity: 1;
+    color: #00d4a8;
+    /* Highlight with brand accent color */
+    font-weight: 700;
+}
+
 /* Hide Structural Controller Toggles from Main Desktop layouts */
 .gs_menu_checkbox,
 .gs_hamburger_btn,
