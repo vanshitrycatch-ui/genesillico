@@ -1,15 +1,49 @@
 // Header
 
 window.addEventListener("scroll", () => {
-
     const header = document.querySelector(".gs_header");
-
     if (window.scrollY > 50) {
         header.classList.add("scrolled");
     } else {
         header.classList.remove("scrolled");
     }
+});
 
+document.addEventListener("DOMContentLoaded", () => {
+    // Current Page Highlighting logic
+    const currentPath = window.location.pathname;
+    const navLinks = document.querySelectorAll('.gs_nav_link');
+
+    // Get current filename (default to index.html if empty)
+    let currentFile = currentPath.split('/').pop();
+    if (!currentFile || currentFile === '') currentFile = 'index.html';
+
+    navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href === '#') return;
+
+        // Compare filenames
+        if (currentFile === href || (currentFile === 'index.html' && href === '/')) {
+            link.classList.add('active');
+        }
+    });
+
+    // On-scroll reveal animation logic
+    const revealElements = document.querySelectorAll(".gs-reveal");
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("gs-reveal-active");
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+    });
+
+    revealElements.forEach(el => {
+        revealObserver.observe(el);
+    });
 });
 
 
