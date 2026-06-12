@@ -1,120 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GENSILICO</title>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="assets/styleHome.css">
-    <link rel="stylesheet" href="assets/header.css">
-    <link rel="stylesheet" href="assets/footer.css">
-    <link rel="stylesheet" href="assets/products.css">
-    <script src="home.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/styleHome.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/products.css" />
+    <script src="./assets/js/home.js"></script>
     <style>
-        /* On-scroll reveal animations */
-        .gs-reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-            visibility: hidden;
-        }
+      /* On-scroll reveal animations */
+      .gs-reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.8s ease-out,
+          transform 0.8s ease-out;
+        visibility: hidden;
+      }
 
-        .gs-reveal.gs-reveal-active {
-            opacity: 1;
-            transform: translateY(0);
-            visibility: visible;
-        }
+      .gs-reveal.gs-reveal-active {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+      }
 
-        /* Stagger delays for children if needed (optional) */
-        .gs-reveal-stagger>* {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
+      /* Stagger delays for children if needed (optional) */
+      .gs-reveal-stagger > * {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.6s ease-out,
+          transform 0.6s ease-out;
+      }
 
-        .gs-reveal.gs-reveal-active.gs-reveal-stagger>* {
-            opacity: 1;
-            transform: translateY(0);
-        }
+      .gs-reveal.gs-reveal-active.gs-reveal-stagger > * {
+        opacity: 1;
+        transform: translateY(0);
+      }
 
-        /* Add delay classes if needed */
-        .delay-1 {
-            transition-delay: 0.1s;
-        }
+      /* Add delay classes if needed */
+      .delay-1 {
+        transition-delay: 0.1s;
+      }
 
-        .delay-2 {
-            transition-delay: 0.2s;
-        }
+      .delay-2 {
+        transition-delay: 0.2s;
+      }
 
-        .delay-3 {
-            transition-delay: 0.3s;
-        }
+      .delay-3 {
+        transition-delay: 0.3s;
+      }
     </style>
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="gs_header">
-        <div class="gs_nav_container">
-            <a href="index.html" class="gs_logo">
-                <img src="assets/images/GS-LOGO-White Text.svg" alt="">
-            </a>
+      <div class="gs_nav_container">
+        <a href="index.html" class="gs_logo">
+          <img src="assets/images/GS-LOGO-White Text.svg" alt="" />
+        </a>
 
-            <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox">
+        <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox" />
 
-            <nav class="gs_nav_menu">
-                <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
-                <ul class="gs_nav_list">
-                    <li><a href="index.html" class="gs_nav_link">HOME</a></li>
-                    <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
-                    <li><a href="#" class="gs_nav_link">PLATFORM</a></li>
-                    <li><a href="#" class="gs_nav_link">SCIENCE</a></li>
-                    <li><a href="#" class="gs_nav_link">ABOUT</a></li>
-                    <li><a href="#" class="gs_nav_link">RESOURCES</a></li>
-                </ul>
-            </nav>
+        <nav class="gs_nav_menu">
+          <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
+          <ul class="gs_nav_list">
+            <li><a href="index.html" class="gs_nav_link">HOME</a></li>
+            <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
+            <li><a href="#" class="gs_nav_link">PLATFORM</a></li>
+            <li><a href="#" class="gs_nav_link">SCIENCE</a></li>
+            <li><a href="#" class="gs_nav_link">ABOUT</a></li>
+            <li><a href="#" class="gs_nav_link">RESOURCES</a></li>
+          </ul>
+        </nav>
 
-            <label for="gs_menu_toggle" class="gs_hamburger_btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+        <label for="gs_menu_toggle" class="gs_hamburger_btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-            <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
-        </div>
+        <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
+      </div>
     </header>
     <!-- hero section start -->
     <section class="hero">
-        <video autoplay muted loop playsinline id="heroBgVideo">
-            <source src="assets/video/homeheroBgv2.mp4" type="video/mp4">
+      <video autoplay muted loop playsinline id="heroBgVideo">
+        <source src="assets/video/homeheroBgv2.mp4" type="video/mp4" />
+      </video>
 
-        </video>
-
-        <div class="bgOverlay"></div>
-        <div class="heroContent gs-reveal">
-            <div class="hero-tag">
-                <span class="tagDot"></span>
-                CANCER THERAPY SIMULATION BEFORE A SINGLE DOSE
-            </div>
-            <h1>The world’s first cancer
-                Digital Twin <span> designed
-                    for the point of care</span></h1>
-
-            <p>The new superpower for oncologists and hospitals. A molecular replica of each
-                patient’s tumor simulating how it responds, resists, and evolves. Every therapy
-                is ranked and the twin informs the clinical decision before a single dose is given. </p>
-
-            <div class="hero-buttons">
-                <button class="demo-btn">
-                    REQUEST A DEMO
-                </button>
-
-                <button class="access-btn">
-                    REGISTER FOR CANCERAI ACCESS
-                </button>
-            </div>
+      <div class="bgOverlay"></div>
+      <div class="heroContent gs-reveal">
+        <div class="hero-tag">
+          <span class="tagDot"></span>
+          CANCER THERAPY SIMULATION BEFORE A SINGLE DOSE
         </div>
+        <h1>
+          The world’s first cancer Digital Twin
+          <span> designed for the point of care</span>
+        </h1>
+
+        <p>
+          The new superpower for oncologists and hospitals. A molecular replica
+          of each patient’s tumor simulating how it responds, resists, and
+          evolves. Every therapy is ranked and the twin informs the clinical
+          decision before a single dose is given.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="demo-btn">REQUEST A DEMO</button>
+
+          <button class="access-btn">REGISTER FOR CANCERAI ACCESS</button>
+        </div>
+      </div>
     </section>
 
     <!-- hero section end  -->
@@ -122,48 +127,42 @@
     <!-- section 2nd start -->
 
     <section class="homeSection2">
+      <p class="section2-tag gs-reveal">THE CHALLENGE IN TODAY'S WORLD</p>
 
-        <p class="section2-tag gs-reveal">
-            THE CHALLENGE IN TODAY'S WORLD
-        </p>
+      <h2 class="section2-title gs-reveal">
+        Tests give data. Guidelines give rules.
+        <span>Neither tells you what works for this patient.</span>
+      </h2>
 
-        <h2 class="section2-title gs-reveal">
-            Tests give data. Guidelines give rules.
-            <span>Neither tells you what works for this patient.</span>
-        </h2>
-
-        <div class="statsGrid gs-reveal">
-
-            <div class="stat-card cardOne-blue">
-                <h3 class="statCounter" data-target="30" data-suffix="%">0%</h3>
-                <h4>FIRST THERAPY FAILURE</h4>
-                <p>Nearly 1 in 3 patients endure an ineffective first therapy.</p>
-            </div>
-
-            <div class="stat-card cardSecond-purple">
-                <h3 class="statCounter" data-target="90" data-suffix="%">0%</h3>
-                <h4>RESISTANCE-LINKED DEATHS</h4>
-                <p>Most cancer deaths trace back to drug resistance.</p>
-            </div>
-
-            <div class="stat-card cardThird-green">
-                <h3 class="statCounter" data-target="400" data-suffix="k+">0</h3>
-                <h4>NEW PAPERS PER YEAR</h4>
-                <p>No oncologist can keep pace with the literature.</p>
-            </div>
-
-            <div class="stat-card cardFourth-cyan">
-                <h3 class="statCounter" data-target="30" data-suffix="k+">0</h3>
-                <h4>CANCER TEST TYPES</h4>
-                <p>Each generates data. None tells you what to do with it.</p>
-            </div>
-
+      <div class="statsGrid gs-reveal">
+        <div class="stat-card cardOne-blue">
+          <h3 class="statCounter" data-target="30" data-suffix="%">0%</h3>
+          <h4>FIRST THERAPY FAILURE</h4>
+          <p>Nearly 1 in 3 patients endure an ineffective first therapy.</p>
         </div>
 
-        <div class="section2-bottom">
-            Continuous Cancer Care Intelligence now becomes essential.
+        <div class="stat-card cardSecond-purple">
+          <h3 class="statCounter" data-target="90" data-suffix="%">0%</h3>
+          <h4>RESISTANCE-LINKED DEATHS</h4>
+          <p>Most cancer deaths trace back to drug resistance.</p>
         </div>
 
+        <div class="stat-card cardThird-green">
+          <h3 class="statCounter" data-target="400" data-suffix="k+">0</h3>
+          <h4>NEW PAPERS PER YEAR</h4>
+          <p>No oncologist can keep pace with the literature.</p>
+        </div>
+
+        <div class="stat-card cardFourth-cyan">
+          <h3 class="statCounter" data-target="30" data-suffix="k+">0</h3>
+          <h4>CANCER TEST TYPES</h4>
+          <p>Each generates data. None tells you what to do with it.</p>
+        </div>
+      </div>
+
+      <div class="section2-bottom">
+        Continuous Cancer Care Intelligence now becomes essential.
+      </div>
     </section>
 
     <!-- section 2nd end -->
@@ -171,610 +170,576 @@
     <!-- ============================= SECTION 3 START ============================= -->
 
     <section class="homeSection3">
+      <div class="homeSection3Container">
+        <!-- LEFT -->
 
-        <div class="homeSection3Container">
+        <div class="homeSection3Content gs-reveal">
+          <h2 class="homeSection3Heading">
+            Simulate before you treat.
+            <span>Decide with certainty.</span>
+          </h2>
 
-            <!-- LEFT -->
+          <p class="homeSection3Text">
+            The GeneSilico Digital Twin is a continuously updated,
+            patient-specific model of the tumor. Every option is simulated
+            before a decision is made and recalibrates the moment new data
+            arrives.
+          </p>
 
-            <div class="homeSection3Content gs-reveal">
-
-                <h2 class="homeSection3Heading">
-                    Simulate before you treat.
-                    <span>Decide with certainty.</span>
-                </h2>
-
-                <p class="homeSection3Text">
-                    The GeneSilico Digital Twin is a continuously updated,
-                    patient-specific model of the tumor. Every option is
-                    simulated before a decision is made and recalibrates
-                    the moment new data arrives.
-                </p>
-
-                <div class="homeSection3Pills">
-
-                    <div class="homeSection3Pill pillCyan">
-                        EVERY REGIMEN<br>
-                        SIMULATED IN PARALLEL
-                    </div>
-
-                    <div class="homeSection3Pill pillBlue">
-                        RESISTANCE & TOXICITY<br>
-                        MODELED UP FRONT
-                    </div>
-
-                    <div class="homeSection3Pill pillPurple">
-                        RECALIBRATES CONTINUOUSLY<br>
-                        FROM LIVE DATA
-                    </div>
-
-                </div>
-
-                <button class="homeSection3Btn">
-
-                    SEE THE DIGITAL TWIN
-
-                    <span class="star star1">✦</span>
-                    <span class="star star2">✦</span>
-                    <span class="star star3">✦</span>
-                    <span class="star star4">✦</span>
-                    <span class="star star5">✦</span>
-                    <span class="star star6">✦</span>
-
-                </button>
-
+          <div class="homeSection3Pills">
+            <div class="homeSection3Pill pillCyan">
+              EVERY REGIMEN<br />
+              SIMULATED IN PARALLEL
             </div>
 
-            <!-- RIGHT -->
-
-            <div class="homeSection3Visual gs-reveal">
-
-                <div class="homeSection3Twin">
-
-                    <!-- OUTER DOTTED RING -->
-                    <div class="homeSection3OuterRing"></div>
-
-                    <!-- SOLID RING -->
-                    <div class="homeSection3MiddleRing"></div>
-
-                    <!-- CURVED TEXT -->
-
-                    <div class="homeSection3TextArcs">
-
-                        <svg viewBox="0 0 500 500">
-
-                            <defs>
-
-                                <!-- TOP -->
-                                <path id="arcTop" d="M 35 250
-                   A 220 220 0 0 1 465 250" />
-
-                                <!-- RIGHT -->
-                                <path id="arcRight" d="M 250 35
-                   A 220 220 0 0 1 250 465" />
-
-                                <!-- BOTTOM -->
-                                <path id="arcBottom" d="M 465 250
-                   A 220 220 0 0 1 35 250" />
-
-                                <!-- LEFT -->
-                                <path id="arcLeft" d="M 250 465
-                   A 220 220 0 0 1 250 35" />
-
-                            </defs>
-
-                            <text class="arcText">
-                                <textPath href="#arcTop" startOffset="50%" text-anchor="middle">
-                                    CAUSAL
-                                </textPath>
-                            </text>
-
-                            <text class="arcText">
-                                <textPath href="#arcRight" startOffset="50%" text-anchor="middle">
-                                    PERSONALIZED
-                                </textPath>
-                            </text>
-
-                            <text class="arcText">
-                                <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">
-                                    MULTI-OMICS
-                                </textPath>
-                            </text>
-
-                            <text class="arcText">
-                                <textPath href="#arcLeft" startOffset="50%" text-anchor="middle">
-                                    MULTI-MODAL
-                                </textPath>
-                            </text>
-
-                        </svg>
-
-                    </div>
-
-                    <!-- CROSS LINES -->
-
-                    <div class="homeSection3Line vertical"></div>
-                    <div class="homeSection3Line horizontal"></div>
-
-                    <div class="homeSection3Diagonal diag1"></div>
-                    <div class="homeSection3Diagonal diag2"></div>
-
-                    <!-- NODES -->
-
-                    <span class="homeSection3Node node1"></span>
-                    <span class="homeSection3Node node2"></span>
-                    <span class="homeSection3Node node3"></span>
-                    <span class="homeSection3Node node4"></span>
-
-                    <!-- CENTER -->
-
-                    <div class="homeSection3Circle">
-
-                        <img src="assets/images/digitalTwin.png" alt="Digital Twin" class="homeSection3Body">
-
-                        <span class="homeSection3Particle p1"></span>
-                        <span class="homeSection3Particle p2"></span>
-                        <span class="homeSection3Particle p3"></span>
-                        <span class="homeSection3Particle p4"></span>
-                        <span class="homeSection3Particle p5"></span>
-                        <span class="homeSection3Particle p6"></span>
-
-                    </div>
-
-                </div>
-
+            <div class="homeSection3Pill pillBlue">
+              RESISTANCE & TOXICITY<br />
+              MODELED UP FRONT
             </div>
 
+            <div class="homeSection3Pill pillPurple">
+              RECALIBRATES CONTINUOUSLY<br />
+              FROM LIVE DATA
+            </div>
+          </div>
+
+          <button class="homeSection3Btn">
+            SEE THE DIGITAL TWIN
+
+            <span class="star star1">✦</span>
+            <span class="star star2">✦</span>
+            <span class="star star3">✦</span>
+            <span class="star star4">✦</span>
+            <span class="star star5">✦</span>
+            <span class="star star6">✦</span>
+          </button>
         </div>
 
+        <!-- RIGHT -->
+
+        <div class="homeSection3Visual gs-reveal">
+          <div class="homeSection3Twin">
+            <!-- OUTER DOTTED RING -->
+            <div class="homeSection3OuterRing"></div>
+
+            <!-- SOLID RING -->
+            <div class="homeSection3MiddleRing"></div>
+
+            <!-- CURVED TEXT -->
+
+            <div class="homeSection3TextArcs">
+              <svg viewBox="0 0 500 500">
+                <defs>
+                  <!-- TOP -->
+                  <path
+                    id="arcTop"
+                    d="M 35 250
+                   A 220 220 0 0 1 465 250"
+                  />
+
+                  <!-- RIGHT -->
+                  <path
+                    id="arcRight"
+                    d="M 250 35
+                   A 220 220 0 0 1 250 465"
+                  />
+
+                  <!-- BOTTOM -->
+                  <path
+                    id="arcBottom"
+                    d="M 465 250
+                   A 220 220 0 0 1 35 250"
+                  />
+
+                  <!-- LEFT -->
+                  <path
+                    id="arcLeft"
+                    d="M 250 465
+                   A 220 220 0 0 1 250 35"
+                  />
+                </defs>
+
+                <text class="arcText">
+                  <textPath
+                    href="#arcTop"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    CAUSAL
+                  </textPath>
+                </text>
+
+                <text class="arcText">
+                  <textPath
+                    href="#arcRight"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    PERSONALIZED
+                  </textPath>
+                </text>
+
+                <text class="arcText">
+                  <textPath
+                    href="#arcBottom"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    MULTI-OMICS
+                  </textPath>
+                </text>
+
+                <text class="arcText">
+                  <textPath
+                    href="#arcLeft"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    MULTI-MODAL
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+
+            <!-- CROSS LINES -->
+
+            <div class="homeSection3Line vertical"></div>
+            <div class="homeSection3Line horizontal"></div>
+
+            <div class="homeSection3Diagonal diag1"></div>
+            <div class="homeSection3Diagonal diag2"></div>
+
+            <!-- NODES -->
+
+            <span class="homeSection3Node node1"></span>
+            <span class="homeSection3Node node2"></span>
+            <span class="homeSection3Node node3"></span>
+            <span class="homeSection3Node node4"></span>
+
+            <!-- CENTER -->
+
+            <div class="homeSection3Circle">
+              <img
+                src="assets/images/digitalTwin.png"
+                alt="Digital Twin"
+                class="homeSection3Body"
+              />
+
+              <span class="homeSection3Particle p1"></span>
+              <span class="homeSection3Particle p2"></span>
+              <span class="homeSection3Particle p3"></span>
+              <span class="homeSection3Particle p4"></span>
+              <span class="homeSection3Particle p5"></span>
+              <span class="homeSection3Particle p6"></span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ============================= SECTION 3 END ============================= -->
     <!-- section 4 start -->
     <section class="homeSection4">
+      <div class="section4-header gs-reveal">
+        <h2>
+          The gSage Suite.
+          <span>Navigating Cancer Care together.</span>
+        </h2>
 
-        <div class="section4-header gs-reveal">
+        <p>
+          Four integrated products built for every touchpoint in the cancer care
+          journey from the oncologist's console to the patient's hand.
+        </p>
+      </div>
 
-            <h2>
-                The gSage Suite.
-                <span>Navigating Cancer Care together.</span>
-            </h2>
+      <div class="section4-grid gs-reveal">
+        <!-- Card 1 -->
+        <div class="section4_card prodGreen">
+          <img
+            src="assets/icons/Casebook.svg"
+            alt="Casebook"
+            class="card-icon"
+          />
 
-            <p>
-                Four integrated products built for every touchpoint in the cancer care journey
-                from the oncologist's console to the patient's hand.
-            </p>
+          <h3>Casebook</h3>
 
+          <p>
+            AI-native clinical EHR. Six specialized agents. Any test ingested.
+          </p>
         </div>
 
-        <div class="section4-grid gs-reveal">
+        <!-- Card 2 -->
+        <div class="section4_card prodPurple">
+          <img
+            src="assets/icons/MyCasebook.svg"
+            alt="MyCasebook"
+            class="card-icon"
+          />
 
-            <!-- Card 1 -->
-            <div class="section4_card prodGreen">
+          <h3>MyCasebook</h3>
 
-                <img src="assets/icons/Casebook.svg" alt="Casebook" class="card-icon">
-
-                <h3>Casebook</h3>
-
-                <p>
-                    AI-native clinical EHR. Six specialized agents.
-                    Any test ingested.
-                </p>
-
-            </div>
-
-            <!-- Card 2 -->
-            <div class="section4_card prodPurple">
-
-                <img src="assets/icons/MyCasebook.svg" alt="MyCasebook" class="card-icon">
-
-                <h3>MyCasebook</h3>
-
-                <p>
-                    The patient's AI co-pilot. Genomic data in plain language.
-                    Always current, always in hand.
-                </p>
-
-            </div>
-
-            <!-- Card 3 -->
-            <div class="section4_card prodBlue">
-
-                <img src="assets/icons/DigitalTwin.svg" alt="Digital Twin" class="card-icon">
-
-                <h3>Digital Twin</h3>
-
-                <p>
-                    The world's first molecular therapy simulation.
-                    Every treatment ranked before a single dose is given.
-                </p>
-
-            </div>
-
-            <!-- Card 4 -->
-            <div class="section4_card prodCyan">
-
-                <img src="assets/icons/Precision.svg" alt="Deep Precision NGS" class="card-icon">
-
-                <h3>Deep Precision NGS™</h3>
-
-                <p>
-                    Proprietary cancer sequencing panels.
-                    1500× depth. The strongest Digital Twin input.
-                </p>
-
-            </div>
-
+          <p>
+            The patient's AI co-pilot. Genomic data in plain language. Always
+            current, always in hand.
+          </p>
         </div>
 
-        <div class="platform-banner gs-reveal">
+        <!-- Card 3 -->
+        <div class="section4_card prodBlue">
+          <img
+            src="assets/icons/DigitalTwin.svg"
+            alt="Digital Twin"
+            class="card-icon"
+          />
 
-            <div class="banner-content">
+          <h3>Digital Twin</h3>
 
-                <span>POWERED BY</span>
-
-                <h3>The gSage CancerAI Platform</h3>
-
-                <div class="platform-content">
-                    <span>
-                        One secure, governed platform:
-                    </span>
-
-                    <ul class="platform-list">
-                        <li>Data Flywheel</li>
-                        <li>CancerAI</li>
-                        <li>Digital Twin</li>
-                        <li>AI Trust Stack</li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <button class="explore-btn">
-                EXPLORE THE PLATFORM
-            </button>
-
+          <p>
+            The world's first molecular therapy simulation. Every treatment
+            ranked before a single dose is given.
+          </p>
         </div>
 
+        <!-- Card 4 -->
+        <div class="section4_card prodCyan">
+          <img
+            src="assets/icons/Precision.svg"
+            alt="Deep Precision NGS"
+            class="card-icon"
+          />
+
+          <h3>Deep Precision NGS™</h3>
+
+          <p>
+            Proprietary cancer sequencing panels. 1500× depth. The strongest
+            Digital Twin input.
+          </p>
+        </div>
+      </div>
+
+      <div class="platform-banner gs-reveal">
+        <div class="banner-content">
+          <span>POWERED BY</span>
+
+          <h3>The gSage CancerAI Platform</h3>
+
+          <div class="platform-content">
+            <span> One secure, governed platform: </span>
+
+            <ul class="platform-list">
+              <li>Data Flywheel</li>
+              <li>CancerAI</li>
+              <li>Digital Twin</li>
+              <li>AI Trust Stack</li>
+            </ul>
+          </div>
+        </div>
+
+        <button class="explore-btn">EXPLORE THE PLATFORM</button>
+      </div>
     </section>
     <!-- section 4 end -->
 
     <!-- section 5 start  -->
 
-
     <section class="section5">
+      <div class="section5-header gs-reveal">
+        <span class="section5-tag"> BENEFITS OF THERAPEUTIC INTELLIGENCE </span>
 
-        <div class="section5-header gs-reveal">
-
-            <span class="section5-tag">
-                BENEFITS OF THERAPEUTIC INTELLIGENCE
-            </span>
-
-            <h2 class="section5-heading">
-                <span class="section5-dark">gSage</span>
-                helps anticipate challenges,
-                navigate decisions,
-                and stay prepared.
-            </h2>
-
-        </div>
-        <div class="section5-content gs-reveal">
-            <div class="section5-left">
-
-                <div class="section5-benefits">
-
-                    <div class="section5-benefit">
-                        <h3>Reducing Failed Therapies</h3>
-                        <p>Predict response before the first dose — not after three cycles.</p>
-                    </div>
-
-                    <div class="section5-benefit">
-                        <h3>Anticipating Resistance Earlier</h3>
-                        <p>Molecular signals caught weeks before imaging confirms failure.</p>
-                    </div>
-
-                    <div class="section5-benefit">
-                        <h3>Minimizing Toxicities</h3>
-                        <p>Pharmacogenomic flags surface risk before it reaches the patient.</p>
-                    </div>
-
-                    <div class="section5-benefit">
-                        <h3>Improving Treatment Sequencing</h3>
-                        <p>Next-line options modeled now, ready the moment they're needed.</p>
-                    </div>
-
-                    <div class="section5-benefit">
-                        <h3>Navigating Complexity</h3>
-                        <p>The evidence that matters for this patient, synthesized in seconds.</p>
-                    </div>
-
-                </div>
-
+        <h2 class="section5-heading">
+          <span class="section5-dark">gSage</span>
+          helps anticipate challenges, navigate decisions, and stay prepared.
+        </h2>
+      </div>
+      <div class="section5-content gs-reveal">
+        <div class="section5-left">
+          <div class="section5-benefits">
+            <div class="section5-benefit">
+              <h3>Reducing Failed Therapies</h3>
+              <p>
+                Predict response before the first dose — not after three cycles.
+              </p>
             </div>
 
-            <div class="section5-right">
-
-                <div class="section5-card">
-
-                    <div class="section5-card-top">
-                        <div>
-                            <h4>Predicted therapy response</h4>
-                            <span>Ranked by Digital Twin simulation</span>
-                        </div>
-
-                        <p>Patient #4471</p>
-                    </div>
-
-                    <!-- Regimen A -->
-                    <div class="section5-regimen">
-
-                        <div class="section5-row">
-                            <h5>Regimen A</h5>
-                            <span class="section5-count" data-target="88">0%</span>
-                        </div>
-
-                        <div class="section5-progress">
-                            <div class="section5-fill section5-green" data-width="88"></div>
-                        </div>
-
-                    </div>
-
-                    <!-- Regimen B -->
-                    <div class="section5-regimen">
-
-                        <div class="section5-row">
-                            <h5>Regimen B</h5>
-                            <span class="section5-count" data-target="64">0%</span>
-                        </div>
-
-                        <div class="section5-progress">
-                            <div class="section5-fill section5-blue" data-width="64"></div>
-                        </div>
-
-                    </div>
-
-                    <!-- Regimen C -->
-                    <div class="section5-regimen">
-
-                        <div class="section5-row">
-                            <h5>Regimen C</h5>
-                            <span class="section5-count" data-target="31">0%</span>
-                        </div>
-
-                        <div class="section5-progress">
-                            <div class="section5-fill section5-pink" data-width="31"></div>
-                        </div>
-
-                    </div>
-
-                    <p class="section5-warning">
-                        ● Resistance signal flagged — deprioritized
-                    </p>
-
-                    <div class="section5-footer">
-                        <span>Evidence-linked · auditable</span>
-                        <a href="#">View reasoning →</a>
-                    </div>
-
-                </div>
-
+            <div class="section5-benefit">
+              <h3>Anticipating Resistance Earlier</h3>
+              <p>
+                Molecular signals caught weeks before imaging confirms failure.
+              </p>
             </div>
+
+            <div class="section5-benefit">
+              <h3>Minimizing Toxicities</h3>
+              <p>
+                Pharmacogenomic flags surface risk before it reaches the
+                patient.
+              </p>
+            </div>
+
+            <div class="section5-benefit">
+              <h3>Improving Treatment Sequencing</h3>
+              <p>
+                Next-line options modeled now, ready the moment they're needed.
+              </p>
+            </div>
+
+            <div class="section5-benefit">
+              <h3>Navigating Complexity</h3>
+              <p>
+                The evidence that matters for this patient, synthesized in
+                seconds.
+              </p>
+            </div>
+          </div>
         </div>
 
+        <div class="section5-right">
+          <div class="section5-card">
+            <div class="section5-card-top">
+              <div>
+                <h4>Predicted therapy response</h4>
+                <span>Ranked by Digital Twin simulation</span>
+              </div>
 
+              <p>Patient #4471</p>
+            </div>
 
+            <!-- Regimen A -->
+            <div class="section5-regimen">
+              <div class="section5-row">
+                <h5>Regimen A</h5>
+                <span class="section5-count" data-target="88">0%</span>
+              </div>
+
+              <div class="section5-progress">
+                <div class="section5-fill section5-green" data-width="88"></div>
+              </div>
+            </div>
+
+            <!-- Regimen B -->
+            <div class="section5-regimen">
+              <div class="section5-row">
+                <h5>Regimen B</h5>
+                <span class="section5-count" data-target="64">0%</span>
+              </div>
+
+              <div class="section5-progress">
+                <div class="section5-fill section5-blue" data-width="64"></div>
+              </div>
+            </div>
+
+            <!-- Regimen C -->
+            <div class="section5-regimen">
+              <div class="section5-row">
+                <h5>Regimen C</h5>
+                <span class="section5-count" data-target="31">0%</span>
+              </div>
+
+              <div class="section5-progress">
+                <div class="section5-fill section5-pink" data-width="31"></div>
+              </div>
+            </div>
+
+            <p class="section5-warning">
+              ● Resistance signal flagged — deprioritized
+            </p>
+
+            <div class="section5-footer">
+              <span>Evidence-linked · auditable</span>
+              <a href="#">View reasoning →</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
     <!-- section 5 end -->
-
 
     <!-- ============================= section 6 start ================================ -->
 
     <section class="section6">
+      <div class="section6-header gs-reveal">
+        <span>WHAT ONCOLOGISTS SAY</span>
+      </div>
 
-        <div class="section6-header gs-reveal">
-            <span>WHAT ONCOLOGISTS SAY</span>
+      <div class="section6-grid gs-reveal">
+        <!-- Card 1 -->
+        <div class="section6-card">
+          <p class="section6-quote">
+            For the first time, I walked into tumor board with every data source
+            synthesized and ranked — not just a stack of reports. Casebook
+            changed how I prepare for the hardest cases.
+          </p>
+
+          <div class="section6-divider"></div>
+
+          <div class="section6-profile">
+            <div class="section6-avatar avatar-blue"></div>
+
+            <div>
+              <h4>[Oncologist Name]</h4>
+              <span>Senior Oncologist</span>
+              <p>HCG Hospitals</p>
+            </div>
+          </div>
         </div>
 
-        <div class="section6-grid gs-reveal">
+        <!-- Card 2 -->
 
-            <!-- Card 1 -->
-            <div class="section6-card">
+        <div class="section6-card">
+          <p class="section6-quote">
+            We caught KRAS amplification seven weeks before the patient's next
+            scheduled imaging. That's seven weeks of response we recovered. This
+            is what precision oncology is supposed to look like.
+          </p>
 
-                <p class="section6-quote">
-                    For the first time, I walked into tumor board with every data source synthesized and ranked — not
-                    just a stack of reports. Casebook changed how I prepare for the hardest cases.
+          <div class="section6-divider"></div>
 
-                </p>
+          <div class="section6-profile">
+            <div class="section6-avatar avatar-cyan"></div>
 
-                <div class="section6-divider"></div>
-
-                <div class="section6-profile">
-
-                    <div class="section6-avatar avatar-blue"></div>
-
-                    <div>
-                        <h4>[Oncologist Name]</h4>
-                        <span>Senior Oncologist</span>
-                        <p>HCG Hospitals</p>
-                    </div>
-
-                </div>
-
+            <div>
+              <h4>[Oncologist Name]</h4>
+              <span>Oncologist</span>
+              <p>Apollo Cancer Centres</p>
             </div>
-
-            <!-- Card 2 -->
-
-            <div class="section6-card">
-
-                <p class="section6-quote">
-                    We caught KRAS amplification seven weeks before the patient's next scheduled imaging. That's seven
-                    weeks of response we recovered. This is what precision oncology is supposed to look like.
-
-                </p>
-
-                <div class="section6-divider"></div>
-
-                <div class="section6-profile">
-
-                    <div class="section6-avatar avatar-cyan"></div>
-
-                    <div>
-                        <h4>[Oncologist Name]</h4>
-                        <span>Oncologist</span>
-                        <p>Apollo Cancer Centres</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Card 3 -->
-
-            <div class="section6-card">
-
-                <p class="section6-quote">
-                    My patients with MyCasebook ask better questions, understand their treatment plan, and feel more in
-                    control. The continuity between my Casebook and their app is something I didn't know I needed until
-                    I had it.
-                </p>
-
-                <div class="section6-divider"></div>
-
-                <div class="section6-profile">
-
-                    <div class="section6-avatar avatar-purple"></div>
-
-                    <div>
-                        <h4>[Oncologist Name]</h4>
-                        <span>Senior Oncologist</span>
-                        <p>HCG Hospitals</p>
-                    </div>
-
-                </div>
-
-            </div>
-
+          </div>
         </div>
 
+        <!-- Card 3 -->
+
+        <div class="section6-card">
+          <p class="section6-quote">
+            My patients with MyCasebook ask better questions, understand their
+            treatment plan, and feel more in control. The continuity between my
+            Casebook and their app is something I didn't know I needed until I
+            had it.
+          </p>
+
+          <div class="section6-divider"></div>
+
+          <div class="section6-profile">
+            <div class="section6-avatar avatar-purple"></div>
+
+            <div>
+              <h4>[Oncologist Name]</h4>
+              <span>Senior Oncologist</span>
+              <p>HCG Hospitals</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
     <!-- ============================= section 6 end ================================ -->
     <section class="cta">
+      <div class="section5_container gs-reveal">
+        <div class="section5_content">
+          <h2 class="section5_title">
+            Join us in the fight <br />
+            <span style="color: #baf4ff">against cancer</span>
+          </h2>
 
-        <div class="section5_container gs-reveal">
+          <p class="section5_description">
+            Live with hundreads of oncologist. Ready for your institution.
+          </p>
 
-            <div class="section5_content">
+          <div class="section5_buttons">
+            <a href="#" class="section5_btn_primary"> REQUEST A DEMO </a>
 
-                <h2 class="section5_title">
-                    Join us in the fight <br>
-                    <span style="color: #baf4ff;">against cancer</span>
-                </h2>
-
-                <p class="section5_description">
-                    Live with hundreads of oncologist. Ready for your institution.
-                </p>
-
-                <div class="section5_buttons">
-
-                    <a href="#" class="section5_btn_primary">
-                        REQUEST A DEMO
-                    </a>
-
-                    <a href="#" class="section5_btn_secondary">
-                        REGISTER FOR CANCERAI ACCES
-                    </a>
-
-                </div>
-
-            </div>
-
+            <a href="#" class="section5_btn_secondary">
+              REGISTER FOR CANCERAI ACCES
+            </a>
+          </div>
         </div>
-
+      </div>
     </section>
     <!--  -->
     <footer class="gs_footer">
-        <div class="gs_footer_container">
+      <div class="gs_footer_container">
+        <div class="gs_footer_top">
+          <div class="gs_footer_brand">
+            <img src="assets/images/GS-LOGO-White Text.svg" alt="" />
+            <p class="gs_footer_tagline">
+              Cancer Therapy Simulation Before a Single Dose.
+            </p>
 
-            <div class="gs_footer_top">
+            <div class="gs_footer_socials">
+              <a href="#" class="social_icon" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social_icon" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social_icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social_icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
 
-                <div class="gs_footer_brand">
-                    <img src="assets/images/GS-LOGO-White Text.svg" alt="">
-                    <p class="gs_footer_tagline">Cancer Therapy Simulation Before a Single Dose.</p>
-
-                    <div class="gs_footer_socials">
-                        <a href="#" class="social_icon" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                            </svg>
-                        </a>
-                        <a href="#" class="social_icon" aria-label="X (Twitter)">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                            </svg>
-                        </a>
-                        <a href="#" class="social_icon" aria-label="Facebook">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
-                            </svg>
-                        </a>
-                        <a href="#" class="social_icon" aria-label="Instagram">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="gs_footer_links_grid">
-
-                    <div class="gs_footer_col">
-                        <h4 class="col_title">PLATFORM</h4>
-                        <ul class="col_list">
-                            <li><a href="#">Digital Twin</a></li>
-                            <li><a href="#">Casebook</a></li>
-                            <li><a href="#">MyCasebook</a></li>
-                            <li><a href="#">Deep Precision NGS</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="gs_footer_col">
-                        <h4 class="col_title">COMPANY</h4>
-                        <ul class="col_list">
-                            <li><a href="#">Platform</a></li>
-                            <li><a href="#">Science</a></li>
-                            <li><a href="#">About</a></li>
-                            <li><a href="#">Resources</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="gs_footer_col">
-                        <h4 class="col_title">CONTACT</h4>
-                        <ul class="col_list">
-                            <li><a href="mailto:contact@genesilico.ai" class="contact_email">contact@genesilico.ai</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                </div>
-
+          <div class="gs_footer_links_grid">
+            <div class="gs_footer_col">
+              <h4 class="col_title">PLATFORM</h4>
+              <ul class="col_list">
+                <li><a href="#">Digital Twin</a></li>
+                <li><a href="#">Casebook</a></li>
+                <li><a href="#">MyCasebook</a></li>
+                <li><a href="#">Deep Precision NGS</a></li>
+              </ul>
             </div>
 
-            <div class="gs_footer_bottom">
-                <p class="copyright_text">© 2026 GeneSilico. All rights Reserved.</p>
-                <div class="legal_links">
-                    <a href="#">Terms</a>
-                    <span class="separator">·</span>
-                    <a href="#">Privacy</a>
-                    <span class="separator">·</span>
-                    <a href="#">DPA</a>
-                </div>
+            <div class="gs_footer_col">
+              <h4 class="col_title">COMPANY</h4>
+              <ul class="col_list">
+                <li><a href="#">Platform</a></li>
+                <li><a href="#">Science</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Resources</a></li>
+              </ul>
             </div>
 
+            <div class="gs_footer_col">
+              <h4 class="col_title">CONTACT</h4>
+              <ul class="col_list">
+                <li>
+                  <a href="mailto:contact@genesilico.ai" class="contact_email"
+                    >contact@genesilico.ai</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
+
+        <div class="gs_footer_bottom">
+          <p class="copyright_text">© 2026 GeneSilico. All rights Reserved.</p>
+          <div class="legal_links">
+            <a href="#">Terms</a>
+            <span class="separator">·</span>
+            <a href="#">Privacy</a>
+            <span class="separator">·</span>
+            <a href="#">DPA</a>
+          </div>
+        </div>
+      </div>
     </footer>
     <script src="./assets/Js/products.js"></script>
-</body>
-
+  </body>
 </html>
