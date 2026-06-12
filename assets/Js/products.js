@@ -13,7 +13,7 @@ let currentTabIndex = 0;
 
 /* ── GSAP ScrollTrigger Setup (Section 2 Tabs) ────── */
 function initScrollTabs() {
-    if (window.innerWidth <= 800 || !scrollTrack) return;
+    if (window.innerWidth <= 1024 || !scrollTrack) return;
 
     // Clear existing triggers to prevent conflicts on resize
     ScrollTrigger.getAll().forEach(st => {
@@ -175,7 +175,7 @@ function initCardInteractions() {
 
 /* ── Navigation Actions ───────────────────────────── */
 window.switchTab = function (index) {
-    if (window.innerWidth > 800 && scrollTrack) {
+    if (window.innerWidth > 1024 && scrollTrack) {
         const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
         if (st) {
             const label = `tab-${index}`;
@@ -203,7 +203,7 @@ function initNavigation() {
 
     // Keyboard navigation
     document.addEventListener('keydown', (e) => {
-        if (window.innerWidth <= 800 || !scrollTrack) return;
+        if (window.innerWidth <= 1024 || !scrollTrack) return;
         const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
         if (!st || !st.isActive) return;
 
