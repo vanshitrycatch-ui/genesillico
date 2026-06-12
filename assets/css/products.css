@@ -1173,9 +1173,10 @@ h6 {
 ────────────────────────────────────────────────────────────────────────── */
 @media screen and (min-width: 801px) {
     .section2_sticky_inner {
-        padding: 50px 0 60px;
+        padding: 70px 0 60px;
         background: #fff;
         /* background remains while pinned by GSAP */
+        /* padding-top: 70px ensures tabs clear the ~60px fixed header when pinned */
     }
 }
 
@@ -1751,9 +1752,9 @@ h6 {
         padding: 8px 14px;
     }
 
-   .section5_buttons{
-    gap: 15px;
+    .section5_buttons {
+        gap: 15px;
 
-    flex-direction: column;
-   }
+        flex-direction: column;
+    }
 }
