@@ -50,57 +50,51 @@ document.addEventListener("DOMContentLoaded", () => {
 // section 5
 document.addEventListener("DOMContentLoaded", () => {
 
-    const section5 = document.querySelector(".section5");
+    const isMobile = window.matchMedia("(max-width: 800px)").matches;
 
-    const observer = new IntersectionObserver((entries) => {
+    // On mobile: observe the card element directly so the animation fires
+    // as soon as the progress-bar card enters the viewport.
+    // On desktop: observe the whole section5 as before.
+    const triggerEl = isMobile
+        ? document.querySelector(".section5-card")
+        : document.querySelector(".section5");
 
-        entries.forEach(entry => {
+    if (!triggerEl) return;
 
-            if (!entry.isIntersecting) return;
-
-            document.querySelectorAll(".section5-fill").forEach(bar => {
-
-                const width = bar.dataset.width;
-
-                bar.style.width = width + "%";
-            });
-
-            document.querySelectorAll(".section5-count").forEach(counter => {
-
-                const target = +counter.dataset.target;
-
-                let current = 0;
-
-                const increment = target / 60;
-
-                const timer = setInterval(() => {
-
-                    current += increment;
-
-                    if (current >= target) {
-
-                        counter.textContent = target + "%";
-                        clearInterval(timer);
-
-                    } else {
-
-                        counter.textContent = Math.floor(current) + "%";
-
-                    }
-
-                }, 20);
-
-            });
-
-            observer.unobserve(section5);
-
+    const runAnimation = () => {
+        document.querySelectorAll(".section5-fill").forEach(bar => {
+            const width = bar.dataset.width;
+            bar.style.width = width + "%";
         });
 
+        document.querySelectorAll(".section5-count").forEach(counter => {
+            const target = +counter.dataset.target;
+            let current = 0;
+            const increment = target / 60;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    counter.textContent = target + "%";
+                    clearInterval(timer);
+                } else {
+                    counter.textContent = Math.floor(current) + "%";
+                }
+            }, 20);
+        });
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            runAnimation();
+            observer.unobserve(triggerEl);
+        });
     }, {
-        threshold: 0.5
+        // Low threshold on mobile so it fires the moment the card appears
+        threshold: isMobile ? 0.15 : 0.5
     });
 
-    observer.observe(section5);
+    observer.observe(triggerEl);
 
 });
 
