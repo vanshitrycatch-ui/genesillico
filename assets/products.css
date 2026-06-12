@@ -1076,7 +1076,7 @@ h6 {
 
 .section5_btn_primary {
 
-    padding: 20px;
+    padding: 15px 20px;
 
     display: flex;
 
@@ -1108,7 +1108,7 @@ h6 {
 
 .section5_btn_secondary {
 
-    padding: 20px;
+    padding: 15px 20px;
 
 
     display: flex;
@@ -1743,4 +1743,10 @@ h6 {
         font-size: 12px;
         padding: 8px 14px;
     }
+
+   .section5_buttons{
+    gap: 15px;
+
+    flex-direction: column;
+   }
 }
