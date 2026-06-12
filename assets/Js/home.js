@@ -108,6 +108,15 @@ document.addEventListener("DOMContentLoaded", () => {
 window.addEventListener("DOMContentLoaded", () => {
 
     const statsGrid = document.querySelector(".statsGrid");
+    if (!statsGrid) return;
+
+    // On mobile/tablet (≤800 px) use a low threshold so the counter fires
+    // as soon as the first card enters the viewport, and use a faster
+    // increment so the numbers reach their target quickly.
+    const isMobile = window.matchMedia("(max-width: 800px)").matches;
+    const observerThreshold = isMobile ? 0.15 : 0.5;
+    // Fewer animation frames on mobile = numbers count up much faster
+    const frameDivisor = isMobile ? 30 : 80;
 
     const observer = new IntersectionObserver((entries) => {
 
@@ -121,7 +130,7 @@ window.addEventListener("DOMContentLoaded", () => {
                 const suffix = counter.dataset.suffix || "";
 
                 let current = 0;
-                const increment = target / 80;
+                const increment = target / frameDivisor;
 
                 const updateCounter = () => {
 
@@ -150,7 +159,7 @@ window.addEventListener("DOMContentLoaded", () => {
         });
 
     }, {
-        threshold: 0.8
+        threshold: observerThreshold
     });
 
     observer.observe(statsGrid);
