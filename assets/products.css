@@ -357,6 +357,12 @@ h6 {
     opacity: 1;
 }
 
+.product-sec3-btn {
+    margin: 40px auto !important;
+    display: block !important;
+    border-color: rgb(42 131 152) !important;
+}
+
 /* --- KEYFRAME ANIMATIONS --- */
 
 /* Border line spinning keyframe engine */
@@ -1737,6 +1743,7 @@ h6 {
         justify-content: flex-start;
         padding-left: 20px;
         padding-right: 20px;
+        flex-wrap: wrap;
     }
 
     .section2_tab {
