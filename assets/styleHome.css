@@ -58,7 +58,7 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 14px 28px;
+    padding: 4px 10px;
     border: 1px solid rgba(83, 208, 165, 0.8);
     border-radius: 999px;
     background: linear-gradient(90deg,
@@ -71,7 +71,7 @@
         inset 0 0 20px rgba(83, 208, 165, 0.03);
 
     color: #b8f6ff;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 300;
     font-family: "Manrope", sans-serif;
     letter-spacing: .3px;
@@ -936,19 +936,28 @@ section 2 css start============
 }
 
 .section4_card {
-    height: 300px;
-    padding: 24px;
+    position: relative;
+    min-height: 300px;
+    background: #ffffff;
     border-radius: 28px;
-
+    padding: 20px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-
-    background: #fff;
-
-    transition: all .25s ease;
+    box-shadow: 0 4px 20px rgba(6, 29, 70, 0.07), 0 1px 4px rgba(6, 29, 70, 0.04);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    overflow: hidden;
 }
 
+.section4_card:hover::before {
+    left: 150%;
+    transition: left 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.section4_card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(6, 29, 70, 0.12), 0 4px 12px rgba(6, 29, 70, 0.05);
+}
 
 .card-icon {
     width: 70px;
@@ -969,8 +978,9 @@ section 2 css start============
 .section4_card p {
     font-size: 15px;
     line-height: 1.5;
-    color: #334155;
-    max-width: 240px;
+    color: #586171;
+    flex-grow: 1;
+    font-family: "Book Antiqua", serif;
 }
 
 
@@ -1111,7 +1121,7 @@ section 2 css start============
    BUTTON
 ========================== */
 
-.explore-btn {
+/* .explore-btn {
     padding: 16px 32px;
 
     border-radius: 50px;
@@ -1132,6 +1142,69 @@ section 2 css start============
     color: #071f4e;
 
     transform: translateY(-3px);
+} */
+
+.explore-btn {
+    position: relative;
+    padding: 16px 32px;
+    border-radius: 50px;
+    border: 1px solid rgba(128, 128, 128, 0.147);
+    background: #071f4e;
+    color: white;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Rotating glow ring */
+.explore-btn::before {
+    content: "";
+
+    position: absolute;
+    inset: -2px;
+
+    border-radius: inherit;
+    filter: blur(2px);
+    background: conic-gradient(from 0deg,
+            transparent,
+            #4ed9c7,
+            #7f97ff,
+            #4ed9c7,
+            transparent);
+
+    animation: rotateBorder 3s linear infinite;
+
+    z-index: -2;
+}
+
+/* Inner mask */
+.explore-btn::after {
+    content: "";
+
+    position: absolute;
+    inset: 2px;
+
+    border-radius: inherit;
+
+    background: #071f4e;
+
+    z-index: -1;
+}
+
+.explore-btn:hover::before {
+    filter: blur(4px);
+}
+
+.explore-btn:hover {
+    box-shadow:
+        0 0 20px rgba(78, 217, 199, .4),
+        0 0 40px rgba(78, 217, 199, .25);
+}
+
+@keyframes rotateBorder {
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 
@@ -1337,47 +1410,84 @@ section 2 css start============
     display: flex;
     justify-content: center;
     gap: 28px;
+    align-items: stretch;
 }
 
 .section6-card {
+    position: relative;
+
     width: 350px;
-    min-height: 300px;
+    height: 380px;
 
     background: #fafafa;
     border-radius: 24px;
     padding: 26px;
 
+    display: flex;
+    flex-direction: column;
+
     box-shadow: 0 8px 25px rgba(0, 0, 0, .03);
+
+    transition: all .4s ease;
 }
 
 .section6-card:hover {
-    transform: translateY(-8px) scale(1.03);
+    transform: translateY(-10px);
 
     box-shadow:
-        0 20px 40px rgba(0, 0, 0, .08);
+        0 20px 40px rgba(0, 0, 0, .08),
+        0 0 25px rgba(111, 130, 255, .08);
 }
 
 .section6-quote {
-    color: #17315e;
+    height: 180px;
+    flex: 1;
+    color: #314b78;
     font-size: 16px;
     line-height: 1.9;
-    min-height: 160px;
+    font-weight: 400;
+    position: relative;
 }
 
-.section6-quote::before {
-    content: "“";
-    color: #6f82ff;
-    font-size: 24px;
+/* Card 1 Quote */
+.section6-card:nth-child(1) .section6-quote::before {
+    content: "❝";
+    display: block;
+    color: #6C63FF;
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* Card 2 Quote */
+.section6-card:nth-child(2) .section6-quote::before {
+    content: "❝";
+    display: block;
+    color: #00D1FF;
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+/* Card 3 Quote */
+.section6-card:nth-child(3) .section6-quote::before {
+    content: "❝";
+    display: block;
+    color: #BB85FF;
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 12px;
 }
 
 .section6-divider {
     height: 1px;
-    background: #d9d9d9;
+    background: #e1dede;
     margin: 20px 0;
 }
 
-
 .section6-profile {
+    margin-top: auto;
+
     display: flex;
     align-items: center;
     gap: 18px;
@@ -1407,19 +1517,22 @@ section 2 css start============
 }
 
 .section6-profile h4 {
-    font-size: 16px;
-    color: #000;
-    font-weight: 700;
+    font-size: 17px;
+    color: #091c43;
+    font-weight: 600;
+    margin-bottom: 2px;
 }
 
 .section6-profile span {
     color: #6f82ff;
-    font-size: 15px;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 .section6-profile p {
+    color: #5b6f95;
+    font-size: 14px;
     margin-top: 2px;
-    color: #17315e;
 }
 
 /* =================================================setion 6 css end ========================================*/
@@ -1563,7 +1676,7 @@ section 2 css start============
         font-size: 32px;
     }
 
-    .section4-card {
+    .section4_card {
         height: 250px;
     }
 
