@@ -12,6 +12,46 @@
     <link rel="stylesheet" href="assets/footer.css">
     <link rel="stylesheet" href="assets/products.css">
     <script src="home.js"></script>
+    <style>
+        /* On-scroll reveal animations */
+        .gs-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            visibility: hidden;
+        }
+
+        .gs-reveal.gs-reveal-active {
+            opacity: 1;
+            transform: translateY(0);
+            visibility: visible;
+        }
+
+        /* Stagger delays for children if needed (optional) */
+        .gs-reveal-stagger>* {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .gs-reveal.gs-reveal-active.gs-reveal-stagger>* {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Add delay classes if needed */
+        .delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .delay-2 {
+            transition-delay: 0.2s;
+        }
+
+        .delay-3 {
+            transition-delay: 0.3s;
+        }
+    </style>
 </head>
 
 <body>
@@ -52,7 +92,7 @@
         </video>
 
         <div class="bgOverlay"></div>
-        <div class="heroContent">
+        <div class="heroContent gs-reveal">
             <div class="hero-tag">
                 <span class="tagDot"></span>
                 CANCER THERAPY SIMULATION BEFORE A SINGLE DOSE
@@ -83,16 +123,16 @@
 
     <section class="homeSection2">
 
-        <p class="section2-tag">
+        <p class="section2-tag gs-reveal">
             THE CHALLENGE IN TODAY'S WORLD
         </p>
 
-        <h2 class="section2-title">
+        <h2 class="section2-title gs-reveal">
             Tests give data. Guidelines give rules.
             <span>Neither tells you what works for this patient.</span>
         </h2>
 
-        <div class="statsGrid">
+        <div class="statsGrid gs-reveal">
 
             <div class="stat-card cardOne-blue">
                 <h3 class="statCounter" data-target="30" data-suffix="%">0%</h3>
@@ -136,7 +176,7 @@
 
             <!-- LEFT -->
 
-            <div class="homeSection3Content">
+            <div class="homeSection3Content gs-reveal">
 
                 <h2 class="homeSection3Heading">
                     Simulate before you treat.
@@ -186,7 +226,7 @@
 
             <!-- RIGHT -->
 
-            <div class="homeSection3Visual">
+            <div class="homeSection3Visual gs-reveal">
 
                 <div class="homeSection3Twin">
 
@@ -292,7 +332,7 @@
     <!-- section 4 start -->
     <section class="homeSection4">
 
-        <div class="section4-header">
+        <div class="section4-header gs-reveal">
 
             <h2>
                 The gSage Suite.
@@ -306,7 +346,7 @@
 
         </div>
 
-        <div class="section4-grid">
+        <div class="section4-grid gs-reveal">
 
             <!-- Card 1 -->
             <div class="section4_card prodGreen">
@@ -366,7 +406,7 @@
 
         </div>
 
-        <div class="platform-banner">
+        <div class="platform-banner gs-reveal">
 
             <div class="banner-content">
 
@@ -403,7 +443,7 @@
 
     <section class="section5">
 
-        <div class="section5-header">
+        <div class="section5-header gs-reveal">
 
             <span class="section5-tag">
                 BENEFITS OF THERAPEUTIC INTELLIGENCE
@@ -417,7 +457,7 @@
             </h2>
 
         </div>
-        <div class="section5-content">
+        <div class="section5-content gs-reveal">
             <div class="section5-left">
 
                 <div class="section5-benefits">
@@ -530,11 +570,11 @@
 
     <section class="section6">
 
-        <div class="section6-header">
+        <div class="section6-header gs-reveal">
             <span>WHAT ONCOLOGISTS SAY</span>
         </div>
 
-        <div class="section6-grid">
+        <div class="section6-grid gs-reveal">
 
             <!-- Card 1 -->
             <div class="section6-card">
@@ -619,7 +659,7 @@
     <!-- ============================= section 6 end ================================ -->
     <section class="cta">
 
-        <div class="section5_container">
+        <div class="section5_container gs-reveal">
 
             <div class="section5_content">
 
