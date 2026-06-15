@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Patient data ingested">
+  <g stroke="#3FC4D6" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 4 L32 32"/>
+    <path d="M23 23 L32 32 L41 23"/>
+    <path d="M6 36 L6 58 a4 4 0 0 0 4 4 L54 62 a4 4 0 0 0 4 -4 L58 36" fill="#3FC4D6" fill-opacity=".16"/>
+    <path d="M6 36 L20 36 L25 44 L39 44 L44 36 L58 36"/>
+  </g>
+</svg>
