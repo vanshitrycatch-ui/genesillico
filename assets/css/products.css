@@ -1096,7 +1096,7 @@ h6 {
 
     border-radius: 100px;
 
-    background: #a9e7ef;
+    /* background: #a9e7ef; */
 
     color: #0b2345;
 
@@ -1776,9 +1776,9 @@ h6 {
 @media screen and (min-width: 1025px) {
     .section2_clickonly {
         display: block;
-        padding: 70px 0 60px;
+        /* padding: 70px 0 60px; */
         background: #f9fbfd;
-        border-top: 1px solid #e8edf4;
+        /* border-top: 1px solid #e8edf4; */
     }
 
     /* Inner wrapper shares same styling as sticky inner but is NOT sticky */
