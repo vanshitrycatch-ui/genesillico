@@ -1,0 +1,402 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   PLATFORM HERO
+========================= */
+
+.platformHero {
+    padding:100px;
+    background:
+        radial-gradient(circle at top right,
+            rgba(110,130,255,.25),
+            transparent 45%),
+        linear-gradient(
+            90deg,
+            #071d46 0%,
+            #15356f 55%,
+            #071d46 100%
+        );
+
+    overflow: hidden;
+}
+
+/* TAG */
+
+.platformSectionTag{
+  display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 35px;
+    padding: 10px 18px;
+    border-radius: 50px;
+    border: 1px solid rgba(78, 217, 199, .25);
+    background: rgba(78, 217, 199, .08);
+    color: #b8f6ff;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.platform_dot{
+     width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #4ed9c7;
+    background: #42ff9e;
+}
+/* HEADING */
+
+.platformHero h1{
+    margin-top:20px;
+    font-size:55px;
+    line-height:1.05;
+    color:white;
+    font-weight: 400;
+    max-width:700px;
+}
+
+.platformHero h1 span{
+    display:block;
+    color:#b3f7ff;
+}
+
+/* TEXT */
+
+.platformHero p{
+    margin-top:20px;
+    max-width:650px;
+    color:rgba(255,255,255,.82);
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* BUTTONS */
+
+.platformHero_buttons{
+    display:flex;
+    gap:18px;
+    margin-top:40px;
+}
+
+.platform_btn1{
+    padding:10px 15px;
+    background:#bff6ff;
+    font-size: 13px;
+    color:#07224c;
+    font-weight: 500;
+    border-radius:999px;
+    text-decoration:none;
+}
+.platform_btn1:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 24px rgba(53, 214, 255, 0.25);
+} 
+.platform_btn2{
+    position: relative;
+    overflow: hidden;
+    padding:10px 15px;
+     font-size: 14px;
+    border-radius:999px;
+    border:1px solid rgb(70, 215, 181);
+    color:white;
+    text-decoration:none;
+}
+.platform_btn2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+
+  width: 60px;
+  height: 100%;
+
+  background: linear-gradient(90deg,
+      transparent,
+      rgb(70, 215, 181),
+      rgba(70, 215, 181, 0.583),
+      rgba(53, 214, 255, 0.25),
+      transparent);
+
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.platform_btn2:hover {
+  background: var(--bg-color);
+  box-shadow:
+    0 0 12px rgba(53, 214, 255, 0.25),
+    inset 0 0 12px rgba(53, 214, 255, 0.08);
+}
+
+.platform_btn2:hover::before {
+  left: 130%;
+}
+/* =========================
+   CARDS
+========================= */
+
+.platformHero_cards{
+    margin-top:60px;
+
+    display:grid;
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:30px;
+}
+
+.platformCard{
+    position:relative;
+    min-height:400px;
+    border-radius:30px;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,.97),
+            rgba(255,255,255,.85),
+            rgba(95,132,255,.7)
+        );
+
+    border:2px solid rgba(130,170,255,.7);
+    padding:28px;
+    overflow:hidden;
+}
+
+.platformCard::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    height:140px;
+    background:
+    linear-gradient(
+        to top,
+        rgba(98,133,255,.65),
+        transparent
+    );
+}
+
+.platformCard h3{
+    position:relative;
+    z-index:2;
+    color:#1a2e57;
+    font-size:24px;
+}
+
+/* .featured{
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 15px 50px
+        rgba(83,126,255,.4);
+} */
+
+
+/* HERO SECTION END */
+
+ 
+/* ==================== SECTION 2 START ======================*/
+.platformSection2 {
+  padding: 100px;
+  background: #f3f4f5;
+}
+
+
+.PlatformSection2-header {
+  max-width: 1000px;
+}
+
+.PlatformSection2-header h2 {
+  font-size: 55px;
+  line-height: 1.1;
+  font-weight: 300;
+  color: #091c43;
+}
+
+.PlatformSection2-header h2 span {
+  display: block;
+  color: #5d74d4;
+  font-weight: 200;
+  font-family: "TeX Gyre Pagella", serif;
+
+  margin-top: 5px;
+}
+
+.PlatformSection2-header p {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.platformSection2-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 50px;
+  align-items: stretch;
+}
+
+.platformSection2_card {
+  position: relative;
+  min-height: 300px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow:
+    0 4px 20px rgba(6, 29, 70, 0.07),
+    0 1px 4px rgba(6, 29, 70, 0.04);
+  transition:
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  overflow: hidden;
+}
+
+.platformSection2_card:hover::before {
+  left: 150%;
+  transition: left 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.platformSection2_card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow:
+    0 20px 40px rgba(6, 29, 70, 0.12),
+    0 4px 12px rgba(6, 29, 70, 0.05);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+
+  margin-bottom: 24px;
+
+  transition: 0.35s;
+}
+
+.section2_card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+
+.section2_card p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #586171;
+  flex-grow: 1;
+  font-family: "TeX Gyre Pagella", serif;
+}
+/* ==========================
+   BULLETS
+========================== */
+
+.platformBullets {
+  margin-top: 22px;
+  padding: 0;
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.platformBullets li {
+  position: relative;
+  padding-left: 18px;
+
+  font-size: 16px;
+  line-height: 1.5;
+  color: #586171;
+}
+
+/* Default bullet */
+.platformBullets li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Green Card Bullets */
+.platGreen .platformBullets li::before {
+  color: #57c49a;
+}
+
+/* Blue Card Bullets */
+.platBlue .platformBullets li::before {
+  color: #6686ff;
+}
+
+/* Purple Card Bullets */
+.platPurple .platformBullets li::before {
+  color: #a47bc8;
+}
+/* ==========================
+   PRODUCT CARD COLORS
+========================== */
+
+.platGreen {
+  border: 3px solid #57c49a;
+  border-top-width: 6px;
+}
+
+.platGreen h3 {
+  color: #57c49a;
+}
+
+.platPurple {
+  border: 3px solid #a47bc8;
+  border-top-width: 6px;
+}
+
+.platPurple h3 {
+  color: #a47bc8;
+}
+
+.platBlue {
+  border: 3px solid #6686ff;
+  border-top-width: 6px;
+}
+
+.platBlue h3 {
+  color: #6686ff;
+}
+
+
+.platGreen:hover {
+  box-shadow:
+    0 0 15px rgba(139, 235, 198, 0.4),
+    0 0 35px rgba(171, 224, 204, 0.25),
+    0 0 60px rgba(171, 224, 204, 0.15);
+}
+
+.platPurple:hover {
+  box-shadow:
+    0 0 15px rgba(204, 166, 238, 0.4),
+    0 0 35px rgba(204, 166, 238, 0.25),
+    0 0 60px rgba(204, 166, 238, 0.15);
+}
+
+.platBlue:hover {
+  box-shadow:
+    0 0 15px rgba(102, 134, 255, 0.45),
+    0 0 35px rgba(102, 134, 255, 0.25),
+    0 0 60px rgba(102, 134, 255, 0.15);
+}
+
+
+/* ==================== SECTION 2 END =========================*/
