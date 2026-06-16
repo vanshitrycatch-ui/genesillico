@@ -298,7 +298,53 @@
   flex-grow: 1;
   font-family: "TeX Gyre Pagella", serif;
 }
+/* ==========================
+   BULLETS
+========================== */
 
+.platformBullets {
+  margin-top: 22px;
+  padding: 0;
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.platformBullets li {
+  position: relative;
+  padding-left: 18px;
+
+  font-size: 16px;
+  line-height: 1.5;
+  color: #586171;
+}
+
+/* Default bullet */
+.platformBullets li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Green Card Bullets */
+.platGreen .platformBullets li::before {
+  color: #57c49a;
+}
+
+/* Blue Card Bullets */
+.platBlue .platformBullets li::before {
+  color: #6686ff;
+}
+
+/* Purple Card Bullets */
+.platPurple .platformBullets li::before {
+  color: #a47bc8;
+}
 /* ==========================
    PRODUCT CARD COLORS
 ========================== */

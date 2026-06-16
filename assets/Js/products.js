@@ -167,46 +167,6 @@ function initCardInteractions() {
     });
 }
 
-/* ── Navigation Actions ───────────────────────────── */
-window.switchTab = function (index) {
-    if (window.innerWidth > 1024 && scrollTrack) {
-        const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
-        if (st) {
-            const label = `tab-${index}`;
-            const targetScroll = st.labelToScroll(label);
-
-            isProgrammaticScrolling = true;
-
-            // Immediately update tab state for feel of "directness"
-            scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
-            scrollTabs[index].classList.add('section2_tab_active');
-
-            gsap.to(window, {
-                scrollTo: { y: targetScroll, autoKill: false },
-                duration: 0.8, // Slightly faster for responsiveness
-                ease: "expo.inOut",
-                overwrite: "auto",
-                onUpdate: () => {
-                    // Critical: Update ScrollTrigger to force the timeline to sync 
-                    // this removes the "white screen" delay
-                    st.update();
-                },
-                onComplete: () => {
-                    isProgrammaticScrolling = false;
-                    currentTabIndex = index;
-                    // Ensure final state is correct
-                    ScrollTrigger.refresh();
-                }
-            });
-        }
-    } else {
-        // Mobile behavior: direct toggle
-        scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
-        scrollPanels.forEach(p => p.classList.remove('section2_panel_active'));
-        scrollTabs[index].classList.add('section2_tab_active');
-        if (scrollPanels[index]) scrollPanels[index].classList.add('section2_panel_active');
-    }
-}
 
 /* ── Click-Only Version Smooth Toggle ──────────────── */
 window.switchTabClickOnly = function (index) {
