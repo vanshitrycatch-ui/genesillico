@@ -11,6 +11,16 @@
     display: flex;
     align-items: center;
     padding: 100px;
+     /* background:
+        radial-gradient(circle at top right,
+            rgba(110,130,255,.25),
+            transparent 45%),
+        linear-gradient(
+            90deg,
+            #08224d 0%,
+            #15356f 55%,
+            #2d4e98 100%
+        ); */
     background-color: #071d46;
 }
 
@@ -447,35 +457,35 @@
 
 .aboutSection_team-tone--emerald {
     --tone-primary: #10b981;
-    --tone-secondary: #0d9488;
+    --tone-secondary: #8dd7d157;
     --tone-chip-bg: #ecfdf5;
     --tone-chip-text: #047857;
 }
 
 .aboutSection_team-tone--sky {
     --tone-primary: #0ea5e9;
-    --tone-secondary: #2563eb;
+    --tone-secondary: #4b7ade99;
     --tone-chip-bg: #f0f9ff;
     --tone-chip-text: #0369a1;
 }
 
 .aboutSection_team-tone--violet {
-    --tone-primary: #7c3aed;
-    --tone-secondary: #c026d3;
+    --tone-primary: #7c3aed89;
+    --tone-secondary: #bc65c897;
     --tone-chip-bg: #f5f3ff;
     --tone-chip-text: #6d28d9;
 }
 
 .aboutSection_team-tone--lavender {
     --tone-primary: #a855f7;
-    --tone-secondary: #4f46e5;
+    --tone-secondary: #655fdee3;
     --tone-chip-bg: #faf5ff;
     --tone-chip-text: #7e22ce;
 }
 
 .aboutSection_team-tone--indigo {
     --tone-primary: #4f46e5;
-    --tone-secondary: #1d4ed8;
+    --tone-secondary: #3760d0d4;
     --tone-chip-bg: #eef2ff;
     --tone-chip-text: #4338ca;
 }
