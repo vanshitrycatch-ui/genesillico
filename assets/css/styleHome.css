@@ -1,3 +1,4 @@
+
 .hero {
   position: relative;
   height: 100vh;
@@ -17,13 +18,11 @@
 .bgOverlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(36, 58, 110, 0.9) 0%,
-    rgba(36, 58, 110, 0.75) 25%,
-    rgba(36, 58, 110, 0.4) 50%,
-    rgba(36, 58, 110, 0) 100%
-  );
+  background: linear-gradient(90deg,
+      rgba(36, 58, 110, 0.9) 0%,
+      rgba(36, 58, 110, 0.75) 25%,
+      rgba(36, 58, 110, 0.4) 50%,
+      rgba(36, 58, 110, 0) 100%);
   z-index: 1;
 }
 
@@ -63,12 +62,10 @@
   padding: 4px 10px;
   border: 1px solid rgba(83, 208, 165, 0.8);
   border-radius: 999px;
-  background: linear-gradient(
-    90deg,
-    rgba(4, 24, 67, 0.95) 0%,
-    rgba(8, 38, 90, 0.75) 50%,
-    rgba(4, 24, 67, 0.95) 100%
-  );
+  background: linear-gradient(90deg,
+      rgba(4, 24, 67, 0.95) 0%,
+      rgba(8, 38, 90, 0.75) 50%,
+      rgba(4, 24, 67, 0.95) 100%);
 
   box-shadow:
     0 0 25px rgba(83, 208, 165, 0.08),
@@ -98,7 +95,7 @@
   margin-top: 40px;
 }
 
-.demo-btn {
+/* .demo-btn {
   padding: 5px 15px;
   border: none;
   border-radius: 50px;
@@ -112,13 +109,13 @@
 .demo-btn:hover {
   transform: scale(1.06);
   box-shadow: 0 8px 24px rgba(53, 214, 255, 0.25);
-}
+} */
 
 .access-btn {
   position: relative;
   overflow: hidden;
 
-  padding: 16px 20px;
+  padding: 10px 15px;
   border-radius: 50px;
   border: 1px solid #35d6ff;
   background: rgba(53, 214, 255, 0.1);
@@ -139,14 +136,12 @@
   width: 60px;
   height: 100%;
 
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(53, 214, 255, 0.25),
-    rgba(53, 214, 255, 0.45),
-    rgba(53, 214, 255, 0.25),
-    transparent
-  );
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(53, 214, 255, 0.25),
+      rgba(53, 214, 255, 0.45),
+      rgba(53, 214, 255, 0.25),
+      transparent);
 
   transform: skewX(-25deg);
   transition: left 0.6s ease;
@@ -178,17 +173,6 @@ section 2 css start============
   text-align: center;
 }
 
-.section2-tag {
-  color: #26b9ab;
-  text-align: center;
-
-  font-size: 14px;
-  text-transform: uppercase;
-
-  margin-bottom: 30px;
-
-  font-family: "Manrope", sans-serif;
-}
 
 .section2-title {
   font-size: 50px;
@@ -209,7 +193,7 @@ section 2 css start============
   /* margin-top:10px; */
   /* letter-spacing: 2px; */
   font-weight: 300;
-  font-family: "Book Antiqua", serif;
+  font-family: "TeX Gyre Pagella", serif;
 }
 
 .statsGrid {
@@ -311,20 +295,19 @@ section 2 css start============
 .section2-bottom {
   margin-top: 50px;
   /* background: #081f4d; */
-  background: linear-gradient(
-    90deg,
-    #081d4f 0%,
-    #1f3774 45%,
-    #5365b7 80%,
-    #b29be8 100%
-  );
+  background: linear-gradient(90deg,
+      #081d4f 0%,
+      #1f3774 45%,
+      #5365b7 80%,
+      #b29be8 100%);
   color: white;
   padding: 30px 15px;
   border-radius: 24px;
   font-size: 36px;
   text-align: center;
   font-weight: 200;
-  font-family: "Book Antiqua", serif;
+  font-family: "TeX Gyre Pagella", serif;
+
 }
 
 /* ======================================== section 2 end=========================== */
@@ -332,13 +315,11 @@ section 2 css start============
 
 .homeSection3 {
   padding: 100px;
-  background: linear-gradient(
-    90deg,
-    #081d4f 0%,
-    #1f3774 45%,
-    #5365b7 80%,
-    #b29be8 100%
-  );
+  background: linear-gradient(90deg,
+      #081d4f 0%,
+      #1f3774 45%,
+      #5365b7 80%,
+      #b29be8 100%);
   overflow: hidden;
 }
 
@@ -358,7 +339,6 @@ section 2 css start============
   font-weight: 100;
   line-height: 1.1;
   color: white;
-  /* font-family: "Book Antiqua", serif; */
 }
 
 .homeSection3Heading span {
@@ -374,90 +354,74 @@ section 2 css start============
   line-height: 1.8;
 }
 
-.homeSection3Pills {
+/* =========================
+   SECTION 3 BULLETS
+========================= */
+
+.homeSection3bullets {
   display: flex;
-  gap: 10px;
-  margin-top: 40px;
+  flex-direction: column;
+  gap: 16px;
+  margin: 30px 0 40px;
 }
 
-.homeSection3Pill {
-  position: relative;
-  padding: 15px;
-  border-radius: 25px;
-  color: white;
-  font-size: 11px;
-  letter-spacing: 0.5px;
-
-  line-height: 1.6;
-
-  text-align: center;
-
-  background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(12px);
-  overflow: hidden;
+.homeSection3Bullet {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-.homeSection3Pill::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  padding: 1px;
-  border-radius: inherit;
-  background: linear-gradient(90deg, #00ffd5, #6f82ff, #ff4dd8);
-  mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-
-  mask-composite: exclude;
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-
-  -webkit-mask-composite: xor;
-  pointer-events: none;
+.homeSection3Bullet p {
+  margin: 0;
+  color: rgba(255, 255, 255, .9);
+  font-size: 18px;
+  line-height: 1.5;
 }
 
-.pillCyan::before {
-  background: linear-gradient(135deg, #baf4ff, #6bcfff, #8df8ff);
+/* DOTS */
+
+.bulletDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
 }
 
-.pillBlue::before {
-  background: linear-gradient(135deg, #4f84ff, #6b7cff, #87a4ff);
+/* COLORS */
+
+.dotMint {
+  background: #8EF5E8;
+  box-shadow: 0 0 10px rgba(142, 245, 232, .8);
 }
 
-.pillPurple::before {
-  background: linear-gradient(135deg, #d89cff, #9f7cff, #c59cff);
+.dotBlue {
+  background: #6E8BFF;
+  box-shadow: 0 0 10px rgba(110, 139, 255, .8);
 }
 
-.pillCyan {
-  box-shadow: 0 0 20px rgba(107, 207, 255, 0.12);
+.dotPurple {
+  background: #C69BFF;
+  box-shadow: 0 0 10px rgba(198, 155, 255, .8);
 }
 
-.pillBlue {
-  box-shadow: 0 0 20px rgba(79, 132, 255, 0.12);
-}
-
-.pillPurple {
-  box-shadow: 0 0 20px rgba(216, 156, 255, 0.12);
+.dotCyan {
+  background: #A7F5FF;
+  box-shadow: 0 0 10px rgba(167, 245, 255, .8);
 }
 
 .homeSection3Btn {
   position: relative;
-
-  margin-top: 40px;
-  padding: 18px 20px;
+  margin-top: 15px;
+  padding: 15px 35px;
   border-radius: 50px;
   border: 1px solid #42ff9e;
   background: transparent;
   color: white;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 300;
   letter-spacing: 0.5px;
-
   cursor: pointer;
-
   transition: 0.35s ease;
-
   overflow: visible;
 }
 
@@ -492,8 +456,6 @@ section 2 css start============
 
   transition: all 0.8s cubic-bezier(0.17, 0.67, 0.31, 1.35);
 }
-
-/* Initial Position */
 
 .star1,
 .star2,
@@ -755,11 +717,9 @@ section 2 css start============
 
   border: 2px solid #4f84ff;
 
-  background: radial-gradient(
-    circle,
-    rgba(50, 100, 255, 0.25),
-    rgba(0, 0, 0, 0.9)
-  );
+  background: radial-gradient(circle,
+      rgba(50, 100, 255, 0.25),
+      rgba(0, 0, 0, 0.9));
 
   box-shadow: 0 0 50px rgba(79, 132, 255, 0.4);
 }
@@ -778,7 +738,6 @@ section 2 css start============
   width: 100%;
   height: 100%;
   object-fit: contain;
-  animation: floatBody 6s ease-in-out infinite;
 }
 
 /* PARTICLES */
@@ -786,8 +745,8 @@ section 2 css start============
 .homeSection3Particle {
   position: absolute;
 
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 
   border-radius: 50%;
 
@@ -812,12 +771,12 @@ section 2 css start============
 
 .p3 {
   top: 220px;
-  left: 90px;
+  left: 130px;
 }
 
 .p4 {
-  bottom: 90px;
-  right: 130px;
+  top: 90px;
+  right: 100px;
 }
 
 .p5 {
@@ -853,6 +812,7 @@ section 2 css start============
 }
 
 @keyframes pulseParticle {
+
   0%,
   100% {
     transform: scale(1);
@@ -863,22 +823,11 @@ section 2 css start============
   }
 }
 
-@keyframes floatBody {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-12px);
-  }
-}
-
 /* ========================== section 3 end ===================================== */
 
 /* ========================== section 4 start ========================== */
 .homeSection4 {
-  padding: 80px;
+  padding: 100px;
   background: #f3f4f5;
 }
 
@@ -894,9 +843,6 @@ section 2 css start============
   font-size: 55px;
   line-height: 1.1;
   font-weight: 300;
-
-  font-family: "Book Antiqua", serif;
-
   color: #091c43;
 }
 
@@ -904,7 +850,8 @@ section 2 css start============
   display: block;
   color: #5d74d4;
   font-weight: 200;
-  font-family: "Book Antiqua", serif;
+  font-family: "TeX Gyre Pagella", serif;
+
   margin-top: 5px;
 }
 
@@ -977,7 +924,7 @@ section 2 css start============
   line-height: 1.5;
   color: #586171;
   flex-grow: 1;
-  font-family: "Book Antiqua", serif;
+  font-family: "TeX Gyre Pagella", serif;
 }
 
 /* ==========================
@@ -1115,30 +1062,6 @@ section 2 css start============
 /* ==========================
    BUTTON
 ========================== */
-
-/* .explore-btn {
-    padding: 16px 32px;
-
-    border-radius: 50px;
-
-    border: 1px solid #4ed9c7;
-
-    background: transparent;
-
-    color: white;
-
-    cursor: pointer;
-
-    transition: .3s;
-}
-
-.explore-btn:hover {
-    background: #4ed9c7;
-    color: #071f4e;
-
-    transform: translateY(-3px);
-} */
-
 .explore-btn {
   position: relative;
   padding: 16px 32px;
@@ -1160,14 +1083,12 @@ section 2 css start============
 
   border-radius: inherit;
   filter: blur(2px);
-  background: conic-gradient(
-    from 0deg,
-    transparent,
-    #4ed9c7,
-    #7f97ff,
-    #4ed9c7,
-    transparent
-  );
+  background: conic-gradient(from 0deg,
+      transparent,
+      #4ed9c7,
+      #7f97ff,
+      #4ed9c7,
+      transparent);
 
   animation: rotateBorder 3s linear infinite;
 
@@ -1209,7 +1130,7 @@ section 2 css start============
 /*=========================== section 5 css start ==============================*/
 
 .section5 {
-  padding: 80px;
+  padding: 100px;
   background: #fff;
 }
 
@@ -1224,7 +1145,7 @@ section 2 css start============
   line-height: 1.05;
   font-weight: 100;
   color: #6f82ff;
-  font-family: "Book Antiqua", serif;
+  margin-top: 15px;
 }
 
 .section5-content {
@@ -1237,42 +1158,96 @@ section 2 css start============
   flex: 1;
 }
 
-.section5-right {
-  width: 500px;
-  flex-shrink: 0;
+/* ===========================
+   ACCORDION
+=========================== */
+
+.section5-item {
+  border-top:1px solid #d9dee9 ;
+  border-bottom: 1px solid #d9dee9;
+  transition: all 0.35s ease;
 }
 
-.section5-tag {
-  color: #00d2b3;
-  font-size: 14px;
-  text-transform: uppercase;
+.section5-title {
+  width: 100%;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.section5-title h3 {
+  font-size: 20px;
+  color: #0d224c;
+  font-weight: 600;
+  margin: 0;
+  transition:
+    color .35s ease,
+    transform .35s ease;
+}
+
+.section5-icon {
+  font-size: 28px;
+  color: #6f82ff;
+  transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* CONTENT */
+
+.section5-panel {
+  max-height: 0;
+  overflow: hidden;
+
+  opacity: 0;
+  transform: translateY(-12px);
+
+  transition:
+    max-height 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease,
+    transform 0.45s ease;
+}
+
+.section5-panel p {
+  padding: 0 0 18px;
+  font-size: 16 px;
+  line-height: 1.8;
+  color: #51617f;
+  max-width: 90%;
+}
+
+/* ACTIVE STATE */
+.section5-item.active .section5-title h3 {
+  color: #6f82ff;
+}
+
+/* .section5-item.active .section5-icon {
+  transform: rotate(45deg);
+} */
+
+.section5-item.active .section5-panel {
+  max-height: 200px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===================== right side========================== */
+.section5-right {
+  width: 550px;
+  flex-shrink: 0;
 }
 
 .section5-dark {
   color: #0d224c;
 }
 
-.section5-benefit {
-  padding: 14px 0;
-  width: fit-content;
-  border-bottom: 1px solid #cfcfcf;
-}
-
-.section5-benefit h3 {
-  font-size: 20px;
-  color: #0d224c;
-  margin-bottom: 5px;
-}
-
-.section5-benefit p {
-  color: #354768;
-  font-size: 17px;
-}
-
 .section5-card {
   background: #fff;
-  width: 430px;
-  border-radius: 26px;
+  width: 500px;
+  border-radius: 25px;
   padding: 30px;
   border: 1px solid #ececec;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
@@ -1319,13 +1294,6 @@ section 2 css start============
   overflow: hidden;
 }
 
-/* .section5-fill {
-    width: 0;
-    height: 100%;
-    border-radius: 20px;
-    transition: 2s ease;
-} */
-
 .section5-fill {
   width: 0;
   height: 8px;
@@ -1349,7 +1317,7 @@ section 2 css start============
   margin-bottom: 22px;
 }
 
-.section5-green + .section5-count {
+.section5-green+.section5-count {
   color: #13c391;
 }
 
@@ -1382,7 +1350,7 @@ section 2 css start============
 /* =================================================setion 6 css start ========================================*/
 
 .section6 {
-  padding: 80px;
+  padding: 100px;
   background: #f3f4f5;
 }
 
@@ -1621,17 +1589,32 @@ section 2 css start============
     font-size: 16px;
   }
 
-  .homeSection3Pills {
-    flex-direction: column;
-    gap: 12px;
+  /* SECTION 3 BULLETS */
+
+  .homeSection3bullets {
+    margin: 25px 0 35px;
+    align-items: flex-start;
   }
 
-  .homeSection3Pill {
-    width: 100%;
+  .homeSection3Bullet {
+    gap: 10px;
+    text-align: left;
+  }
+
+  .homeSection3Bullet p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .bulletDot {
+    width: 8px;
+    height: 8px;
+    margin-top: 7px;
   }
 
   .homeSection3Btn {
-    width: 100%;
+    width: 80%;
+    padding: 10px;
   }
 
   .homeSection3Twin {
@@ -1706,9 +1689,11 @@ section 2 css start============
   .section5 {
     padding: 60px 20px;
   }
-
+.section5-header{
+  margin-bottom: 50px;
+}
   .section5-heading {
-    font-size: 32px;
+    font-size: 30px;
     line-height: 1.1;
     margin-top: 10px;
   }
@@ -1718,14 +1703,6 @@ section 2 css start============
     grid-template-columns: 1fr;
     gap: 40px;
     margin-top: 40px;
-  }
-
-  .section5-benefit h3 {
-    font-size: 18px;
-  }
-
-  .section5-benefit p {
-    font-size: 15px;
   }
 
   .section5-left,
@@ -1843,19 +1820,40 @@ section 2 css start============
     font-size: 45px;
   }
 
-  .homeSection3Pills {
-    justify-content: center;
-    flex-wrap: wrap;
+  .homeSection3Text {
+    /* margin-top: 30px; */
+    margin: 20px 35px;
+    max-width: 600px;
+    color: rgba(255, 255, 255, 0.688);
+    font-size: 19px;
+  }
+
+  /* SECTION 3 BULLETS */
+
+  .homeSection3bullets {
+    margin: 30px auto 40px;
+    max-width: 600px;
+    width: fit-content;
+  }
+
+  .homeSection3Bullet {
+    gap: 12px;
+    text-align: left;
+  }
+
+  .homeSection3Bullet p {
+    font-size: 16px;
+  }
+
+  .bulletDot {
+    width: 9px;
+    height: 9px;
   }
 
   .homeSection3Twin {
     width: 420px;
     height: 420px;
   }
-
-  /* .homeSection3TextArcs{
-        inset: 8px;
-     } */
 
   .homeSection3Circle {
     width: 290px;
@@ -1971,6 +1969,14 @@ section 2 css start============
 
   .homeSection3Heading {
     font-size: 48px;
+  }
+
+  .homeSection3bullets {
+    margin: 35px 0 45px;
+  }
+
+  .homeSection3Bullet p {
+    font-size: 17px;
   }
 
   .homeSection3Twin {

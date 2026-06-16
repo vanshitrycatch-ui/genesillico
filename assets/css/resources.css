@@ -12,8 +12,7 @@
     --accent-teal: rgb(184, 248, 255);
     --accent-blue: #1a6fff;
     --card-border: rgba(14, 30, 56, 0.08);
-
-    --font-heading: "Book Antiqua", Palatino, "Palatino Linotype", serif;
+    --font-heading:"TeX Gyre Pagella", serif;;
     --font-body: "Manrope", sans-serif;
 }
 

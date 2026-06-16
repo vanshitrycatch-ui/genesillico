@@ -4,15 +4,34 @@
     box-sizing: border-box;
 }
 
-h1,
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    src: url("/assets/fonts/texgyrepagella-regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "TeX Gyre Pagella";
+    src: url("/assets/fonts/texgyrepagella-bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "TeX Gyre Pagella", serif;
+}
+
+/* h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
+                                                
     font-family: "Book Antiqua", Palatino, "Palatino Linotype", serif;
 
-}
+} */
 
 p {
     font-family: "Manrope", sans-serif;
@@ -37,4 +56,13 @@ p {
     --overlay-color: rgba(0, 0, 0, 0.5);
 
     --border-color: rgba(255, 255, 255, 0.2);
+}
+
+.tag{
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    /* color: #0DB68D; */
+    color: #53D0A5;
 }
