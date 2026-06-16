@@ -11,7 +11,7 @@
     display: flex;
     align-items: center;
     padding: 100px;
-     /* background:
+    /* background:
         radial-gradient(circle at top right,
             rgba(110,130,255,.25),
             transparent 45%),
@@ -305,12 +305,10 @@
     position: absolute;
     inset: 0;
 
-    background: linear-gradient(
-        to top,
-        var(--tone-primary) 0%,
-        color-mix(in srgb, var(--tone-primary) 60%, transparent) 25%,
-        transparent 55%
-    );
+    background: linear-gradient(to top,
+            var(--tone-primary) 0%,
+            color-mix(in srgb, var(--tone-primary) 60%, transparent) 25%,
+            transparent 55%);
 
     opacity: 0;
     transition: opacity .5s ease;
@@ -939,8 +937,9 @@
     .aboutSection_team-description,
     .about_section4_description {
         font-size: 15px;
-    } 
-       .aboutSection_team-cardName{
+    }
+
+    .aboutSection_team-cardName {
         font-size: 20px;
     }
 
@@ -951,7 +950,7 @@
         margin-top: 40px;
     }
 
-      .aboutSection_team-cardImageWrap {
+    .aboutSection_team-cardImageWrap {
         height: 360px;
         aspect-ratio: unset;
     }
@@ -960,7 +959,8 @@
         height: 100%;
         object-fit: cover;
     }
-      /* .aboutSection_team-cardImageWrap {
+
+    /* .aboutSection_team-cardImageWrap {
         aspect-ratio: 6 / 5;
     } */
 
@@ -991,7 +991,7 @@
     }
 }
 
- 
+
 /* =====================================================
    TABLET
    501px - 800px
@@ -1015,7 +1015,7 @@
         font-size: 42px;
     }
 
-    .aboutSection_team-cardName{
+    .aboutSection_team-cardName {
         font-size: 22px;
     }
 
@@ -1089,4 +1089,20 @@
     .about_section4_card {
         min-height: 285px;
     }
+}
+
+/* =====================================================
+   SCROLL REVEAL EFFECT
+===================================================== */
+.gs-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    visibility: hidden;
+}
+
+.gs-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
 }
