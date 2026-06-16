@@ -32,7 +32,8 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Book Antiqua", Palatino, "Palatino Linotype", serif;
+    font-family: "TeX Gyre Pagella", serif;
+
 }
 
 /* ==========================
@@ -663,7 +664,8 @@ h6 {
 }
 
 .section4_title {
-    font-family: "Book Antiqua", serif;
+    font-family: "TeX Gyre Pagella", serif;
+
     font-size: var(--h-main);
     font-weight: 300;
     line-height: 1.05;
@@ -856,7 +858,8 @@ h6 {
     line-height: 1.5;
     color: #586171;
     flex-grow: 1;
-    font-family: "Book Antiqua", serif;
+    font-family: "TeX Gyre Pagella", serif;
+
 }
 
 .section4_tags {
@@ -1032,18 +1035,14 @@ h6 {
 }
 
 .section5_content {
-
     text-align: center;
-
     max-width: 900px;
-
     margin: auto;
 }
 
 .section5_title {
 
-    font-family: "Book Antiqua", serif;
-
+    font-family: "TeX Gyre Pagella", serif;
     color: #ffffff;
     font-size: var(--h-sub);
 
@@ -1057,14 +1056,10 @@ h6 {
 .section5_description {
 
     font-family: "Manrope", sans-serif;
-
     color: rgba(255, 255, 255, .55);
-
     font-size: var(--p-main);
-
     line-height: 1.8;
-
-    margin-bottom: 70px;
+    margin-bottom: 40px;
 }
 
 /* Buttons */

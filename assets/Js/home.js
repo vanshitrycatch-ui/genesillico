@@ -47,7 +47,30 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+
 // section 5
+
+const accordionItems = document.querySelectorAll(".section5-item");
+
+accordionItems.forEach(item => {
+
+  const button = item.querySelector(".section5-title");
+  const icon = item.querySelector(".section5-icon");
+
+  button.addEventListener("click", () => {
+
+    item.classList.toggle("active");
+
+    if (item.classList.contains("active")) {
+      icon.textContent = "−";
+    } else {
+      icon.textContent = "+";
+    }
+
+  });
+
+});
+
 document.addEventListener("DOMContentLoaded", () => {
 
     const isMobile = window.matchMedia("(max-width: 800px)").matches;
