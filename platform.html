@@ -4,45 +4,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     
     <link rel="stylesheet" href="assets/css/header.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/platform.css">
+
     <title>Platform</title>
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header class="gs_header">
-        <div class="gs_nav_container">
-            <a href="index.html" class="gs_logo">
-                <img src="assets/images/logo.png" alt="">
+     <header class="gs_header">
+    <div class="gs_nav_container">
+      <a href="index.html" class="gs_logo">
+        <img src="assets/images/logo.png" alt="" />
+      </a>
 
-            </a>
+      <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox" />
 
-            <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox" />
-
-            <nav class="gs_nav_menu">
-                <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
-                <ul class="gs_nav_list">
-                    <li><a href="index.html" class="gs_nav_link">HOME</a></li>
+      <nav class="gs_nav_menu">
+        <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
+        <ul class="gs_nav_list">
+          <li><a href="index.html" class="gs_nav_link">HOME</a></li>
                     <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
                     <li><a href="platform.html" class="gs_nav_link">PLATFORM</a></li>
                     <li><a href="science.html" class="gs_nav_link">SCIENCE</a></li>
                     <li><a href="about.html" class="gs_nav_link">ABOUT</a></li>
                     <li><a href="resources.html" class="gs_nav_link">RESOURCES</a></li>
-                </ul>
-            </nav>
+        </ul>
+      </nav>
 
-            <label for="gs_menu_toggle" class="gs_hamburger_btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+      <label for="gs_menu_toggle" class="gs_hamburger_btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
 
-            <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
-        </div>
-    </header>
+      <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
+    </div>
+  </header>
     <!-- PLATFORM HERO SECTION -->
 
     <section class="platformHero">
@@ -100,7 +101,7 @@
             </h2>
 
             <p>
-              All running on one AI Trust Stack behind the hospital firewall.
+                All running on one AI Trust Stack behind the hospital firewall.
             </p>
         </div>
 
@@ -111,9 +112,13 @@
 
                 <h3>Casebook</h3>
 
-                <p>
-                    The unified, cited patient record.
-                </p>
+                <p>The unified, cited patient record.</p>
+
+                <ul class="platformBullets">
+                    <li>Sourced from every system, lab & device</li>
+                    <li>OncoLLM interpretation + oncology labeling</li>
+                    <li>Every claim cited to source</li>
+                </ul>
             </div>
 
             <!-- Card 2 -->
@@ -122,28 +127,34 @@
 
                 <h3>Digital Twin</h3>
 
-                <p>
-                    The decision engine
-                </p>
+                <p>The decision engine</p>
+
+                <ul class="platformBullets">
+                    <li>Ranked shortlist with evidence citations</li>
+                    <li>Resistance & toxicity modeled before treatment</li>
+                    <li>Recalibrated continuously from live data</li>
+                </ul>
             </div>
 
             <!-- Card 3 -->
-
-              <div class="platformSection2_card platPurple">
+            <div class="platformSection2_card platPurple">
                 <img src="assets/icons/MyCasebook.svg" alt="MyCasebook" class="card-icon" />
 
                 <h3>MyCasebook</h3>
 
-                <p>
-                   The patient app for care between visits.
-                </p>
+                <p>The patient app for care between visits.</p>
+
+                <ul class="platformBullets">
+                    <li>Diagnosis simplified in plain language</li>
+                    <li>Personalized genomics-aware insights</li>
+                    <li>Biomarkers & timelines on demand</li>
+                </ul>
             </div>
-           
 
         </div>
 
     </section>
     <!-- =======================  SECTION 2 END ==========================-->
 </body>
-
+ 
 </html>
