@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="assets/css/header.css" />
   <link rel="stylesheet" href="assets/css/footer.css" />
   <link rel="stylesheet" href="assets/css/products.css" />
+  <script src="/assets/Js/modal.js"></script>
 
   <style>
     /* On-scroll reveal animations */
@@ -73,8 +74,6 @@
           <li><a href="index.html" class="gs_nav_link">HOME</a></li>
           <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
           <li><a href="platform.html" class="gs_nav_link">PLATFORM</a></li>
-
-          <!-- <li><a href="platform.html" class="gs_nav_link">PLATFORM</a></li> -->
           <li><a href="science.html" class="gs_nav_link">SCIENCE</a></li>
           <li><a href="about.html" class="gs_nav_link">ABOUT</a></li>
           <li><a href="resources.html" class="gs_nav_link">RESOURCES</a></li>
@@ -91,6 +90,8 @@
     </div>
   </header>
   <!-- hero section start -->
+
+
   <section class="hero">
     <video autoplay muted loop playsinline id="heroBgVideo">
       <source src="assets/video/homeheroBgv2.mp4" type="video/mp4" />
@@ -118,6 +119,10 @@
         <button class="access-btn">REQUEST A DEMO</button>
 
         <button class="access-btn">REGISTER FOR CANCERAI ACCESS</button>
+        <button class="access-btn openVideoModal">
+          SEE THE DIGITAL TWIN IN ACTION
+        </button>
+
       </div>
     </div>
   </section>
@@ -648,10 +653,15 @@
         </p>
 
         <div class="section5_buttons">
-          <a href="#" class="section5_btn_secondary"> REQUEST A DEMO </a>
+          <div class="section5_buttons_row">
+            <a href="#" class="section5_btn_secondary"> REQUEST A DEMO </a>
 
-          <a href="#" class="section5_btn_secondary">
-            REGISTER FOR CANCERAI ACCES
+            <a href="#" class="section5_btn_secondary">
+              REGISTER FOR CANCERAI ACCES
+            </a>
+          </div>
+          <a href="#" class="section5_btn_secondary openVideoModal">
+            SEE THE DIGITAL TWIN IN ACTION
           </a>
         </div>
       </div>
@@ -739,8 +749,23 @@
       </div>
     </div>
   </footer>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal">
+
+    <div class="video-modal-content">
+      <span class="close-modal">&times;</span>
+
+      <video id="modalVideo" controls>
+        <source src="assets/video/Tumor_Drug_Resistance.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+  <!-- MODAL END -->
   <script src="./assets/Js/products.js"></script>
   <script src="./assets/Js/home.js"></script>
+  <script src="./assets/Js/modal.js"></script>
 </body>
 
 </html>
