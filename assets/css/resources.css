@@ -26,7 +26,7 @@
     width: 100%;
     /* max-width: 1140px; */
     margin: 0 auto;
-    padding: 0 1.5rem;
+    /* padding: 0 1.5rem; */
 }
 
 .resource-text-center {
@@ -256,7 +256,7 @@
 
 .resource-feature-grid-section {
     background-color: #ffffff;
-    padding: 5rem 0;
+    padding: 5rem 100px;
 }
 
 .resource-capabilities-display-grid {
@@ -495,7 +495,7 @@
 
 .resource-timeline-section {
     position: relative;
-    padding: 6rem 0;
+    padding: 6rem 100px;
     background-color: #f6f8fa;
 }
 
@@ -731,6 +731,21 @@
 }
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
+     .resource-hero-section{
+        padding: 100px 20px;
+    }
+    .resource-feature-grid-section {
+        padding: 5rem 20px;
+    }
+    .resource-timeline-section{
+        padding: 6rem 20px;
+    }
+    .resource-awards-glow-section{
+        padding: 6rem 20px !important;
+    }
+    .resource-staggered-insights-section{
+        padding: 6rem 20px !important;
+    }
     .resource-timeline-container {
         padding-left: 100px;
         max-width: 96%;
@@ -762,6 +777,21 @@
 }
 
 @media screen and (max-width: 500px) {
+    .resource-hero-section{
+        padding: 100px 20px;
+    }
+    .resource-feature-grid-section {
+        padding: 5rem 20px;
+    }
+    .resource-timeline-section{
+        padding: 6rem 20px;
+    }
+    .resource-awards-glow-section{
+        padding: 6rem 20px !important;
+    }
+    .resource-staggered-insights-section{
+        padding: 6rem 20px !important;
+    }
     .resource-timeline-container {
         padding-left: 30px;
         margin-top: 2.5rem;
@@ -855,7 +885,7 @@
    ========================================================================== */
 .resource-awards-glow-section {
     background-color: #ffffff;
-    padding: 6rem 0;
+    padding: 6rem 100px;
 }
 
 .resource-chromatic-glow-grid {
@@ -1194,7 +1224,7 @@
 
 .resource-staggered-insights-section {
     background-color: #f6f8fa;
-    padding: 6rem 0 10rem 0;
+    padding: 6rem 100px 10rem 100px;
 }
 
 .resource-insights-staggered-grid {
