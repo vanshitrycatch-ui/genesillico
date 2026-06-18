@@ -434,21 +434,28 @@
 }
 
 .platformSection3-header h2 {
-  font-size: 55px;
-  line-height: 1;
-  font-weight: 600;
-  color: #071d46;
+font-size: 55px;
+    line-height: 1.1;
+    font-weight: 300;
+    color: #091c43;
   margin-bottom: 20px;
 }
 
 .platformSection3-header h2 span {
   display: block;
-  color: #5d74d4;
+    color: #5d74d4;
+    font-weight: 200;
+    font-family: "TeX Gyre Pagella", serif;
+    margin-top: 5px;
+
 }
 
 .platformSection3-header p {
-  color: #666;
-  margin-bottom: 30px;
+  margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #222;
+
   max-width: 600px;
 }
 
@@ -613,17 +620,6 @@
     }
 
 }
-/* @keyframes platformSection3Draw {
-
-  from {
-    stroke-dashoffset: 1000;
-  }
-
-  to {
-    stroke-dashoffset: 0;
-  }
-
-} */
 
 .platformSection3-agent {
 
@@ -687,26 +683,32 @@
 
 .platformSection3-agent-top {
   border: 3px solid #54bff6;
+  box-shadow: 0 0 20px rgba(84, 191, 246, 0.6);
 }
 
 .platformSection3-agent-top-right {
   border: 3px solid #b48cff;
+  box-shadow: 0 0 20px rgba(180, 140, 255, 0.6);
 }
 
 .platformSection3-agent-bottom-right {
   border: 3px solid #f06ff4;
+  box-shadow: 0 0 20px rgba(240, 111, 244, 0.6);
 }
 
 .platformSection3-agent-bottom {
   border: 3px solid #6f8cff;
+  box-shadow: 0 0 20px rgba(111, 140, 255, 0.6);
 }
 
 .platformSection3-agent-bottom-left {
   border: 3px solid #f2b2b2;
+  box-shadow: 0 0 20px rgba(242, 178, 178, 0.6);
 }
 
 .platformSection3-agent-top-left {
   border: 3px solid #52c98f;
+  box-shadow: 0 0 20px rgba(82, 201, 143, 0.6);
 }
 
 /* ======================= Section3 end============= */
@@ -731,12 +733,21 @@
   margin-bottom: 50px;
 }
 
-.trustStack-header h2 {
+/* .trustStack-header h2 {
   color: #fff;
   font-size: 50px;
   line-height: 1.05;
   font-weight: 300;
   margin-bottom: 20px;
+} */
+
+.trustStack-header h2{
+      margin-top: 20px;
+    font-size: 55px;
+    line-height: 1.05;
+    color: white;
+    font-weight: 400;
+    /* max-width: 700px; */
 }
 
 .trustStack-header h2 span {
@@ -745,9 +756,11 @@
 }
 
 .trustStack-header p {
-  color: rgba(255, 255, 255, .7);
-  max-width: 700px;
-  line-height: 1.8;
+margin-top: 20px;
+    max-width: 650px;
+    color: rgba(255, 255, 255, .82);
+    font-size: 18px;
+    line-height: 1.7;
 }
 
 /* ===================================
@@ -1472,27 +1485,57 @@
   /* SECTION 3 */
 
   .platformSection3 {
+    flex-direction: column;
+    align-items: center;
     gap: 40px;
   }
-
+   .platformSection3-left{
+    width: 100%;
+   }
   .platformSection3-header h2 {
     font-size: 48px;
   }
 
-  .platformSection3-orbit {
-    width: 500px;
-    height: 500px;
-  }
+  /* .platformSection3-orbit {
+    width: 550px;
+    height: 550px;
+  } */
 
   .platformSection3-human {
     width: 170px;
   }
 
-  .platformSection3-agent {
-    width: 140px;
-    font-size: 12px;
-  }
+  .platformSection3-agent-top {
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
 
+.platformSection3-agent-top-right {
+  top: 100px;
+  right: -20px;
+}
+
+.platformSection3-agent-bottom-right {
+  bottom: 100px;
+  right: -20px;
+}
+
+.platformSection3-agent-bottom {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.platformSection3-agent-bottom-left {
+  bottom: 100px;
+  left: 0pz;
+}
+
+.platformSection3-agent-top-left {
+  top: 100px;
+  left: -0px;
+}
   /* SECTION 4 */
 
   .trustStack-header h2 {
@@ -1506,8 +1549,8 @@
   }
 
   /* SECTION 6 */
-
+     
   .platformSection6-quote {
-    font-size: 48px;
+    font-size: 38px;
   }
 }
