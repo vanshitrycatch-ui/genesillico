@@ -293,12 +293,24 @@
      padding: 100px;
      gap: 2rem;
      position: relative;
+    background-color: #071d46;
+    overflow: hidden;
+
      /* background: #07162c; */
      /* background: linear-gradient(120deg, #112647 0%, #112647 60%, #2F4B7D 100%); */
-     background: radial-gradient(circle at 50% 50%, #152946 0%, #0a111c 100%);
-
+     /* background: radial-gradient(circle at 50% 50%, #152946 0%, #0a111c 100%); */
  }
-
+.science-section-1-hero::before{
+      content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0, 212, 168, 0.12) 0%, transparent 70%);
+    top: -120px;
+    right: -100px;
+    pointer-events: none;
+}
  .science-section-1-hero-content {
      flex: 0 0 45%;
      z-index: 5;
