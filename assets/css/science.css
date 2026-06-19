@@ -145,7 +145,7 @@
      border-radius: 20px;
      overflow: hidden;
      box-shadow: 0 40px 100px -20px rgba(11, 35, 69, 0.2);
-     border: 8px solid rgba(59, 130, 246, 0.4);
+     border: 6px solid rgba(59, 130, 246, 0.4);
      /* Glass-like border accent */
  }
 
@@ -153,7 +153,7 @@
      position: relative;
      width: 100%;
      height: 100%;
-     background: #000;
+     /* background: #000; */
  }
 
  .science-video-asset {
