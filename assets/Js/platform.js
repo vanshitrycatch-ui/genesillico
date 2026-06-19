@@ -1,125 +1,207 @@
 
-// const platformItems = document.querySelectorAll(".platformSection3Item");
 
-// platformItems.forEach(item => {
+/* ====================================
+   PLATFORM HERO PROGRESS BAR
+==================================== */
 
-//   const btn = item.querySelector(".platformSection3Title");
+const treatmentCard =
+  document.querySelector(".platformhero-treatment-card");
 
-//   btn.addEventListener("click", () => {
+if (treatmentCard) {
 
-//     item.classList.toggle("active");
+  const progressObserver =
+    new IntersectionObserver((entries) => {
 
-//   });
+      entries.forEach(entry => {
 
-// });
+        if (entry.isIntersecting) {
 
+          const bars =
+            treatmentCard.querySelectorAll(
+              ".platformhero-progress-fill"
+            );
 
-// const platformSection3Items =
-// document.querySelectorAll(".platformSection3-item");
+          bars.forEach(bar => {
 
-// platformSection3Items.forEach(item => {
+            const width =
+              bar.dataset.width;
 
-//     const trigger =
-//     item.querySelector(".platformSection3-trigger");
+            bar.style.width =
+              width + "%";
 
-//     trigger.addEventListener("click", () => {
+          });
 
-//         item.classList.toggle("active");
+          const counters =
+            treatmentCard.querySelectorAll(
+              ".platformhero-percent"
+            );
 
-//         const icon =
-//         item.querySelector(".platformSection3-icon");
+          counters.forEach(counter => {
 
-//         icon.textContent =
-//         item.classList.contains("active")
-//         ? "−"
-//         : "+";
+            const target =
+              parseInt(counter.dataset.value);
 
-//     });
+            let count = 0;
 
-// });
+            const interval =
+              setInterval(() => {
 
-// section 3 
-const platformSection3Items =
-document.querySelectorAll(".platformSection3-item");
+                count++;
 
-   platformSection3Items.forEach(item => {
+                counter.innerText =
+                  count + "%";
 
-    const trigger =
-        item.querySelector(".platformSection3-trigger");
+                if (count >= target) {
 
-    const content =
-        item.querySelector(".platformSection3-content");
+                  clearInterval(interval);
 
-    const icon =
-        item.querySelector(".platformSection3-icon");
+                }
 
-    trigger.addEventListener("click", () => {
+              }, 20);
 
-        const isOpen =
-            item.classList.contains("active");
+          });
 
-        if (isOpen) {
+          progressObserver.unobserve(entry.target);
 
-            item.classList.remove("active");
-
-            content.style.maxHeight = null;
-
-            icon.textContent = "+";
-
-        } else {
-
-            item.classList.add("active");
-
-            content.style.maxHeight =
-                content.scrollHeight + "px";
-
-            icon.textContent = "−";
         }
 
+      });
+
+    }, {
+      threshold: 0.5
     });
 
-});
+  progressObserver.observe(treatmentCard);
+
+}
 
 
-// secion 4
+/* ====================================
+   PLATFORM SECTION 3 ACCORDION
+==================================== */
 
-const timelineItems = document.querySelectorAll(".timeline-item");
-const timelineLine = document.querySelector(".trustLine");
-
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-
-      if (entry.isIntersecting) {
-        entry.target.classList.add("active");
-      }
-
-    });
-  },
-  {
-    threshold: 0.2
-  }
-);
-
-timelineItems.forEach((item) => {
-  observer.observe(item);
-});
-
-/* Timeline Line Grow Animation */
-
-window.addEventListener("scroll", () => {
-
-  const timeline = document.querySelector(".trustTimeline");
-
-  const rect = timeline.getBoundingClientRect();
-
-  const visible = window.innerHeight - rect.top;
-
-  const height = Math.min(
-    visible,
-    timeline.offsetHeight
+const platformSection3Items =
+  document.querySelectorAll(
+    ".platformSection3-item"
   );
 
-  timelineLine.style.height = `${height}px`;
+platformSection3Items.forEach(item => {
+
+  const trigger =
+    item.querySelector(
+      ".platformSection3-trigger"
+    );
+
+  const content =
+    item.querySelector(
+      ".platformSection3-content"
+    );
+
+  const icon =
+    item.querySelector(
+      ".platformSection3-icon"
+    );
+
+  trigger.addEventListener("click", () => {
+
+    const isOpen =
+      item.classList.contains("active");
+
+    if (isOpen) {
+
+      item.classList.remove("active");
+
+      content.style.maxHeight = null;
+
+      icon.textContent = "+";
+
+    } else {
+
+      item.classList.add("active");
+
+      content.style.maxHeight =
+        content.scrollHeight + "px";
+
+      icon.textContent = "−";
+
+    }
+
+  });
 
 });
+
+
+/* ====================================
+   TIMELINE ANIMATION
+==================================== */
+
+const timelineItems =
+  document.querySelectorAll(".timeline-item");
+
+const timelineLine =
+  document.querySelector(".trustLine");
+
+if (timelineItems.length > 0) {
+
+  const timelineObserver =
+    new IntersectionObserver((entries) => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add(
+            "active"
+          );
+
+        }
+
+      });
+
+    }, {
+      threshold: 0.2
+    });
+
+  timelineItems.forEach(item => {
+
+    timelineObserver.observe(item);
+
+  });
+
+}
+
+
+/* ====================================
+   TIMELINE LINE GROW
+==================================== */
+
+if (timelineLine) {
+
+  window.addEventListener("scroll", () => {
+
+    const timeline =
+      document.querySelector(
+        ".trustTimeline"
+      );
+
+    if (!timeline) return;
+
+    const rect =
+      timeline.getBoundingClientRect();
+
+    const visible =
+      window.innerHeight - rect.top;
+
+    const height =
+      Math.min(
+        visible,
+        timeline.offsetHeight
+      );
+
+    timelineLine.style.height =
+      `${height}px`;
+
+  });
+
+}
+
