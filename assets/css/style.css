@@ -66,3 +66,130 @@ p {
     /* color: #0DB68D; */
     color: #53D0A5;
 }
+
+/* ==========================================
+   COMMON CARD SYSTEM
+   Used by Home + Platform Pages
+========================================== */
+
+.card {
+  position: relative;
+  min-height: 300px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 20px rgba(6, 29, 70, 0.07),
+    0 1px 4px rgba(6, 29, 70, 0.04);
+
+  transition:
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+
+  box-shadow:
+    0 20px 40px rgba(6, 29, 70, 0.12),
+    0 4px 12px rgba(6, 29, 70, 0.05);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 24px;
+  transition: 0.35s;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+
+.card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1f2228;
+  font-family: "TeX Gyre Pagella", serif;
+}
+
+/* ==========================================
+   COLOR VARIANTS
+========================================== */
+
+.greenCard {
+  border: 1px solid #57c49a;
+  border-top-width: 6px;
+}
+
+.greenCard h3 {
+  color: #57c49a;
+}
+
+.blueCard {
+  border: 1px solid #6686ff;
+  border-top-width: 6px;
+}
+
+.blueCard h3 {
+  color: #6686ff;
+}
+
+.purpleCard {
+  border: 1px solid #a47bc8;
+  border-top-width: 6px;
+}
+
+.purpleCard h3 {
+  color: #a47bc8;
+}
+
+.cyanCard {
+  border: 1px solid #56cfff;
+  border-top-width: 6px;
+}
+
+.cyanCard h3 {
+  color: #56cfff;
+}
+
+/* ==========================================
+   HOVER GLOWS
+========================================== */
+
+.greenCard:hover {
+  box-shadow:
+    0 0 15px rgba(139, 235, 198, 0.4),
+    0 0 35px rgba(171, 224, 204, 0.25),
+    0 0 60px rgba(171, 224, 204, 0.15);
+}
+
+.blueCard:hover {
+  box-shadow:
+    0 0 15px rgba(102, 134, 255, 0.45),
+    0 0 35px rgba(102, 134, 255, 0.25),
+    0 0 60px rgba(102, 134, 255, 0.15);
+}
+
+.purpleCard:hover {
+  box-shadow:
+    0 0 15px rgba(204, 166, 238, 0.4),
+    0 0 35px rgba(204, 166, 238, 0.25),
+    0 0 60px rgba(204, 166, 238, 0.15);
+}
+
+.cyanCard:hover {
+  box-shadow:
+    0 0 15px rgba(86, 207, 255, 0.45),
+    0 0 35px rgba(86, 207, 255, 0.25),
+    0 0 60px rgba(86, 207, 255, 0.15);
+}
