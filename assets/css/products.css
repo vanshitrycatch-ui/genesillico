@@ -1481,29 +1481,83 @@ h6 {
 
 .section2_feature {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: auto 1fr auto;
     grid-template-rows: auto auto;
-    column-gap: 12px;
-    row-gap: 3px;
-    padding: 14px 0;
-    border-bottom: 1px solid #e8edf4;
+    column-gap: 20px;
+    row-gap: 4px;
+    padding: 22px 28px;
+    border-bottom: 1px solid #eef2f6;
+
+    margin-bottom: 16px;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.section2_feature:hover {
+
+    transform: translateY(-2px);
+}
+
+.section2-new {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    row-gap: 4px;
+    padding: 22px 28px;
+    border: 1px solid #eef2f6;
+    border-radius: 24px;
+    margin-bottom: 16px;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.section2_feature_dot {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: center;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Individual Dot Colors */
+.dot_breast {
+    background: #eec0f4;
+}
+
+.dot_lung {
+    background: #4fc3f7;
+}
+
+.dot_colorectal {
+    background: #11b78d;
+}
+
+.dot_ovarian {
+    background: #b39ddb;
+}
+
+.dot_liver {
+    background: #ffccbc;
 }
 
 .section2_feature_title {
-    grid-column: 1;
+    grid-column: 2;
     grid-row: 1;
     color: #071d46;
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 700;
     font-family: "Manrope", sans-serif;
     display: block;
 }
 
 .section2_feature_text {
-    grid-column: 1;
+    grid-column: 2;
     grid-row: 2;
     color: #5f6978;
-    font-size: 13.5px;
+    font-size: 14px;
     line-height: 1.65;
     font-family: "Manrope", sans-serif;
     display: block;
@@ -1511,7 +1565,7 @@ h6 {
 
 /* Badges */
 .section2_feature_badge {
-    grid-column: 2;
+    grid-column: 3;
     grid-row: 1 / 3;
     align-self: center;
     padding: 4px 12px;
