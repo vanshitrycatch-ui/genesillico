@@ -11,16 +11,6 @@
     display: flex;
     align-items: center;
     padding: 100px;
-    /* background:
-        radial-gradient(circle at top right,
-            rgba(110,130,255,.25),
-            transparent 45%),
-        linear-gradient(
-            90deg,
-            #08224d 0%,
-            #15356f 55%,
-            #2d4e98 100%
-        ); */
     background-color: #071d46;
 }
 

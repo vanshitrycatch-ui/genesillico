@@ -937,7 +937,7 @@ section 2 css start============
   align-items: stretch;
 }
 
-.section4_card {
+/* .section4_card {
   position: relative;
   min-height: 300px;
   background: #ffffff;
@@ -952,49 +952,45 @@ section 2 css start============
     transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
     box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
   overflow: hidden;
-}
+} */
 
-.section4_card:hover::before {
+/* .section4_card:hover::before {
   left: 150%;
   transition: left 0.65s cubic-bezier(0.25, 1, 0.5, 1);
-}
+} */
 
-.section4_card:hover {
+/* .section4_card:hover {
   transform: translateY(-8px) scale(1.01);
   box-shadow:
     0 20px 40px rgba(6, 29, 70, 0.12),
     0 4px 12px rgba(6, 29, 70, 0.05);
-}
+} */
 
-.card-icon {
+/* .card-icon {
   width: 70px;
   height: 70px;
 
   margin-bottom: 24px;
 
   transition: 0.35s;
-}
+} */
 
-.section4_card h3 {
+/* .section4_card h3 {
   font-size: 20px;
   font-weight: 700;
   margin-bottom: 10px;
   font-family: "Manrope", sans-serif;
-}
+} */
 
 .section4_card p {
-  font-size: 15px;
-  line-height: 1.5;
-  color: #586171;
   flex-grow: 1;
-  font-family: "TeX Gyre Pagella", serif;
 }
 
 /* ==========================
    PRODUCT CARD COLORS
 ========================== */
 
-.prodGreen {
+/* .prodGreen {
   border: 1px solid #57c49a;
   border-top-width: 6px;
 }
@@ -1056,7 +1052,7 @@ section 2 css start============
     0 0 15px rgba(86, 207, 255, 0.45),
     0 0 35px rgba(86, 207, 255, 0.25),
     0 0 60px rgba(86, 207, 255, 0.15);
-}
+} */
 
 /* ==========================
    BOTTOM BANNER
