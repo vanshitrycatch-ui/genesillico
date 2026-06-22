@@ -1774,3 +1774,36 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+
+
+
+
+
+.resource-feature-grid-section, .resource-timeline-section, .resource-awards-glow-section, .resource-staggered-insights-section{
+    padding: 5rem 100px;
+}
+
+
+
+
+
+@media screen and (max-width: 800px)  {
+    .resource-feature-grid-section, .resource-timeline-section, .resource-awards-glow-section, .resource-staggered-insights-section{
+    padding: 5rem 40px;
+}
+.resource-hero-section{
+    padding: 100px 40px;
+}
+}
+
+
+@media screen and (max-width: 500px)  {
+    .resource-feature-grid-section, .resource-timeline-section, .resource-awards-glow-section, .resource-staggered-insights-section{
+    padding: 5rem 10px;
+}
+.resource-hero-section{
+    padding: 100px 10px;
+}
+
+}
