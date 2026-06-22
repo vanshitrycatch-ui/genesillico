@@ -1,0 +1,81 @@
+/* CTA ROBUST ISOLATED */
+section.home-page-cta {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    min-height: 400px !important;
+    padding: 140px 0 !important;
+    margin: 0 !important;
+    background: linear-gradient(135deg, #0d2b57 0%, #1d3d7a 50%, #28498d 100%) !important;
+    z-index: 99 !important;
+    clear: both !important;
+}
+
+.home-page-cta-container {
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 0 20px !important;
+    position: relative !important;
+    z-index: 100 !important;
+    text-align: center !important;
+}
+
+h2.home-page-cta-title {
+    font-size: 55px !important;
+    font-family: "TeX Gyre Pagella", serif !important;
+    line-height: 1.1 !important;
+    color: #ffffff !important;
+    margin-bottom: 25px !important;
+    display: block !important;
+}
+
+h2.home-page-cta-title span {
+    font-family: 'Tex gyre pagella', 'serif' !important;
+}
+
+p.home-page-cta-description {
+    color: rgba(255, 255, 255, 0.95) !important;
+    font-size: 18px !important;
+    font-family: "Manrope", sans-serif !important;
+    max-width: 700px !important;
+    margin: 0 auto 40px !important;
+    line-height: 1.6 !important;
+}
+
+.home-page-cta_buttons {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.home-page-cta_buttons_row {
+    display: flex !important;
+    gap: 20px !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+}
+
+a.home-page-cta_btn_secondary {
+    display: inline-block !important;
+    padding: 16px 36px !important;
+    border-radius: 50px !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease-in-out !important;
+    backdrop-filter: blur(10px) !important;
+    white-space: nowrap !important;
+}
+
+a.home-page-cta_btn_secondary:hover {
+    background: rgba(255, 255, 255, 0.25) !important;
+    border-color: rgba(255, 255, 255, 0.7) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3) !important;
+}
