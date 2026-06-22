@@ -1,10 +1,77 @@
-.hero {
+/* ==========================================================================
+   Home Page Specific Styles
+   ========================================================================== */
+
+/* --- Typography Standards --- */
+h1 {
+  font-size: 55px;
+  font-family: "TeX Gyre Pagella", serif !important;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "TeX Gyre Pagella", serif !important;
+}
+
+p,
+span,
+li,
+a,
+button,
+input,
+textarea,
+label {
+  font-family: "Manrope", sans-serif !important;
+}
+
+
+/* --- On-scroll reveal animations --- */
+.home-page-gs-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  visibility: hidden;
+}
+
+.home-page-gs-reveal.home-page-gs-reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.home-page-gs-reveal-stagger>* {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger>* {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.home-page-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.home-page-delay-2 {
+  transition-delay: 0.2s;
+}
+
+.home-page-delay-3 {
+  transition-delay: 0.3s;
+}
+
+.home-page-hero {
   position: relative;
   height: 100vh;
   overflow: hidden;
 }
 
-#heroBgVideo {
+#home-page-heroBgVideo {
   position: absolute;
   top: 0;
   left: 0;
@@ -14,7 +81,7 @@
   z-index: 0;
 }
 
-.bgOverlay {
+.home-page-bgOverlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg,
@@ -25,7 +92,7 @@
   z-index: 1;
 }
 
-.heroContent {
+.home-page-heroContent {
   position: relative;
   z-index: 2;
   height: 100vh;
@@ -37,23 +104,24 @@
   padding-left: 100px;
 }
 
-.heroContent h1 {
-  font-size: 50px;
+.home-page-heroContent h1 {
+  font-size: 55px;
   font-weight: 100;
 }
 
-.heroContent span {
+.home-page-heroContent span {
   color: var(--primary-color);
+  font-family: 'Tex gyre pagella', 'serif' !important;
 }
 
-.heroContent p {
-  font-size: 20px;
+.home-page-heroContent p {
+  font-size: 18px;
   line-height: 1.8;
   letter-spacing: 0;
   margin-top: 25px;
 }
 
-.hero-tag {
+.home-page-hero-tag {
   width: fit-content;
   display: flex;
   align-items: center;
@@ -79,7 +147,11 @@
   backdrop-filter: blur(8px);
 }
 
-.tagDot {
+.home-page-hero-tag h1 span {
+  font-family: 'Tex gyre pagella', 'serif' !important;
+}
+
+.home-page-tagDot {
   width: 8px;
   height: 8px;
 
@@ -88,13 +160,13 @@
   background: #42ff9e;
 }
 
-.hero-buttons {
+.home-page-hero-buttons {
   display: flex;
   gap: 15px;
   margin-top: 30px;
 }
 
-.access-btn {
+.home-page-access-btn {
   position: relative;
   overflow: hidden;
   padding: 10px 20px;
@@ -110,7 +182,7 @@
   min-width: max-content;
 }
 
-.access-btn::before {
+.home-page-access-btn::before {
   content: "";
   position: absolute;
   top: 0;
@@ -127,20 +199,20 @@
   transition: left 0.6s ease;
 }
 
-.access-btn:hover {
+.home-page-access-btn:hover {
   background: var(--bg-color);
   box-shadow:
     0 0 12px rgba(53, 214, 255, 0.25),
     inset 0 0 12px rgba(53, 214, 255, 0.08);
 }
 
-.access-btn:hover::before {
+.home-page-access-btn:hover::before {
   left: 130%;
 }
 
 /* ================= VIDEO MODAL ================= */
 
-.video-modal {
+.home-page-video-modal {
   display: none;
   position: fixed;
   inset: 0;
@@ -152,11 +224,11 @@
   padding: 20px;
 }
 
-.video-modal.active {
+.home-page-video-modal.active {
   display: flex;
 }
 
-.video-modal-content {
+.home-page-video-modal-content {
   position: relative;
   width: 90%;
   max-width: 1000px;
@@ -164,43 +236,44 @@
   overflow: visible;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
-.video-modal-content iframe {
+
+.home-page-video-modal-content iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
   border: none;
   border-radius: 12px;
 }
 
-.video-modal video {
+.home-page-video-modal video {
   width: 100%;
   display: block;
   border-radius: 16px;
 }
 
 
-.close-modal {
-    position: absolute;
-    top: -15px;
-    right: -15px;
+.home-page-close-modal {
+  position: absolute;
+  top: -15px;
+  right: -15px;
 
-    width: 40px;
-    height: 40px;
+  width: 40px;
+  height: 40px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    background: rgba(0, 0, 0, 0.8);
-    border-radius: 50%;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 50%;
 
-    color: #fff;
-    font-size: 28px;
-    cursor: pointer;
-    z-index: 10000;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 10000;
 }
 
 
-.close-modal:hover {
+.home-page-close-modal:hover {
   transform: scale(1.1);
   border-color: #35d6ff;
 }
@@ -209,20 +282,20 @@
 section 2 css start============
  */
 
-.homeSection2 {
+.home-page-homeSection2 {
   /* margin: 40px; */
   background: #f1f2f4;
   padding: 100px;
 }
 
-.section2-section {
+.home-page-section2-section {
   background: #b3b5b9;
   text-align: center;
 }
 
 
-.section2-title {
-  font-size: 50px;
+.home-page-section2-title {
+  font-size: 55px;
 
   line-height: 1.15;
   font-weight: 300;
@@ -233,7 +306,7 @@ section 2 css start============
   margin: 0 auto 30px;
 }
 
-.section2-title span {
+.home-page-section2-title span {
   display: block;
   color: #7f97ff;
   font-style: italic;
@@ -243,14 +316,14 @@ section 2 css start============
   font-family: "TeX Gyre Pagella", serif;
 }
 
-.statsGrid {
+.home-page-statsGrid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   margin-top: 10px;
 }
 
-.stat-card {
+.home-page-stat-card {
   /* background: white; */
   border-radius: 20px;
   padding: 0px 20px;
@@ -261,85 +334,85 @@ section 2 css start============
   align-items: center;
 }
 
-.stat-card h3 {
-  font-size: 50px;
+.home-page-stat-card h3 {
+  font-size: 55px;
   font-weight: 900;
   margin-bottom: 10px;
 }
 
-.stat-card h4 {
+.home-page-stat-card h4 {
   font-size: 14px;
   margin-bottom: 20px;
   font-weight: 300;
   font-family: "Manrope", sans-serif;
 }
 
-.stat-card p {
+.home-page-stat-card p {
   font-size: 14px;
   text-align: center;
 }
 
-.cardOne-blue {
+.home-page-cardOne-blue {
   border: 1px solid #7590ff;
   background: rgba(117, 145, 255, 0.091);
 }
 
-.cardOne-blue h3,
-.cardOne-blue h4 {
+.home-page-cardOne-blue h3,
+.home-page-cardOne-blue h4 {
   color: #5272ee;
 }
 
-.cardOne-blue h4 {
+.home-page-cardOne-blue h4 {
   font-weight: 800;
   letter-spacing: 0.5px;
 }
 
-.cardSecond-purple {
+.home-page-cardSecond-purple {
   border: 1px solid #b48ad8;
   background: rgba(165, 136, 192, 0.097);
 }
 
-.cardSecond-purple h3,
-.cardSecond-purple h4 {
+.home-page-cardSecond-purple h3,
+.home-page-cardSecond-purple h4 {
   color: #9059c0;
 }
 
-.cardSecond-purple h4 {
+.home-page-cardSecond-purple h4 {
   font-weight: 800;
   letter-spacing: 0.5px;
 }
 
-.cardThird-green {
+.home-page-cardThird-green {
   border: 1px solid #53d0a5;
   background: rgba(79, 185, 148, 0.082);
 }
 
-.cardThird-green h3,
-.cardThird-green h4 {
+.home-page-cardThird-green h3,
+.home-page-cardThird-green h4 {
   color: #18a473;
 }
 
-.cardThird-green h4 {
+.home-page-cardThird-green h4 {
   font-weight: 800;
   letter-spacing: 0.5px;
 }
 
-.cardFourth-cyan {
+.home-page-cardFourth-cyan {
   border: 1px solid #54c8ff;
   background: rgba(84, 201, 255, 0.069);
 }
 
-.cardFourth-cyan h3,
-.cardFourth-cyan h4 {
+.home-page-cardFourth-cyan h3,
+.home-page-cardFourth-cyan h4 {
   color: #28aeed;
 }
 
-.cardFourth-cyan h4 {
+.home-page-cardFourth-cyan h4 {
   font-weight: 800;
   letter-spacing: 0.5px;
 }
 
-.section2-bottom {
+.home-page-section2-bottom {
   margin-top: 50px;
   /* background: #081f4d; */
   background: linear-gradient(90deg,
@@ -360,7 +433,7 @@ section 2 css start============
 /* ======================================== section 2 end=========================== */
 /* ===========================section 3 start ==================================== */
 
-.homeSection3 {
+.home-page-homeSection3 {
   padding: 100px;
   background: linear-gradient(90deg,
       #081d4f 0%,
@@ -370,7 +443,7 @@ section 2 css start============
   overflow: hidden;
 }
 
-.homeSection3Container {
+.home-page-homeSection3Container {
   max-width: 1500px;
   margin: auto;
   display: grid;
@@ -381,19 +454,20 @@ section 2 css start============
 
 /* LEFT */
 
-.homeSection3Heading {
+.home-page-homeSection3Heading {
   font-size: 52px;
   font-weight: 100;
   line-height: 1.1;
   color: white;
 }
 
-.homeSection3Heading span {
+.home-page-homeSection3Heading span {
   display: block;
   color: #baf4ff;
+  font-family: 'TeX Gyre Pagella', serif !important;
 }
 
-.homeSection3Text {
+.home-page-homeSection3Text {
   margin-top: 30px;
   max-width: 600px;
   color: rgba(255, 255, 255, 0.688);
@@ -405,20 +479,20 @@ section 2 css start============
    SECTION 3 BULLETS
 ========================= */
 
-.homeSection3bullets {
+.home-page-homeSection3bullets {
   display: flex;
   flex-direction: column;
   gap: 16px;
   margin: 30px 0 40px;
 }
 
-.homeSection3Bullet {
+.home-page-homeSection3Bullet {
   display: flex;
   align-items: center;
   gap: 14px;
 }
 
-.homeSection3Bullet p {
+.home-page-homeSection3Bullet p {
   margin: 0;
   color: rgba(255, 255, 255, .9);
   font-size: 18px;
@@ -427,7 +501,7 @@ section 2 css start============
 
 /* DOTS */
 
-.bulletDot {
+.home-page-bulletDot {
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -436,27 +510,27 @@ section 2 css start============
 
 /* COLORS */
 
-.dotMint {
+.home-page-dotMint {
   background: #8EF5E8;
   box-shadow: 0 0 10px rgba(142, 245, 232, .8);
 }
 
-.dotBlue {
+.home-page-dotBlue {
   background: #6E8BFF;
   box-shadow: 0 0 10px rgba(110, 139, 255, .8);
 }
 
-.dotPurple {
+.home-page-dotPurple {
   background: #C69BFF;
   box-shadow: 0 0 10px rgba(198, 155, 255, .8);
 }
 
-.dotCyan {
+.home-page-dotCyan {
   background: #A7F5FF;
   box-shadow: 0 0 10px rgba(167, 245, 255, .8);
 }
 
-.homeSection3Btn {
+.home-page-homeSection3Btn {
   position: relative;
   margin-top: 15px;
   padding: 15px 35px;
@@ -474,7 +548,7 @@ section 2 css start============
 
 /* Hover */
 
-.homeSection3Btn:hover {
+.home-page-homeSection3Btn:hover {
   color: #42ff9e;
 
   background: rgba(66, 255, 158, 0.08);
@@ -486,7 +560,7 @@ section 2 css start============
 
 /* Stars */
 
-.star {
+.home-page-star {
   position: absolute;
 
   color: #6bcfff;
@@ -504,12 +578,12 @@ section 2 css start============
   transition: all 0.8s cubic-bezier(0.17, 0.67, 0.31, 1.35);
 }
 
-.star1,
-.star2,
-.star3,
-.star4,
-.star5,
-.star6 {
+.home-page-star1,
+.home-page-star2,
+.home-page-star3,
+.home-page-star4,
+.home-page-star5,
+.home-page-star6 {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -517,61 +591,61 @@ section 2 css start============
 
 /* Sizes */
 
-.star1 {
+.home-page-star1 {
   font-size: 22px;
 }
 
-.star2 {
+.home-page-star2 {
   font-size: 16px;
 }
 
-.star3 {
+.home-page-star3 {
   font-size: 10px;
 }
 
-.star4 {
+.home-page-star4 {
   font-size: 14px;
 }
 
-.star5 {
+.home-page-star5 {
   font-size: 18px;
 }
 
-.star6 {
+.home-page-star6 {
   font-size: 12px;
 }
 
-.homeSection3Btn:hover .star1 {
+.home-page-homeSection3Btn:hover .home-page-star1 {
   opacity: 1;
   top: -10px;
   left: -1px;
 }
 
-.homeSection3Btn:hover .star2 {
+.home-page-homeSection3Btn:hover .home-page-star2 {
   opacity: 1;
   top: -5px;
   left: 30%;
 }
 
-.homeSection3Btn:hover .star3 {
+.home-page-homeSection3Btn:hover .home-page-star3 {
   opacity: 1;
   top: 80%;
   left: -1px;
 }
 
-.homeSection3Btn:hover .star4 {
+.home-page-homeSection3Btn:hover .home-page-star4 {
   opacity: 1;
   top: 15%;
   left: 105%;
 }
 
-.homeSection3Btn:hover .star5 {
+.home-page-homeSection3Btn:hover .home-page-star5 {
   opacity: 1;
   top: 100%;
   left: 85%;
 }
 
-.homeSection3Btn:hover .star6 {
+.home-page-homeSection3Btn:hover .home-page-star6 {
   opacity: 1;
   top: -0px;
   left: 80%;
@@ -579,12 +653,12 @@ section 2 css start============
 
 /* RIGHT */
 
-.homeSection3Visual {
+.home-page-homeSection3Visual {
   display: flex;
   justify-content: center;
 }
 
-.homeSection3Twin {
+.home-page-homeSection3Twin {
   position: relative;
 
   width: 450px;
@@ -593,7 +667,7 @@ section 2 css start============
 
 /* OUTER DOTTED RING */
 
-.homeSection3OuterRing {
+.home-page-homeSection3OuterRing {
   position: absolute;
   inset: 0;
 
@@ -603,28 +677,28 @@ section 2 css start============
   animation: rotateRing 40s linear infinite;
 }
 
-.homeSection3OuterRing {
+.home-page-homeSection3OuterRing {
   z-index: 1;
   inset: 0;
 }
 
-.homeSection3TextArcs {
+.home-page-homeSection3TextArcs {
   z-index: 2;
   inset: 8px;
 }
 
-.homeSection3MiddleRing {
+.home-page-homeSection3MiddleRing {
   z-index: 3;
   inset: 16px;
 }
 
-.homeSection3Circle {
+.home-page-homeSection3Circle {
   z-index: 5;
 }
 
 /* SOLID RING */
 
-.homeSection3MiddleRing {
+.home-page-homeSection3MiddleRing {
   position: absolute;
   inset: 40px;
 
@@ -636,14 +710,14 @@ section 2 css start============
 
 /* CURVED TEXT */
 
-.homeSection3TextArcs {
+.home-page-homeSection3TextArcs {
   position: absolute;
   inset: -65px;
   z-index: 4;
   animation: rotateRing 40s linear infinite;
 }
 
-.homeSection3TextArcs text {
+.home-page-homeSection3TextArcs text {
   fill: rgba(255, 255, 255, 0.45);
   font-size: 15px;
   letter-spacing: 4px;
@@ -652,15 +726,15 @@ section 2 css start============
   font-weight: 300;
 }
 
-.homeSection3TextArcs svg {
+.home-page-homeSection3TextArcs svg {
   width: 100%;
   height: 100%;
 }
 
-.arcText {
+.home-page-arcText {
   fill: rgba(255, 255, 255, 0.55);
 
-  font-size: 20px;
+  font-size: 18px;
 
   letter-spacing: 6px;
   text-transform: uppercase;
@@ -672,20 +746,20 @@ section 2 css start============
 
 /* CROSS LINES */
 
-.homeSection3Line,
-.homeSection3Diagonal {
+.home-page-homeSection3Line,
+.home-page-homeSection3Diagonal {
   position: absolute;
   background: rgba(255, 255, 255, 0.092);
 }
 
-.homeSection3Line.vertical {
+.home-page-homeSection3Line.home-page-vertical {
   width: 1px;
   height: 100%;
   left: 50%;
   top: -10%;
 }
 
-.homeSection3Line.horizontal {
+.home-page-homeSection3Line.home-page-horizontal {
   height: 1px;
   width: 120%;
 
@@ -693,24 +767,24 @@ section 2 css start============
   left: -10%;
 }
 
-.homeSection3Diagonal {
+.home-page-homeSection3Diagonal {
   width: 130%;
   height: 1px;
   left: -20%;
   top: 50%;
 }
 
-.diag1 {
+.home-page-diag1 {
   transform: rotate(45deg);
 }
 
-.diag2 {
+.home-page-diag2 {
   transform: rotate(-45deg);
 }
 
 /* NODES */
 
-.homeSection3Node {
+.home-page-homeSection3Node {
   position: absolute;
 
   width: 14px;
@@ -721,7 +795,7 @@ section 2 css start============
   animation: pulseNode 2s infinite;
 }
 
-.node1 {
+.home-page-node1 {
   left: -8px;
   top: 18px;
   background: #62ffb0;
@@ -731,7 +805,7 @@ section 2 css start============
     0 0 40px rgba(98, 255, 176, 0.8);
 }
 
-.node2 {
+.home-page-node2 {
   right: 28px;
   top: 12px;
   background: #fd7cd4;
@@ -741,7 +815,7 @@ section 2 css start============
     0 0 40px rgba(253, 124, 212, 0.8);
 }
 
-.node3 {
+.home-page-node3 {
   left: -12px;
   bottom: 10px;
   background: #ff85d8;
@@ -751,7 +825,7 @@ section 2 css start============
     0 0 40px rgba(255, 133, 216, 0.8);
 }
 
-.node4 {
+.home-page-node4 {
   right: 30px;
   bottom: 10px;
   background: #b8ffff;
@@ -763,7 +837,7 @@ section 2 css start============
 
 /* CENTER */
 
-.homeSection3Circle {
+.home-page-homeSection3Circle {
   position: absolute;
 
   width: 320px;
@@ -787,7 +861,7 @@ section 2 css start============
   box-shadow: 0 0 50px rgba(79, 132, 255, 0.4);
 }
 
-.homeSection3Circle::before {
+.home-page-homeSection3Circle::before {
   content: "";
 
   position: absolute;
@@ -797,7 +871,7 @@ section 2 css start============
   border: 1px solid rgba(120, 180, 255, 0.4);
 }
 
-.homeSection3Body {
+.home-page-homeSection3Body {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -805,7 +879,7 @@ section 2 css start============
 
 /* PARTICLES */
 
-.homeSection3Particle {
+.home-page-homeSection3Particle {
   position: absolute;
 
   width: 5px;
@@ -822,32 +896,32 @@ section 2 css start============
   animation: pulseParticle 2s infinite;
 }
 
-.p1 {
+.home-page-p1 {
   top: 110px;
   left: 110px;
 }
 
-.p2 {
+.home-page-p2 {
   top: 180px;
   right: 90px;
 }
 
-.p3 {
+.home-page-p3 {
   top: 220px;
   left: 130px;
 }
 
-.p4 {
+.home-page-p4 {
   top: 90px;
   right: 100px;
 }
 
-.p5 {
-  bottom: 110px;
+.home-page-p5 {
+  top: 110px;
   left: 140px;
 }
 
-.p6 {
+.home-page-p6 {
   top: 70px;
   right: 140px;
 }
@@ -889,7 +963,7 @@ section 2 css start============
 /* ========================== section 3 end ===================================== */
 
 /* ========================== section 4 start ========================== */
-.homeSection4 {
+.home-page-homeSection4 {
   padding: 100px;
   background: #f3f4f5;
 }
@@ -898,27 +972,27 @@ section 2 css start============
    HEADING
 ========================== */
 
-.section4-header {
+.home-page-section4-header {
   max-width: 1000px;
 }
 
-.section4-header h2 {
+.home-page-section4-header h2 {
   font-size: 55px;
   line-height: 1.1;
   font-weight: 300;
   color: #091c43;
 }
 
-.section4-header h2 span {
+.home-page-section4-header h2 span {
   display: block;
   color: #5d74d4;
   font-weight: 200;
-  font-family: "TeX Gyre Pagella", serif;
+  font-family: "TeX Gyre Pagella", serif !important;
 
   margin-top: 5px;
 }
 
-.section4-header p {
+.home-page-section4-header p {
   margin-top: 20px;
   font-size: 16px;
   line-height: 1.7;
@@ -929,7 +1003,7 @@ section 2 css start============
    CARDS
 ========================== */
 
-.section4-grid {
+.home-page-section4-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
@@ -976,13 +1050,13 @@ section 2 css start============
 } */
 
 /* .section4_card h3 {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   margin-bottom: 10px;
   font-family: "Manrope", sans-serif;
 } */
 
-.section4_card p {
+.home-page-section4_card p {
   flex-grow: 1;
 }
 
@@ -990,64 +1064,64 @@ section 2 css start============
    PRODUCT CARD COLORS
 ========================== */
 
-/* .prodGreen {
+/* .home-page-prodGreen {
   border: 1px solid #57c49a;
   border-top-width: 6px;
 }
 
-.prodGreen h3 {
+.home-page-prodGreen h3 {
   color: #57c49a;
 }
 
-.prodPurple {
+.home-page-prodPurple {
   border: 1px solid #a47bc8;
   border-top-width: 6px;
 }
 
-.prodPurple h3 {
+.home-page-prodPurple h3 {
   color: #a47bc8;
 }
 
-.prodBlue {
+.home-page-prodBlue {
   border: 1px solid #6686ff;
   border-top-width: 6px;
 }
 
-.prodBlue h3 {
+.home-page-prodBlue h3 {
   color: #6686ff;
 }
 
-.prodCyan {
+.home-page-prodCyan {
   border: 1px solid #56cfff;
   border-top-width: 6px;
 }
 
-.prodCyan h3 {
+.home-page-prodCyan h3 {
   color: #56cfff;
 }
 
-.prodGreen:hover {
+.home-page-prodGreen:hover {
   box-shadow:
     0 0 15px rgba(139, 235, 198, 0.4),
     0 0 35px rgba(171, 224, 204, 0.25),
     0 0 60px rgba(171, 224, 204, 0.15);
 }
 
-.prodPurple:hover {
+.home-page-prodPurple:hover {
   box-shadow:
     0 0 15px rgba(204, 166, 238, 0.4),
     0 0 35px rgba(204, 166, 238, 0.25),
     0 0 60px rgba(204, 166, 238, 0.15);
 }
 
-.prodBlue:hover {
+.home-page-prodBlue:hover {
   box-shadow:
     0 0 15px rgba(102, 134, 255, 0.45),
     0 0 35px rgba(102, 134, 255, 0.25),
     0 0 60px rgba(102, 134, 255, 0.15);
 }
 
-.prodCyan:hover {
+.home-page-prodCyan:hover {
   box-shadow:
     0 0 15px rgba(86, 207, 255, 0.45),
     0 0 35px rgba(86, 207, 255, 0.25),
@@ -1058,7 +1132,7 @@ section 2 css start============
    BOTTOM BANNER
 ========================== */
 
-.platform-banner {
+.home-page-platform-banner {
   margin-top: 35px;
   background: #0a2250;
   border-radius: 28px;
@@ -1071,31 +1145,31 @@ section 2 css start============
   color: white;
 }
 
-.banner-content span {
+.home-page-banner-content span {
   font-size: 14px;
   letter-spacing: 1px;
   font-weight: 100;
   color: #88cef1;
 }
 
-.banner-content h3 {
+.home-page-banner-content h3 {
   font-size: 35px;
   font-weight: 300;
   margin: 10px 0;
 }
 
-.banner-content p {
+.home-page-banner-content p {
   color: #d4d9e8;
 }
 
-.platform-content {
+.home-page-platform-content {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
 }
 
-.platform-list {
+.home-page-platform-list {
   display: flex;
   align-items: center;
   list-style: none;
@@ -1103,13 +1177,13 @@ section 2 css start============
   margin: 0;
 }
 
-.platform-list li {
+.home-page-platform-list li {
   display: flex;
   align-items: center;
   color: #d4d9e8;
 }
 
-.platform-list li:not(:first-child)::before {
+.home-page-platform-list li:not(:first-child)::before {
   content: "";
   width: 8px;
   height: 8px;
@@ -1121,7 +1195,7 @@ section 2 css start============
 /* ==========================
    BUTTON
 ========================== */
-.explore-btn {
+.home-page-explore-btn {
   position: relative;
   padding: 16px 32px;
   border-radius: 50px;
@@ -1134,7 +1208,7 @@ section 2 css start============
 }
 
 /* Rotating glow ring */
-.explore-btn::before {
+.home-page-explore-btn::before {
   content: "";
 
   position: absolute;
@@ -1155,7 +1229,7 @@ section 2 css start============
 }
 
 /* Inner mask */
-.explore-btn::after {
+.home-page-explore-btn::after {
   content: "";
 
   position: absolute;
@@ -1168,11 +1242,11 @@ section 2 css start============
   z-index: -1;
 }
 
-.explore-btn:hover::before {
+.home-page-explore-btn:hover::before {
   filter: blur(4px);
 }
 
-.explore-btn:hover {
+.home-page-explore-btn:hover {
   box-shadow:
     0 0 20px rgba(78, 217, 199, 0.4),
     0 0 40px rgba(78, 217, 199, 0.25);
@@ -1188,17 +1262,17 @@ section 2 css start============
 
 /*=========================== section 5 css start ==============================*/
 
-.section5 {
+.home-page-section5 {
   padding: 100px;
   background: #fff;
 }
 
-.section5-header {
+.home-page-section5-header {
   width: 100%;
   margin-bottom: 60px;
 }
 
-.section5-heading {
+.home-page-section5-heading {
   max-width: 1100px;
   font-size: 60px;
   line-height: 1.05;
@@ -1207,13 +1281,13 @@ section 2 css start============
   margin-top: 15px;
 }
 
-.section5-content {
+.home-page-section5-content {
   display: flex;
   justify-content: space-between;
   gap: 70px;
 }
 
-.section5-left {
+.home-page-section5-left {
   flex: 1;
 }
 
@@ -1221,13 +1295,13 @@ section 2 css start============
    ACCORDION
 =========================== */
 
-.section5-item {
+.home-page-section5-item {
   border-top: 1px solid #d9dee9;
   border-bottom: 1px solid #d9dee9;
   transition: all 0.35s ease;
 }
 
-.section5-title {
+.home-page-section5-title {
   width: 100%;
   border: none;
   background: transparent;
@@ -1239,8 +1313,8 @@ section 2 css start============
   text-align: left;
 }
 
-.section5-title h3 {
-  font-size: 20px;
+.home-page-section5-title h3 {
+  font-size: 18px;
   color: #0d224c;
   font-weight: 600;
   margin: 0;
@@ -1249,7 +1323,7 @@ section 2 css start============
     transform .35s ease;
 }
 
-.section5-icon {
+.home-page-section5-icon {
   font-size: 28px;
   color: #6f82ff;
   transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1257,7 +1331,7 @@ section 2 css start============
 
 /* CONTENT */
 
-.section5-panel {
+.home-page-section5-panel {
   max-height: 0;
   overflow: hidden;
 
@@ -1270,7 +1344,7 @@ section 2 css start============
     transform 0.45s ease;
 }
 
-.section5-panel p {
+.home-page-section5-panel p {
   padding: 0 0 18px;
   font-size: 16 px;
   line-height: 1.8;
@@ -1279,7 +1353,7 @@ section 2 css start============
 }
 
 /* ACTIVE STATE */
-.section5-item.active .section5-title h3 {
+.home-page-section5-item.active .home-page-section5-title h3 {
   color: #6f82ff;
 }
 
@@ -1287,23 +1361,26 @@ section 2 css start============
   transform: rotate(45deg);
 } */
 
-.section5-item.active .section5-panel {
+.home-page-section5-item.active .home-page-section5-panel {
   max-height: 200px;
   opacity: 1;
   transform: translateY(0);
 }
 
 /* ===================== right side========================== */
-.section5-right {
+.home-page-section5-right {
   width: 550px;
   flex-shrink: 0;
 }
 
-.section5-dark {
+.home-page-section5-dark {
   color: #0d224c;
+  font-family: "TeX Gyre Pagella", serif !important;
 }
 
-.section5-card {
+
+
+.home-page-section5-card {
   background: #fff;
   width: 500px;
   border-radius: 25px;
@@ -1312,80 +1389,80 @@ section 2 css start============
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
 }
 
-.section5-card-top {
+.home-page-section5-card-top {
   display: flex;
   justify-content: space-between;
   margin-bottom: 30px;
 }
 
-.section5-card-top h4 {
+.home-page-section5-card-top h4 {
   font-size: 18px;
   color: #0d224c;
 }
 
-.section5-card-top span {
+.home-page-section5-card-top span {
   color: #9aa4c3;
 }
 
-.section5-card-top p {
+.home-page-section5-card-top p {
   color: #b5bad0;
 }
 
-.section5-row {
+.home-page-section5-row {
   display: flex;
   justify-content: space-between;
   margin-bottom: 8px;
 }
 
-.section5-row h5 {
+.home-page-section5-row h5 {
   font-size: 18px;
   color: #0d224c;
 }
 
-.section5-count {
+.home-page-section5-count {
   font-weight: 700;
 }
 
-.section5-progress {
+.home-page-section5-progress {
   height: 8px;
   background: #edf0f5;
   border-radius: 20px;
   overflow: hidden;
 }
 
-.section5-fill {
+.home-page-section5-fill {
   width: 0;
   height: 8px;
   border-radius: 20px;
   transition: width 1.5s ease;
 }
 
-.section5-green {
+.home-page-section5-green {
   background: #13c391;
 }
 
-.section5-blue {
+.home-page-section5-blue {
   background: #6b7eff;
 }
 
-.section5-pink {
+.home-page-section5-pink {
   background: #ff43c5;
 }
 
-.section5-regimen {
+.home-page-section5-regimen {
   margin-bottom: 22px;
 }
 
-.section5-green+.section5-count {
+.home-page-section5-green+.home-page-section5-count {
   color: #13c391;
 }
 
-.section5-warning {
+.home-page-section5-warning {
   color: #d85a9f;
   margin-top: 10px;
 }
 
-.section5-footer {
+.home-page-section5-footer {
   margin-top: 25px;
   padding-top: 20px;
   border-top: 1px solid #ececec;
@@ -1394,11 +1471,11 @@ section 2 css start============
   justify-content: space-between;
 }
 
-.section5-footer span {
+.home-page-section5-footer span {
   color: #a0a7bb;
 }
 
-.section5-footer a {
+.home-page-section5-footer a {
   color: #6f82ff;
   text-decoration: none;
   font-weight: 600;
@@ -1408,35 +1485,35 @@ section 2 css start============
 
 /* =================================================setion 6 css start ========================================*/
 
-.section6 {
+.home-page-section6 {
   padding: 100px;
   background: #f3f4f5;
 }
 
-.section6-header {
+.home-page-section6-header {
   text-align: center;
   margin-bottom: 60px;
 }
 
-.section6-header span {
+.home-page-section6-header span {
   color: #00d8b3;
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
-.section6-grid {
+.home-page-section6-grid {
   display: flex;
   justify-content: center;
   gap: 28px;
   align-items: stretch;
 }
 
-.section6-card {
+.home-page-section6-card {
   position: relative;
 
-  width: 350px;
-  height: 380px;
+  min-height: 420px;
+  height: auto;
 
   background: #fafafa;
   border-radius: 24px;
@@ -1450,7 +1527,7 @@ section 2 css start============
   transition: all 0.4s ease;
 }
 
-.section6-card:hover {
+.home-page-section6-card:hover {
   transform: translateY(-10px);
 
   box-shadow:
@@ -1458,7 +1535,7 @@ section 2 css start============
     0 0 25px rgba(111, 130, 255, 0.08);
 }
 
-.section6-quote {
+.home-page-section6-quote {
   height: 180px;
   flex: 1;
   color: #314b78;
@@ -1469,7 +1546,7 @@ section 2 css start============
 }
 
 /* Card 1 Quote */
-.section6-card:nth-child(1) .section6-quote::before {
+.home-page-section6-card:nth-child(1) .home-page-section6-quote::before {
   content: "❝";
   display: block;
   color: #6c63ff;
@@ -1479,7 +1556,7 @@ section 2 css start============
 }
 
 /* Card 2 Quote */
-.section6-card:nth-child(2) .section6-quote::before {
+.home-page-section6-card:nth-child(2) .home-page-section6-quote::before {
   content: "❝";
   display: block;
   color: #00d1ff;
@@ -1489,7 +1566,7 @@ section 2 css start============
 }
 
 /* Card 3 Quote */
-.section6-card:nth-child(3) .section6-quote::before {
+.home-page-section6-card:nth-child(3) .home-page-section6-quote::before {
   content: "❝";
   display: block;
   color: #bb85ff;
@@ -1498,13 +1575,13 @@ section 2 css start============
   margin-bottom: 12px;
 }
 
-.section6-divider {
+.home-page-section6-divider {
   height: 1px;
   background: #e1dede;
   margin: 20px 0;
 }
 
-.section6-profile {
+.home-page-section6-profile {
   margin-top: auto;
 
   display: flex;
@@ -1512,7 +1589,7 @@ section 2 css start============
   gap: 18px;
 }
 
-.section6-avatar {
+.home-page-section6-avatar {
   width: 54px;
   height: 54px;
 
@@ -1520,35 +1597,35 @@ section 2 css start============
   flex-shrink: 0;
 }
 
-.avatar-blue {
+.home-page-avatar-blue {
   background: rgba(108, 99, 255, 0.15);
   border: 1px solid #6c63ff;
 }
 
-.avatar-cyan {
+.home-page-avatar-cyan {
   background: rgba(0, 209, 255, 0.15);
   border: 1px solid #00d1ff;
 }
 
-.avatar-purple {
+.home-page-avatar-purple {
   background: rgba(187, 133, 255, 0.15);
   border: 1px solid #bb85ff;
 }
 
-.section6-profile h4 {
+.home-page-section6-profile h4 {
   font-size: 17px;
   color: #091c43;
   font-weight: 600;
   margin-bottom: 2px;
 }
 
-.section6-profile span {
+.home-page-section6-profile span {
   color: #6f82ff;
   font-size: 14px;
   font-weight: 500;
 }
 
-.section6-profile p {
+.home-page-section6-profile p {
   color: #5b6f95;
   font-size: 14px;
   margin-top: 2px;
@@ -1556,43 +1633,79 @@ section 2 css start============
 
 /* =================================================setion 6 css end ========================================*/
 
+/* --- Namespaced Card Styles (copied from global to ensure isolation) --- */
+.home-page-card {
+  position: relative;
+  min-height: 300px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(6, 29, 70, 0.07);
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.home-page-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(6, 29, 70, 0.12);
+}
+
+.home-page-card-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 24px;
+}
+
+.home-page-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "TeX Gyre Pagella", serif !important;
+}
+
+.home-page-card p {
+  font-size: 16px;
+  color: #51617f;
+}
+
 /* ==================================
      Media Query 
 ======================================*/
 @media screen and (max-width: 500px) {
   /* HERO */
 
-  .hero {
+  .home-page-hero {
     min-height: 100vh;
   }
 
-  .heroContent {
+  .home-page-heroContent {
     padding: 120px 20px 60px;
     max-width: 100%;
   }
 
-  .heroContent h1 {
+  .home-page-heroContent h1 {
     font-size: 32px;
     line-height: 1.15;
   }
 
-  .heroContent p {
+  .home-page-heroContent p {
     font-size: 16px;
     line-height: 1.7;
   }
 
-  .hero-tag {
+  .home-page-hero-tag {
     font-size: 11px;
     padding: 8px 14px;
   }
 
-  .hero-buttons {
+  .home-page-hero-buttons {
     flex-direction: column;
     gap: 12px;
   }
 
-  .demo-btn,
-  .access-btn {
+  .home-page-access-btn {
     width: 100%;
     padding: 16px;
   }
@@ -1605,179 +1718,183 @@ section 2 css start============
     } */
   /* SECTION 2 */
 
-  .homeSection2 {
+  .home-page-homeSection2 {
     padding: 60px 20px;
   }
 
-  .section2-title {
+  .home-page-section2-title {
     font-size: 32px;
   }
 
-  .statsGrid {
+  .home-page-statsGrid {
     grid-template-columns: 1fr;
     gap: 16px;
   }
 
-  .stat-card {
+  .home-page-stat-card {
     min-height: 180px;
   }
 
-  .stat-card h3 {
+  .home-page-stat-card h3 {
     font-size: 38px;
   }
 
-  .section2-bottom {
-    font-size: 20px;
+  .home-page-section2-bottom {
+    font-size: 18px;
     padding: 20px;
   }
 
   /* SECTION 3 */
 
-  .homeSection3 {
+  .home-page-homeSection3 {
     padding: 60px 20px;
   }
 
-  .homeSection3Container {
+  .home-page-homeSection3Container {
     grid-template-columns: 1fr;
     gap: 60px;
   }
 
-  .homeSection3Content {
+  .home-page-homeSection3Content {
     text-align: center;
   }
 
-  .homeSection3Heading {
+  .home-page-homeSection3Heading {
     font-size: 32px;
   }
 
-  .homeSection3Text {
+  .home-page-homeSection3Text {
     font-size: 16px;
   }
 
   /* SECTION 3 BULLETS */
 
-  .homeSection3bullets {
+  .home-page-homeSection3bullets {
     margin: 25px 0 35px;
     align-items: flex-start;
   }
 
-  .homeSection3Bullet {
+  .home-page-homeSection3Bullet {
     gap: 10px;
     text-align: left;
   }
 
-  .homeSection3Bullet p {
+  .home-page-homeSection3Bullet p {
     font-size: 15px;
     line-height: 1.5;
   }
 
-  .bulletDot {
+  .home-page-bulletDot {
     width: 8px;
     height: 8px;
     margin-top: 7px;
   }
 
-  .homeSection3Btn {
+  .home-page-homeSection3Btn {
     width: 80%;
     padding: 10px;
   }
 
-  .homeSection3Twin {
+  .home-page-homeSection3Twin {
     width: 320px;
     height: 320px;
   }
 
-  .homeSection3Circle {
+  .home-page-homeSection3Circle {
     width: 220px;
     height: 220px;
   }
 
-  .homeSection3MiddleRing {
+  .home-page-homeSection3MiddleRing {
     inset: 30px;
   }
 
-  .homeSection3TextArcs {
+  .home-page-homeSection3TextArcs {
     inset: -35px;
   }
 
-  .arcText {
+  .home-page-arcText {
     font-size: 10px;
     letter-spacing: 2px;
   }
 
   /* SECTION 4 */
 
-  .homeSection4 {
+  .home-page-homeSection4 {
     padding: 60px 20px;
   }
 
-  .section4-header h2 {
+  .home-page-section4-header h2 {
     font-size: 32px;
   }
 
-  .section4_card {
+  .home-page-section4_card {
     height: 250px;
   }
 
-  .card-icon {
+  .home-page-section4_card .card .home-page-blueCard {
+    border-top: 6px solid #6c63ff !important;
+  }
+
+  .home-page-card-icon {
     width: 45px;
     height: 45px;
   }
 
-  .section4-grid {
+  .home-page-section4-grid {
     grid-template-columns: 1fr;
   }
 
-  .platform-banner {
+  .home-page-platform-banner {
     flex-direction: column;
     text-align: center;
     gap: 20px;
     padding: 20px;
   }
 
-  .banner-content h3 {
-    font-size: 20px;
+  .home-page-banner-content h3 {
+    font-size: 18px;
   }
 
-  .platform-content {
+  .home-page-platform-content {
     flex-direction: column;
     gap: 10px;
   }
 
-  .platform-list {
+  .home-page-platform-list {
     flex-wrap: wrap;
     justify-content: center;
   }
 
   /* SECTION 5 */
 
-  .section5 {
+  .home-page-section5 {
     padding: 60px 20px;
   }
 
-  .section5-header {
+  .home-page-section5-header {
     margin-bottom: 50px;
   }
 
-  .section5-heading {
+  .home-page-section5-heading {
     font-size: 30px;
     line-height: 1.1;
     margin-top: 10px;
   }
 
-  .section5-content {
+  .home-page-section5-content {
     display: grid;
     grid-template-columns: 1fr;
     gap: 40px;
     margin-top: 40px;
   }
 
-  .section5-left,
-  .section5-right {
+  .home-page-section5-left,
+  .home-page-section5-right {
     width: 100%;
   }
 
-  .section5-card {
+  .home-page-section5-card {
     width: 100%;
     max-width: 100%;
     padding: 20px;
@@ -1787,47 +1904,47 @@ section 2 css start============
 
   /* SECTION 6 */
 
-  .section6 {
+  .home-page-section6 {
     padding: 60px 20px;
   }
 
-  .section6-header {
+  .home-page-section6-header {
     margin-bottom: 40px;
   }
 
-  .section6-grid {
+  .home-page-section6-grid {
     flex-direction: column;
     align-items: center;
     gap: 20px;
   }
 
-  .section6-card {
+  .home-page-section6-card {
     width: 100%;
     min-height: auto;
     padding: 22px;
   }
 
-  .section6-quote {
+  .home-page-section6-quote {
     min-height: auto;
     font-size: 16px;
     line-height: 1.8;
   }
 
-  .section6-profile {
+  .home-page-section6-profile {
     gap: 14px;
   }
 
-  .section6-avatar {
+  .home-page-section6-avatar {
     width: 48px;
     height: 48px;
   }
 
-  .section6-profile h4 {
+  .home-page-section6-profile h4 {
     font-size: 15px;
   }
 
-  .section6-profile span,
-  .section6-profile p {
+  .home-page-section6-profile span,
+  .home-page-section6-profile p {
     font-size: 14px;
   }
 }
@@ -1835,22 +1952,22 @@ section 2 css start============
 @media screen and (min-width: 501px) and (max-width: 800px) {
   /* HERO */
 
-  .heroContent {
+  .home-page-heroContent {
     padding-left: 40px;
     max-width: 85%;
   }
 
-  .heroContent h1 {
+  .home-page-heroContent h1 {
     font-size: 40px;
   }
 
-  .hero-buttons {
+  .home-page-hero-buttons {
     flex-direction: row;
     flex-wrap: wrap;
   }
 
   /* modal */
-/* 
+  /* 
    .close-modal {
         top: 80px;
         right: 20px;
@@ -1858,43 +1975,43 @@ section 2 css start============
 
   /* SECTION 2 */
 
-  .homeSection2 {
+  .home-page-homeSection2 {
     padding: 80px 40px;
   }
 
-  .section2-title {
+  .home-page-section2-title {
     font-size: 40px;
   }
 
-  .section2-bottom {
-    font-size: 20px;
+  .home-page-section2-bottom {
+    font-size: 18px;
     padding: 20px 10px;
   }
 
-  .statsGrid {
+  .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   /* SECTION 3 */
 
-  .homeSection3 {
+  .home-page-homeSection3 {
     padding: 80px 40px;
   }
 
-  .homeSection3Container {
+  .home-page-homeSection3Container {
     grid-template-columns: 1fr;
     gap: 70px;
   }
 
-  .homeSection3Content {
+  .home-page-homeSection3Content {
     text-align: center;
   }
 
-  .homeSection3Heading {
+  .home-page-homeSection3Heading {
     font-size: 45px;
   }
 
-  .homeSection3Text {
+  .home-page-homeSection3Text {
     /* margin-top: 30px; */
     margin: 20px 35px;
     max-width: 600px;
@@ -1904,51 +2021,51 @@ section 2 css start============
 
   /* SECTION 3 BULLETS */
 
-  .homeSection3bullets {
+  .home-page-homeSection3bullets {
     margin: 30px auto 40px;
     max-width: 600px;
     width: fit-content;
   }
 
-  .homeSection3Bullet {
+  .home-page-homeSection3Bullet {
     gap: 12px;
     text-align: left;
   }
 
-  .homeSection3Bullet p {
+  .home-page-homeSection3Bullet p {
     font-size: 16px;
   }
 
-  .bulletDot {
+  .home-page-bulletDot {
     width: 9px;
     height: 9px;
   }
 
-  .homeSection3Twin {
+  .home-page-homeSection3Twin {
     width: 420px;
     height: 420px;
   }
 
-  .homeSection3Circle {
+  .home-page-homeSection3Circle {
     width: 290px;
     height: 290px;
   }
 
   /* SECTION 4 */
 
-  .homeSection4 {
+  .home-page-homeSection4 {
     padding: 80px 40px;
   }
 
-  .section4-grid {
+  .home-page-section4-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .section4-header h2 {
+  .home-page-section4-header h2 {
     font-size: 45px;
   }
 
-  .platform-banner {
+  .home-page-platform-banner {
     flex-direction: column;
     gap: 25px;
     text-align: center;
@@ -1957,28 +2074,28 @@ section 2 css start============
   /* SECTION 5 */
 
   @media screen and (min-width: 501px) and (max-width: 800px) {
-    .section5 {
+    .home-page-section5 {
       padding: 80px 40px;
     }
 
-    .section5-heading {
+    .home-page-section5-heading {
       font-size: 45px;
       line-height: 1.1;
     }
 
-    .section5-content {
+    .home-page-section5-content {
       display: grid;
       grid-template-columns: 1fr;
       gap: 50px;
       margin-top: 50px;
     }
 
-    .section5-left,
-    .section5-right {
+    .home-page-section5-left,
+    .home-page-section5-right {
       width: 100%;
     }
 
-    .section5-card {
+    .home-page-section5-card {
       width: 100%;
       /* max-width: 600px; */
       margin: auto;
@@ -1989,17 +2106,17 @@ section 2 css start============
 
   /* SECTION 6 */
 
-  .section6 {
+  .home-page-section6 {
     padding: 80px 40px;
   }
 
-  .section6-grid {
+  .home-page-section6-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
   }
 
-  .section6-card {
+  .home-page-section6-card {
     width: calc(50% - 10px);
   }
 
@@ -2007,7 +2124,7 @@ section 2 css start============
     width: 100%;
   }
 
-  .section6-quote {
+  .home-page-section6-quote {
     min-height: 140px;
   }
 }
@@ -2015,82 +2132,82 @@ section 2 css start============
 @media screen and (min-width: 801px) and (max-width: 1200px) {
   /* HERO */
 
-  .heroContent {
+  .home-page-heroContent {
     padding-left: 50px;
     max-width: 650px;
   }
 
-  .heroContent h1 {
+  .home-page-heroContent h1 {
     font-size: 56px;
   }
 
   /* SECTION 2 */
 
-  .homeSection2 {
+  .home-page-homeSection2 {
     padding: 80px 50px;
   }
 
-  .statsGrid {
+  .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
 
   /* SECTION 3 */
 
-  .homeSection3 {
+  .home-page-homeSection3 {
     padding: 90px 50px;
   }
 
-  .homeSection3Heading {
+  .home-page-homeSection3Heading {
     font-size: 48px;
   }
 
-  .homeSection3bullets {
+  .home-page-homeSection3bullets {
     margin: 35px 0 45px;
   }
 
-  .homeSection3Bullet p {
+  .home-page-homeSection3Bullet p {
     font-size: 17px;
   }
 
-  .homeSection3Twin {
+  .home-page-homeSection3Twin {
     width: 430px;
     height: 430px;
   }
 
-  .homeSection3Circle {
+  .home-page-homeSection3Circle {
     width: 300px;
     height: 300px;
   }
 
   /* SECTION 4 */
 
-  .homeSection4 {
+  .home-page-homeSection4 {
     padding: 90px 50px;
   }
 
-  .section4-grid {
+  .home-page-section4-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   /* SECTION 5 */
 
-  .section5-content {
+  .home-page-section5-content {
     grid-template-columns: 1fr 1fr;
     gap: 40px;
   }
 
   /* SECTION 6 */
 
-  .section6 {
+  .home-page-section6 {
     padding: 80px 50px;
   }
 
-  .section6-grid {
+  .home-page-section6-grid {
     gap: 20px;
   }
 
-  .section6-card {
+  .home-page-section6-card {
     width: 31%;
     min-width: 280px;
   }
