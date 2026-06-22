@@ -927,7 +927,7 @@ label {
   position: absolute;
   padding: 15px;
   width: 170px;
-  height: 65px;
+  height: 67px;
   background: #fff;
   border-radius: 30px;
   display: flex;
@@ -1852,5 +1852,64 @@ label {
 
   .platform-page-section6-quote {
     font-size: 38px;
+  }
+}
+
+
+/* =====================================================
+   SMOOTH SCROLL REVEAL
+   Classes injected by platform.js — no HTML changes
+===================================================== */
+
+.sr-fade-up {
+  opacity: 0;
+  transform: translateY(44px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-left {
+  opacity: 0;
+  transform: translateX(-55px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-right {
+  opacity: 0;
+  transform: translateX(55px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-scale {
+  opacity: 0;
+  transform: scale(0.93) translateY(28px);
+  transition:
+    opacity 0.80s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.80s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-visible {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sr-fade-up,
+  .sr-fade-left,
+  .sr-fade-right,
+  .sr-fade-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
   }
 }
