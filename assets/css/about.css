@@ -83,14 +83,13 @@
     margin-top: 25px;
 }
 
-
-/* about hero section end */
+/* end */
 
 /* about section 2 start */
 
 
 /*============================== section 2  ===================================*/
-.about_section2 {
+/* .about_section2 {
     position: relative;
     overflow: hidden;
     padding: 100px;
@@ -110,13 +109,14 @@
     color: #0B1F3B;
     margin-top: 15px;
     margin-bottom: 30px;
+    font-weight: 500;
+
 }
 
 .about_section2Content h2 span {
     display: block;
     color: #688efb;
-    font-style: italic;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .missionLead {
@@ -137,8 +137,6 @@
     color: #6b7a96;
     margin-bottom: 24px;
 }
-
-/* Right Side Glows */
 
 .missionGlowOne {
     position: absolute;
@@ -174,7 +172,114 @@
     filter: blur(70px);
 
     animation: pulseGlow 5s ease-in-out infinite;
+} */
+
+.about_section2 {
+    position: relative;
+    overflow: hidden;
+    padding: 100px;
+    background: #f4f6f9;
 }
+
+.about_section2::after {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -100px;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    background: rgba(120, 160, 255, 0.08);
+
+    filter: blur(120px);
+
+    pointer-events: none;
+}
+
+/* RIGHT IMAGE ONLY */
+
+.about_section2Image {
+    position: absolute;
+    top: 0;
+    right: -1px;
+    /* width: 50%; */
+     width: calc(50% + 2px);
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* WHITE FADE TOWARDS CONTENT */
+
+.about_section2Image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    background: linear-gradient(to right,
+            #f4f6f9 0%,
+            #f4f6f9 10%,
+            rgba(244, 246, 249, .95) 20%,
+            rgba(244, 246, 249, .7) 30%,
+            rgba(244, 246, 249, .3) 70%,
+            rgba(244, 246, 249, 0) 100%);
+}
+
+.about_section2Image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 0.55;
+    filter: blur(1px);
+}
+
+/* CONTENT ABOVE IMAGE */
+
+.about_section2Content {
+    position: relative;
+    z-index: 5;
+    max-width: 600px;
+}
+.about_section2Content h2 {
+    font-size: 50px;
+    line-height: 1.05;
+    font-weight: 600;
+    color: #0B1F3B;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    font-weight: 500;
+
+}
+
+.about_section2Content h2 span {
+    display: block;
+    color: #688efb;
+    font-weight: 500;
+}
+.missionLead {
+    max-width: 520px;
+    font-size: 19px;
+    letter-spacing: .5px;
+    line-height: 1.7;
+    font-weight: 400;
+    color: #6b7a96;
+    margin-bottom: 35px;
+}
+.about_section2subContent {
+    max-width: 530px;
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 400;
+    color: #6b7a96;
+    margin-bottom: 24px;
+}
+
 
 /*  ============================= about section 2 end =========================*/
 

@@ -42,16 +42,6 @@ h3 {
   font-weight: 400;
 }
 
-/* h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-                                                
-    font-family: "Book Antiqua", Palatino, "Palatino Linotype", serif;
-
-} */
 
 p,
 li,
@@ -223,4 +213,80 @@ p {
     0 0 15px rgba(86, 207, 255, 0.45),
     0 0 35px rgba(86, 207, 255, 0.25),
     0 0 60px rgba(86, 207, 255, 0.15);
+}
+
+/* hero buttons */
+.comman-page-hero-buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.comman-page-button-secondary {
+  position: relative;
+  overflow: hidden;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 999px;
+    margin-top: 25px;
+
+  /* border: 1px solid rgb(70, 215, 181); */
+  border: 1px solid #35d6ff;
+  background: transparent;
+
+  color: white;
+  text-decoration: none;
+}
+
+.comman-page-button-secondary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+
+  width: 60px;
+  height: 100%;
+
+  background: linear-gradient(90deg,
+      transparent,
+      rgb(70, 215, 181),
+      rgba(70, 215, 181, 0.583),
+      rgba(53, 214, 255, 0.25),
+      transparent);
+
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.comman-page-button-secondary:hover {
+  box-shadow:
+    0 0 12px rgba(53, 214, 255, 0.25),
+    inset 0 0 12px rgba(53, 214, 255, 0.08);
+}
+
+.comman-page-button-secondary:hover::before {
+  left: 130%;
+}
+
+.comman-page-section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 35px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  border: 1px solid rgba(78, 217, 199, .25);
+  background: rgba(78, 217, 199, .08);
+  color: #b8f6ff;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.comman-page-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #4ed9c7;
+  background: #42ff9e;
 }

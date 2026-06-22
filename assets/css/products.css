@@ -18,7 +18,6 @@
     box-sizing: border-box;
 }
 
-body,
 button,
 input,
 select,
@@ -27,18 +26,6 @@ textarea {
     font-size: 18px;
 }
 
-h1 {
-    font-size: 55px;
-    font-family: "TeX Gyre Pagella", serif;
-}
-
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: "TeX Gyre Pagella", serif;
-}
 
 /* ==========================
    SECTION 1
@@ -119,10 +106,11 @@ h6 {
 .product-page-products_section1_left h1 {
 
     color: #fff;
+    font-size: 55px;
+     margin-top: 25px;
+    /* font-size: var(--h-main); */
 
-    font-size: var(--h-main);
-
-    font-weight: 300;
+    font-weight: 100;
 
     line-height: 1.05;
 
@@ -133,7 +121,10 @@ h6 {
 
 .product-page-product_sec1_sub-heading {
     display: block;
-    color: #b8f8ff;
+  color: var(--primary-color);
+     
+  font-family: 'Tex gyre pagella', 'serif' !important;
+
 }
 
 /* Paragraph */

@@ -5,30 +5,7 @@
 }
 
 /* Typography Standards */
-h1 {
-  font-size: 55px !important;
-  font-family: "TeX Gyre Pagella", serif !important;
-}
 
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: "TeX Gyre Pagella", serif !important;
-}
-
-p,
-li,
-span,
-a,
-button,
-input,
-textarea,
-label {
-  /* font-size: 18px !important; */
-  font-family: "Manrope", sans-serif !important;
-}
 
 /* -------------------------------------------------------
    Scoped overrides — hero card small-text elements
@@ -142,17 +119,19 @@ label {
 /* HEADING */
 
 .platform-page-hero h1 {
-  margin-top: 20px;
   font-size: 55px;
+  margin-top: 20px;
   line-height: 1.05;
   color: white;
-  font-weight: 400;
+  font-weight: 100;
   max-width: 700px;
 }
 
 .platform-page-hero h1 span {
   display: block;
-  color: #b3f7ff;
+    color: var(--primary-color);
+  font-family: 'Tex gyre pagella', 'serif' !important;
+
 }
 
 /* TEXT */
