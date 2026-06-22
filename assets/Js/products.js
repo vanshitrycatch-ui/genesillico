@@ -6,94 +6,24 @@
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 /* ── DOM Selectors ────────────────────────────────── */
-const scrollTrack = document.querySelector('.section2_scroll_track');
-// Narrow selectors to only target the scroll-driven version
-const scrollTabs = document.querySelectorAll('.section2_scroll_track .section2_tab');
-const scrollPanels = document.querySelectorAll('.section2_scroll_track .section2_panel');
-let currentTabIndex = 0;
-let isProgrammaticScrolling = false;
+const productPageScrollTrack = document.querySelector('.product-page-section2_scroll_track');
+const productPageScrollTabs = document.querySelectorAll('.product-page-section2_scroll_track .product-page-section2_tab');
+const productPageScrollPanels = document.querySelectorAll('.product-page-section2_scroll_track .product-page-section2_panel');
+let productPageCurrentTabIndex = 0;
+let productPageIsProgrammaticScrolling = false;
 
-/* ── GSAP ScrollTrigger Setup (Section 2 Tabs) ────── */
-function initScrollTabs() {
-    if (window.innerWidth <= 1024 || !scrollTrack) return;
-
-    // Clear existing triggers to prevent conflicts on resize
-    ScrollTrigger.getAll().forEach(st => {
-        if (st.trigger === scrollTrack) st.kill();
-    });
-
-    const tl = gsap.timeline({
-        scrollTrigger: {
-            trigger: scrollTrack,
-            start: "top top",
-            end: () => `+=${scrollPanels.length * 85}%`, // Reduced from 100% to tighten scroll distance
-            pin: ".section2_sticky_inner",
-            scrub: 0.3, // Snappier response
-            anticipatePin: 1,
-            invalidateOnRefresh: true
-        }
-    });
-
-    scrollPanels.forEach((panel, i) => {
-        const inner = panel.querySelector('.section2_panel_inner');
-        const label = `tab-${i}`;
-
-        // Panel Fade-In (overlaps with previous fade-out)
-        tl.to(panel, {
-            autoAlpha: 1,
-            duration: 0.35,
-            ease: "power2.inOut"
-        }, i === 0 ? 0 : "-=0.2");
-
-        // UI Update + Label (Placed AFTER fade-in for visibility)
-        tl.addLabel(label);
-        tl.add(() => {
-            if (!isProgrammaticScrolling) {
-                activateTabState(i);
-            }
-        }, label);
-
-        // Internal Content Scroll (sticky duration)
-        const getOverflow = () => Math.max(0, inner.offsetHeight - panel.offsetHeight);
-        if (getOverflow() > 0) {
-            tl.to(inner, {
-                y: () => -getOverflow(),
-                duration: () => (getOverflow() / 1000) + 0.4,
-                ease: "none"
-            });
-        }
-
-        // Retention Pause — keeps content visible
-        tl.to({}, { duration: 0.2 });
-
-        // Fade out unless it's the last panel
-        if (i < scrollPanels.length - 1) {
-            tl.to(panel, {
-                autoAlpha: 0,
-                duration: 0.3,
-                ease: "power2.inOut"
-            });
-        }
-    });
-
-    function activateTabState(index) {
-        currentTabIndex = index;
-        scrollTabs.forEach(t => t.classList.remove('section2_tab_active'));
-        if (scrollTabs[index]) scrollTabs[index].classList.add('section2_tab_active');
-    }
-}
 
 /* ── Global Scroll Reveal (Smooth & One-Time) ─────── */
-function initGlobalReveal() {
+function productPageInitGlobalReveal() {
     const revealTargets = [
-        '.products_section1_left > *',
-        '.section2_heading > *',
-        '.section3_content > *',
-        '.section3_js_card',
-        '.section3_button_wrapper',
-        '.section4_heading > *',
-        '.section4_card',
-        '.section5_content > *'
+        '.product-page-products_section1_left > *',
+        '.product-page-section2_heading > *',
+        '.product-page-section3_content > *',
+        '.product-page-section3_js_card',
+        '.product-page-section3_button_wrapper',
+        '.product-page-section4_heading > *',
+        '.product-page-section4_card',
+        '.product-page-section5_content > *'
     ];
 
     revealTargets.forEach(selector => {
@@ -117,17 +47,24 @@ function initGlobalReveal() {
 }
 
 /* ── Matrix & Laser Card Interactions ──────────────── */
-function initCardInteractions() {
+function productPageInitCardInteractions() {
     // Section 3: 3D Tilt & Shine
-    const s3Cards = document.querySelectorAll(".section3_js_card");
+    const s3Cards = document.querySelectorAll(".product-page-section3_js_card");
     s3Cards.forEach((card, index) => {
-        const shine = card.querySelector(".card-shine");
+        const shine = card.querySelector(".product-page-card-shine");
         card.addEventListener("mousemove", (e) => {
             const rect = card.getBoundingClientRect();
             const x = e.clientX - rect.left;
             const y = e.clientY - rect.top;
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = ((y - centerY) / centerY) * -10; // Max 10 deg
+            const rotateY = ((x - centerX) / centerX) * 10; // Max 10 deg
+
             gsap.to(card, {
                 scale: 1.04,
+                rotateX: rotateX,
+                rotateY: rotateY,
                 duration: 0.4,
                 ease: "power2.out",
                 overwrite: "auto"
@@ -154,9 +91,9 @@ function initCardInteractions() {
     });
 
     // Section 4: Laser Shine
-    const s4Cards = document.querySelectorAll(".section4_card");
+    const s4Cards = document.querySelectorAll(".product-page-section4_card");
     s4Cards.forEach((card) => {
-        const shineLayer = card.querySelector(".section4_card_shine");
+        const shineLayer = card.querySelector(".product-page-section4_card_shine");
         card.addEventListener("mousemove", (e) => {
             if (!shineLayer) return;
             const rect = card.getBoundingClientRect();
@@ -169,19 +106,19 @@ function initCardInteractions() {
 
 
 /* ── Click-Only Version Smooth Toggle ──────────────── */
-window.switchTabClickOnly = function (index) {
-    const clickOnlyContainer = document.querySelector('.section2_clickonly');
-    if (!clickOnlyContainer) return;
+window.productPageSwitchTabClickOnly = function (index) {
+    const mainContainer = document.querySelector('.product-page-section2_tabs_main');
+    if (!mainContainer) return;
 
-    const coTabs = clickOnlyContainer.querySelectorAll('.section2_tab');
-    const coPanels = clickOnlyContainer.querySelectorAll('.section2_panel');
+    const coTabs = mainContainer.querySelectorAll('.product-page-section2_tab');
+    const coPanels = mainContainer.querySelectorAll('.product-page-section2_panel');
 
     // Update Tab UI
-    coTabs.forEach(t => t.classList.remove('section2_tab_active'));
-    coTabs[index].classList.add('section2_tab_active');
+    coTabs.forEach(t => t.classList.remove('product-page-section2_tab_active'));
+    coTabs[index].classList.add('product-page-section2_tab_active');
 
     // Smooth Panel Transition
-    const currentPanel = clickOnlyContainer.querySelector('.section2_panel_active');
+    const currentPanel = mainContainer.querySelector('.product-page-section2_panel_active');
     const targetPanel = coPanels[index];
 
     if (currentPanel === targetPanel) return;
@@ -195,7 +132,7 @@ window.switchTabClickOnly = function (index) {
             duration: 0.3,
             ease: "power2.inOut",
             onComplete: () => {
-                currentPanel.classList.remove('section2_panel_active');
+                currentPanel.classList.remove('product-page-section2_panel_active');
                 gsap.set(currentPanel, { visibility: "hidden" });
             }
         });
@@ -208,42 +145,28 @@ window.switchTabClickOnly = function (index) {
             duration: 0.4,
             ease: "power2.out",
             onStart: () => {
-                targetPanel.classList.add('section2_panel_active');
+                targetPanel.classList.add('product-page-section2_panel_active');
             }
         },
         "-=0.1"
     );
 }
 
-function initNavigation() {
-    scrollTabs.forEach((tab, index) => {
-        tab.addEventListener('click', () => switchTab(index));
-    });
 
-    // Keyboard navigation
-    document.addEventListener('keydown', (e) => {
-        if (window.innerWidth <= 1024 || !scrollTrack) return;
-        const st = ScrollTrigger.getAll().find(t => t.trigger === scrollTrack);
-        if (!st || !st.isActive) return;
-
-        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
-            e.preventDefault();
-            const next = Math.min(currentTabIndex + 1, scrollTabs.length - 1);
-            switchTab(next);
-        } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
-            e.preventDefault();
-            const prev = Math.max(currentTabIndex - 1, 0);
-            switchTab(prev);
-        }
+function productPageInitNavigation() {
+    productPageScrollTabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => productPageSwitchTabClickOnly(index));
     });
 }
 
 /* ── Lifecycle Initialization ─────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-    initScrollTabs();
-    initGlobalReveal();
-    initCardInteractions();
-    initNavigation();
+    productPageInitGlobalReveal();
+    productPageInitCardInteractions();
+    productPageInitNavigation();
+
+    // Initial state
+    productPageSwitchTabClickOnly(0);
 });
 
 // Final refresh to ensure dimensions are correct after all media (logos/images) load

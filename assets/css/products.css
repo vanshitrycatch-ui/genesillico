@@ -24,23 +24,27 @@ input,
 select,
 textarea {
     font-family: "Manrope", sans-serif;
+    font-size: 18px;
 }
 
-h1,
+h1 {
+    font-size: 55px;
+    font-family: "TeX Gyre Pagella", serif;
+}
+
 h2,
 h3,
 h4,
 h5,
 h6 {
     font-family: "TeX Gyre Pagella", serif;
-
 }
 
 /* ==========================
    SECTION 1
 ========================== */
 
-.products_section1 {
+.product-page-products_section1 {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -52,36 +56,36 @@ h6 {
             #28498d 100%);
 }
 
-.products_section1_left {
+.product-page-products_section1_left {
     flex: 1 1 48%;
 }
 
-.products_section1_right {
+.product-page-products_section1_right {
     flex: 1 1 52%;
 }
 
 @media screen and (max-width: 990px) {
-    .products_section1 {
+    .product-page-products_section1 {
         flex-direction: column;
         text-align: center;
         padding-top: 100px;
     }
 
-    .products_section1_left,
-    .products_section1_right {
+    .product-page-products_section1_left,
+    .product-page-products_section1_right {
         flex: 0 0 100%;
         width: 100%;
     }
 }
 
-.products_section1_right img {
+.product-page-products_section1_right img {
     width: 100%;
     display: block;
 }
 
 /* Badge */
 
-.products_section1 button {
+.product-page-products_section1 button {
 
     display: inline-flex;
     align-items: center;
@@ -105,14 +109,14 @@ h6 {
     margin-bottom: 25px;
 }
 
-#bullet {
+#product-page-bullet {
     font-size: 22px;
     color: #11b78d;
 }
 
 /* Heading */
 
-.products_section1_left h1 {
+.product-page-products_section1_left h1 {
 
     color: #fff;
 
@@ -127,22 +131,19 @@ h6 {
     margin-bottom: 30px;
 }
 
-.product_sec1_sub-heading {
+.product-page-product_sec1_sub-heading {
     display: block;
     color: #b8f8ff;
 }
 
 /* Paragraph */
 
-.product_sec1_p {
-
+.product-page-product_sec1_p {
     max-width: 650px;
-
     color: rgba(255, 255, 255, .85);
-
     font-size: 18px;
-
     line-height: 1.9;
+    font-family: "Manrope", sans-serif;
 }
 
 
@@ -157,13 +158,13 @@ h6 {
    SECTION 3
 ========================== */
 
-.section3 {
+.product-page-section3 {
     background: #0b1f3b;
     padding: var(--section-pad);
     overflow: hidden;
 }
 
-.section3_container {
+.product-page-section3_container {
     max-width: 1500px;
     margin: auto;
     padding: 0 80px;
@@ -172,11 +173,11 @@ h6 {
     gap: 60px;
 }
 
-.section3_content {
+.product-page-section3_content {
     max-width: 850px;
 }
 
-.section3_subtitle {
+.product-page-section3_subtitle {
     display: inline-block;
     color: #3bc2d4;
     font-size: 15px;
@@ -186,26 +187,28 @@ h6 {
     font-family: "Manrope", sans-serif;
 }
 
-.section3_title {
+.product-page-section3_title {
     color: #fff;
     font-size: var(--h-sub);
     font-weight: 300;
     line-height: 1.1;
     margin-bottom: 30px;
+    font-family: "TeX Gyre Pagella", serif;
 }
 
-.section3_title_highlight {
+.product-page-section3_title_highlight {
     color: #bdf6ff;
 }
 
-.section3_description {
+.product-page-section3_description {
     color: rgba(255, 255, 255, .55);
     font-size: 18px;
     line-height: 1.9;
+    font-family: "Manrope", sans-serif;
 }
 
 /* --- Matrix Grid --- */
-.section3_matrix_grid {
+.product-page-section3_matrix_grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 30px;
@@ -214,7 +217,7 @@ h6 {
 }
 
 /* --- Interactive Animating Cards with Moving Border Line --- */
-.section3_js_card {
+.product-page-section3_js_card {
     position: relative;
     background: linear-gradient(135deg, rgba(20, 40, 67, 0.7) 0%, rgba(11, 26, 47, 0.9) 100%);
     border-radius: 24px;
@@ -237,25 +240,25 @@ h6 {
 }
 
 /* Staggered entry logic — handled by GSAP stagger, but keep --stagger-y for the hover/state layout */
-.section3_js_card:nth-child(1) {
+.product-page-section3_js_card:nth-child(1) {
     --stagger-y: 0px;
 }
 
-.section3_js_card:nth-child(2) {
+.product-page-section3_js_card:nth-child(2) {
     --stagger-y: 25px;
 }
 
-.section3_js_card:nth-child(3) {
+.product-page-section3_js_card:nth-child(3) {
     --stagger-y: 0px;
 }
 
-.section3_js_card:nth-child(4) {
+.product-page-section3_js_card:nth-child(4) {
     --stagger-y: 25px;
 }
 
 /* 2. THE MOVING BORDER TRACK
    Using a pseudo-element mask to draw a sharp, continuously moving neon laser line */
-.section3_js_card::before {
+.product-page-section3_js_card::before {
     content: '';
     position: absolute;
     inset: 0;
@@ -283,18 +286,18 @@ h6 {
     animation: spinBorderLine 3.5s linear infinite;
 }
 
-.section3_js_card:hover {
+.product-page-section3_js_card:hover {
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6),
         0 0 40px rgba(59, 194, 212, 0.3);
 }
 
 /* Speeds up the laser line animation when hovered for dynamic tactile feedback */
-.section3_js_card:hover::before {
+.product-page-section3_js_card:hover::before {
     animation-duration: 1.8s;
 }
 
 /* Inner content layering setup — simplified to fix overflow */
-.card-inner-content {
+.product-page-card-inner-content {
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -303,7 +306,7 @@ h6 {
     z-index: 2;
 }
 
-.section3_card_icon {
+.product-page-section3_card_icon {
     width: 50px;
     height: 50px;
     margin-bottom: 30px;
@@ -315,17 +318,17 @@ h6 {
     transition: transform 0.4s ease, background 0.4s ease;
 }
 
-.section3_js_card:hover .section3_card_icon {
+.product-page-section3_js_card:hover .product-page-section3_card_icon {
     transform: scale(1.15) rotate(-5deg);
     background: rgba(59, 194, 212, 0.3);
 }
 
-.section3_card_icon img {
+.product-page-section3_card_icon img {
     width: 28px;
     height: auto;
 }
 
-.section3_card_title {
+.product-page-section3_card_title {
     color: #fff;
     font-size: 21px;
     font-weight: 500;
@@ -333,14 +336,14 @@ h6 {
     margin-bottom: 15px;
 }
 
-.section3_card_text {
+.product-page-section3_card_text {
     color: #8fa0b5;
     font-size: 14px;
     line-height: 1.6;
 }
 
 /* Mouse light glare overlay */
-.card-shine {
+.product-page-card-shine {
     position: absolute;
     top: 0;
     left: 0;
@@ -355,11 +358,11 @@ h6 {
     z-index: 1;
 }
 
-.section3_js_card:hover .card-shine {
+.product-page-section3_js_card:hover .product-page-card-shine {
     opacity: 1;
 }
 
-.product-sec3-btn {
+.product-page-product-sec3-btn {
     margin: 40px auto !important;
     display: block !important;
     border-color: rgb(42 131 152) !important;
@@ -389,31 +392,31 @@ h6 {
 
 /* --- Responsive Adaptations --- */
 @media (max-width: 1200px) {
-    .section3_matrix_grid {
+    .product-page-section3_matrix_grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 25px;
     }
 
-    .section3_js_card:nth-child(even) {
+    .product-page-section3_js_card:nth-child(even) {
         --stagger-y: 0px !important;
     }
 }
 
 @media (max-width: 600px) {
-    .section3_matrix_grid {
+    .product-page-section3_matrix_grid {
         grid-template-columns: 1fr;
     }
 }
 
 /* --- Futuristic Animated Button --- */
-.section3_button_wrapper {
+.product-page-section3_button_wrapper {
     display: flex;
     justify-content: center;
     margin-top: 50px;
 }
 
 /* Base button setup acting as the 3D canvas boundary */
-.section3_button {
+.product-page-section3_button {
     position: relative;
     display: inline-flex;
     align-items: center;
@@ -431,7 +434,7 @@ h6 {
 }
 
 /* The rolling laser circuit frame inside the button */
-.section3_button .button-track {
+.product-page-section3_button .product-page-button-track {
     content: '';
     position: absolute;
     inset: 0;
@@ -460,7 +463,7 @@ h6 {
 }
 
 /* Typography styles kept clean and on top layer */
-.section3_button .button-text {
+.product-page-section3_button .product-page-button-text {
     position: relative;
     color: #b8f8ff;
     font-size: 14px;
@@ -472,7 +475,7 @@ h6 {
 }
 
 /* --- Interactive Hover Effects --- */
-.section3_button:hover {
+.product-page-section3_button:hover {
     transform: translateY(-3px) scale(1.02);
     /* Cyber glow shadow activation */
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5),
@@ -480,7 +483,7 @@ h6 {
 }
 
 /* Overdrive speed configuration for the moving line on hover */
-.section3_button:hover .button-track {
+.product-page-section3_button:hover .button-track {
     animation-duration: 1.5s;
     background: conic-gradient(from var(--border-angle),
             #3bc2d4 0deg,
@@ -491,14 +494,14 @@ h6 {
 }
 
 /* Text glow illumination adjustments */
-.section3_button:hover .button-text {
+.product-page-section3_button:hover .button-text {
     color: #ffffff;
     text-shadow: 0 0 8px rgba(189, 246, 255, 0.6);
 }
 
 /* Center button layout balance for mobile viewports */
 @media (max-width: 1200px) {
-    .section3_button_wrapper {
+    .product-page-section3_button_wrapper {
         justify-content: center;
         margin-top: 40px;
     }
@@ -511,25 +514,25 @@ h6 {
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
-    .products_section1 {
+    .product-page-products_section1 {
         flex-direction: column;
         padding: 80px 40px;
         gap: 50px;
         text-align: center;
     }
 
-    .products_section1_left,
-    .products_section1_right {
+    .product-page-products_section1_left,
+    .product-page-products_section1_right {
         width: 100%;
         flex: 0 0 100%;
     }
 
-    .products_section1_left h1 {
+    .product-page-products_section1_left h1 {
         font-size: 52px;
         line-height: 1.1;
     }
 
-    .product_sec1_p {
+    .product-page-product_sec1_p {
         max-width: 700px;
         margin: auto;
     }
@@ -540,53 +543,53 @@ h6 {
 
     /* Section 3 */
 
-    .section3 {
+    .product-page-section3 {
         padding: 90px 0;
     }
 
-    .section3_container {
+    .product-page-section3_container {
         padding: 0 40px;
     }
 
-    .section3_content {
+    .product-page-section3_content {
         text-align: center;
     }
 
-    .section3_title {
+    .product-page-section3_title {
         font-size: 48px;
     }
 
-    .section3_cards {
+    .product-page-section3_cards {
         grid-template-columns: repeat(2, 1fr);
         gap: 25px;
     }
 
-    .section3_card {
+    .product-page-section3_card {
         padding: 30px 25px;
     }
 
     @media screen and (min-width: 501px) and (max-width: 800px) {
 
-    .section5_buttons {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
+        .product-page-section5_buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
 
-    /* First two buttons stay side by side */
-    .section5_btn_primary,
-    .section5_btn_secondary:first-of-type {
-        flex: 0 0 auto;
-    }
+        /* First two buttons stay side by side */
+        .product-page-section5_btn_primary,
+        .product-page-section5_btn_secondary:first-of-type {
+            flex: 0 0 auto;
+        }
 
-    /* Third button goes to next row */
-    .section5_buttons .openVideoModal {
-        flex: 0 0 100%;
-        max-width: fit-content;
-        margin: 0 auto;
+        /* Third button goes to next row */
+        .section5_buttons .product-page-openVideoModal {
+            flex: 0 0 100%;
+            max-width: fit-content;
+            margin: 0 auto;
+        }
     }
-}
 }
 
 /* ==========================
@@ -596,7 +599,7 @@ h6 {
 
 @media screen and (min-width: 0px) and (max-width: 500px) {
 
-    .products_section1 {
+    .product-page-products_section1 {
         flex-wrap: wrap;
         /* padding: 60px 20px; */
 
@@ -606,20 +609,20 @@ h6 {
         text-align: center;
     }
 
-    .products_section1_left,
-    .products_section1_right {
+    .product-page-products_section1_left,
+    .product-page-products_section1_right {
         width: 100%;
         flex: 0 0 100%;
         display: block;
     }
 
-    .products_section1_left h1 {
+    .product-page-products_section1_left h1 {
         font-size: 34px;
         line-height: 1.15;
         letter-spacing: 0;
     }
 
-    .product_sec1_p {
+    .product-page-product_sec1_p {
         font-size: 15px;
         max-width: 100%;
     }
@@ -630,36 +633,36 @@ h6 {
 
     /* Section 3 */
 
-    .section3 {
+    .product-page-section3 {
         padding: 70px 0;
     }
 
-    .section3_container {
+    .product-page-section3_container {
         padding: 0 20px;
     }
 
-    .section3_content {
+    .product-page-section3_content {
         text-align: center;
     }
 
-    .section3_title {
+    .product-page-section3_title {
         font-size: 32px;
     }
 
-    .section3_description {
+    .product-page-section3_description {
         font-size: 15px;
     }
 
-    .section3_cards {
+    .product-page-section3_cards {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
-    .section3_card {
+    .product-page-section3_card {
         padding: 25px 20px;
     }
 
-    .section3_button {
+    .product-page-section3_button {
         width: 100%;
         max-width: 300px;
         margin: auto;
@@ -671,22 +674,22 @@ h6 {
    SECTION 4
 ========================== */
 
-.section4 {
+.product-page-section4 {
     background: #f7f7f7;
     padding: var(--section-pad);
 }
 
-.section4_container {
+.product-page-section4_container {
     max-width: 1500px;
     margin: auto;
 }
 
-.section4_heading {
+.product-page-section4_heading {
     max-width: 850px;
     margin-bottom: 70px;
 }
 
-.section4_title {
+.product-page-section4_title {
     font-family: "TeX Gyre Pagella", serif;
 
     font-size: var(--h-main);
@@ -696,7 +699,7 @@ h6 {
     margin-bottom: 25px;
 }
 
-.section4_description {
+.product-page-section4_description {
     font-size: 18px;
     line-height: 1.8;
     color: #4d5664;
@@ -704,26 +707,26 @@ h6 {
 }
 
 /* --- Grid Setup --- */
-.section4_cards {
+.product-page-section4_cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
 
 @media screen and (max-width: 1100px) {
-    .section4_cards {
+    .product-page-section4_cards {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media screen and (max-width: 768px) {
-    .section4_cards {
+    .product-page-section4_cards {
         grid-template-columns: 1fr;
     }
 }
 
 /* --- Card Base Wrapper (Restored & Active) --- */
-.section4_card {
+.product-page-section4_card {
     position: relative;
     background: #ffffff;
     border-radius: 28px;
@@ -737,7 +740,7 @@ h6 {
 }
 
 /* Glass-Glance Animation Strip */
-.section4_card::before {
+.product-page-section4_card::before {
     content: '';
     position: absolute;
     top: 0;
@@ -755,12 +758,12 @@ h6 {
     z-index: 3;
 }
 
-.section4_card:hover::before {
+.product-page-section4_card:hover::before {
     left: 150%;
     transition: left 0.65s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-.section4_card:hover {
+.product-page-section4_card:hover {
     transform: translateY(-8px) scale(1.01);
     box-shadow: 0 20px 40px rgba(6, 29, 70, 0.12), 0 4px 12px rgba(6, 29, 70, 0.05);
 }
@@ -768,115 +771,115 @@ h6 {
 /* --- Specific Card Color Themes & Dynamic Tag Matching --- */
 
 /* Blue Theme Mapping */
-.section4_card_blue {
+.product-page-section4_card_blue {
     border: 2px solid #6b8dff;
     border-top-width: 6px;
 }
 
-.section4_card_blue .section4_card_title {
+.product-page-section4_card_blue .product-page-section4_card_title {
     color: #6b8dff;
 }
 
-.section4_card_blue .section4_tag {
+.product-page-section4_card_blue .product-page-section4_tag {
     background: #edf3ff;
     color: #5f7fff;
     border: 1px solid #dbe4ff;
 }
 
-.section4_card_blue:hover .section4_tag {
+.product-page-section4_card_blue:hover .product-page-section4_tag {
     background: #5f7fff;
     color: #ffffff;
     border-color: #5f7fff;
 }
 
 /* Cyan Theme Mapping */
-.section4_card_cyan {
+.product-page-section4_card_cyan {
     border: 2px solid #42c6ff;
     border-top-width: 6px;
 }
 
-.section4_card_cyan .section4_card_title {
+.product-page-section4_card_cyan .product-page-section4_card_title {
     color: #42c6ff;
 }
 
-.section4_card_cyan .section4_tag {
+.product-page-section4_card_cyan .product-page-section4_tag {
     background: #e6f8ff;
     color: #009ad9;
     border: 1px solid #ccefff;
 }
 
-.section4_card_cyan:hover .section4_tag {
+.product-page-section4_card_cyan:hover .product-page-section4_tag {
     background: #42c6ff;
     color: #ffffff;
     border-color: #42c6ff;
 }
 
 /* Purple Theme Mapping */
-.section4_card_purple {
+.product-page-section4_card_purple {
     border: 2px solid #b085d6;
     border-top-width: 6px;
 }
 
-.section4_card_purple .section4_card_title {
+.product-page-section4_card_purple .product-page-section4_card_title {
     color: #b085d6;
 }
 
-.section4_card_purple .section4_tag {
+.product-page-section4_card_purple .product-page-section4_tag {
     background: #f7f0fc;
     color: #9253cc;
     border: 1px solid #eeddfa;
 }
 
-.section4_card_purple:hover .section4_tag {
+.product-page-section4_card_purple:hover .product-page-section4_tag {
     background: #b085d6;
     color: #ffffff;
     border-color: #b085d6;
 }
 
 /* Green Theme Mapping */
-.section4_card_green {
+.product-page-section4_card_green {
     border: 2px solid #1fc79a;
     border-top-width: 6px;
 }
 
-.section4_card_green .section4_card_title {
+.product-page-section4_card_green .product-page-section4_card_title {
     color: #1fc79a;
 }
 
-.section4_card_green .section4_tag {
+.product-page-section4_card_green .product-page-section4_tag {
     background: #eafbf6;
     color: #169e7a;
     border: 1px solid #cef5e9;
 }
 
-.section4_card_green:hover .section4_tag {
+.product-page-section4_card_green:hover .product-page-section4_tag {
     background: #1fc79a;
     color: #ffffff;
     border-color: #1fc79a;
 }
 
 /* --- Inner Layout Elements --- */
-.section4_card_icon {
+.product-page-section4_card_icon {
     margin-bottom: 25px;
     transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-.section4_card:hover .section4_card_icon {
+.product-page-section4_card:hover .product-page-section4_card_icon {
     transform: translateY(-2px) scale(1.05);
 }
 
-.section4_card_icon img {
+.product-page-section4_card_icon img {
     width: 48px;
     height: 48px;
 }
 
-.section4_card_title {
+.product-page-section4_card_title {
     font-size: 20px;
     margin-bottom: 7px;
-    font-family: "Manrope", sans-serif;
+    font-family: "TeX Gyre Pagella", serif;
 }
 
-.section4_card_text {
+.product-page-section4_card_text {
     font-size: 15px;
     line-height: 1.5;
     color: #586171;
@@ -885,7 +888,7 @@ h6 {
 
 }
 
-.section4_tags {
+.product-page-section4_tags {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -893,7 +896,7 @@ h6 {
 }
 
 /* Base structural tag component variables */
-.section4_tag {
+.product-page-section4_tag {
     padding: 6px 12px;
     border-radius: 50px;
     font-size: 12px;
@@ -906,106 +909,106 @@ h6 {
         box-shadow 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-.section4_card:hover .section4_tag {
+.product-page-section4_card:hover .product-page-section4_tag {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 /* --- Media Adjustments --- */
 @media screen and (min-width: 501px) and (max-width: 800px) {
-    .section4 {
+    .product-page-section4 {
         padding: 90px 0;
     }
 
-    .section4_container {
+    .product-page-section4_container {
         padding: 0 40px;
     }
 
-    .section4_heading {
+    .product-page-section4_heading {
         max-width: 100%;
         margin-bottom: 50px;
     }
 
-    .section4_title {
+    .product-page-section4_title {
         font-size: 52px;
         line-height: 1.1;
     }
 
-    .section4_description {
+    .product-page-section4_description {
         font-size: 16px;
         max-width: 100%;
     }
 
-    .section4_cards {
+    .product-page-section4_cards {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
 
-    .section4_card {
+    .product-page-section4_card {
         min-height: auto;
         padding: 25px 20px;
     }
 }
 
 @media screen and (min-width: 0px) and (max-width: 500px) {
-    .section4 {
+    .product-page-section4 {
         padding: 70px 0;
     }
 
-    .section4_container {
+    .product-page-section4_container {
         padding: 0 20px;
     }
 
-    .section4_heading {
+    .product-page-section4_heading {
         max-width: 100%;
         margin-bottom: 40px;
     }
 
-    .section4_title {
+    .product-page-section4_title {
         font-size: 38px;
         line-height: 1.1;
         margin-bottom: 20px;
     }
 
-    .section4_description {
+    .product-page-section4_description {
         font-size: 15px;
         line-height: 1.8;
     }
 
-    .section4_cards {
+    .product-page-section4_cards {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
-    .section4_card {
+    .product-page-section4_card {
         min-height: auto;
         padding: 20px;
         border-radius: 20px;
     }
 
-    .section4_card_icon {
+    .product-page-section4_card_icon {
         margin-bottom: 15px;
     }
 
-    .section4_card_icon img {
+    .product-page-section4_card_icon img {
         width: 40px;
         height: 40px;
     }
 
-    .section4_card_title {
+    .product-page-section4_card_title {
         font-size: 18px;
         margin-bottom: 12px;
     }
 
-    .section4_card_text {
+    .product-page-section4_card_text {
         font-size: 14px;
         line-height: 1.7;
     }
 
-    .section4_tags {
+    .product-page-section4_tags {
         margin-top: 20px;
     }
 
-    .section4_tag {
+    .product-page-section4_tag {
         font-size: 11px;
         padding: 5px 10px;
     }
@@ -1015,7 +1018,7 @@ h6 {
    SECTION 5
 ========================== */
 
-.cta {
+.product-page-cta {
     position: relative;
     overflow: hidden;
     padding: var(--section-pad);
@@ -1027,7 +1030,7 @@ h6 {
 
 /* Glow Effect */
 
-.cta::before {
+.product-page-cta::before {
 
     content: "";
 
@@ -1050,20 +1053,20 @@ h6 {
     filter: blur(80px);
 }
 
-.section5_container {
+.product-page-section5_container {
     max-width: 1400px;
     margin: auto;
     position: relative;
     z-index: 2;
 }
 
-.section5_content {
+.product-page-section5_content {
     text-align: center;
     max-width: 900px;
     margin: auto;
 }
 
-.section5_title {
+.product-page-section5_title {
 
     font-family: "TeX Gyre Pagella", serif;
     color: #ffffff;
@@ -1076,7 +1079,7 @@ h6 {
     margin-bottom: 25px;
 }
 
-.section5_description {
+.product-page-section5_description {
 
     font-family: "Manrope", sans-serif;
     color: rgba(255, 255, 255, .55);
@@ -1087,13 +1090,14 @@ h6 {
 
 /* Buttons */
 
-.section5_buttons {
+.product-page-section5_buttons {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 15px;
 }
-.section5_buttons_row {
+
+.product-page-section5_buttons_row {
     display: flex;
     justify-content: center;
     gap: 15px;
@@ -1101,7 +1105,7 @@ h6 {
 
 /* Primary Button */
 
-.section5_btn_primary {
+.product-page-section5_btn_primary {
 
     padding: 15px 20px;
 
@@ -1126,14 +1130,14 @@ h6 {
     transition: .3s;
 }
 
-.section5_btn_primary:hover {
+.product-page-section5_btn_primary:hover {
 
     transform: translateY(-3px);
 }
 
 /* Secondary Button */
 
-.section5_btn_secondary {
+.product-page-section5_btn_secondary {
 
     padding: 15px 20px;
 
@@ -1159,7 +1163,7 @@ h6 {
     transition: .3s;
 }
 
-.section5_btn_secondary:hover {
+.product-page-section5_btn_secondary:hover {
 
     background: rgba(255, 255, 255, .08);
 }
@@ -1170,12 +1174,12 @@ h6 {
 ========================== */
 
 /* Section 2 — heading scrolls normally, only tab area sticks */
-.section2 {
+.product-page-section2 {
     padding: var(--section-pad);
     background: #fff;
 }
 
-.section2_container {
+.product-page-section2_container {
     max-width: 1500px;
     margin: auto;
 }
@@ -1192,22 +1196,19 @@ h6 {
    Sticks within the scroll track. Has no fixed height so content never clips.
    The heading ABOVE this is already scrolled past before sticking begins.
 ────────────────────────────────────────────────────────────────────────── */
-@media screen and (min-width: 801px) {
-    .section2_sticky_inner {
-        padding: 50px 0 20px;
-        /* Reduced from 70px 0 60px */
-        background: #fff;
-    }
+.product-page-section2_inner {
+    padding: 50px 0 20px;
+    background: #fff;
 }
 
 /* Heading */
 
-.section2_heading {
+.product-page-section2_heading {
     max-width: 850px;
     margin-bottom: 60px;
 }
 
-.section2_subtitle {
+.product-page-section2_subtitle {
     display: inline-block;
     color: #00d4a8;
     font-size: 15px;
@@ -1217,18 +1218,18 @@ h6 {
     font-family: "Manrope", sans-serif;
 }
 
-.section2_title {
+.product-page-section2_title {
     font-size: var(--h-main);
     line-height: 1.05;
     color: #071d46;
     margin-bottom: 25px;
 }
 
-.section2_title_accent {
+.product-page-section2_title_accent {
     color: #00d4a8;
 }
 
-.section2_description {
+.product-page-section2_description {
     color: #5f6978;
     font-size: var(--p-main);
     line-height: 1.8;
@@ -1237,24 +1238,18 @@ h6 {
 
 /* Tabs */
 
-.section2_tabs {
+.product-page-section2_tabs {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 12px;
     margin-bottom: 0;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    padding-bottom: 10px;
-    /* Space for scrollbar if visible/needed */
 }
 
-.section2_tabs::-webkit-scrollbar {
+.product-page-section2_tabs::-webkit-scrollbar {
     display: none;
 }
 
-.section2_tab {
+.product-page-section2_tab {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -1272,13 +1267,13 @@ h6 {
     white-space: nowrap;
 }
 
-.section2_tab:hover {
+.product-page-section2_tab:hover {
     border-color: #aabdd4;
     background: #f5f8fc;
 }
 
 /* Dot inside each tab */
-.section2_tab_dot {
+.product-page-section2_tab_dot {
     width: 9px;
     height: 9px;
     border-radius: 50%;
@@ -1288,101 +1283,99 @@ h6 {
 }
 
 /* Per-product dot colours (inactive) */
-.section2_tab_casebook .section2_tab_dot {
+.product-page-section2_tab_casebook .product-page-section2_tab_dot {
     background: #00c48c;
 }
 
-.section2_tab_mycasebook .section2_tab_dot {
+.product-page-section2_tab_mycasebook .product-page-section2_tab_dot {
     background: #b085d6;
 }
 
-.section2_tab_digitaltwin .section2_tab_dot {
+.product-page-section2_tab_digitaltwin .product-page-section2_tab_dot {
     background: #3bc2d4;
 }
 
-.section2_tab_ngs .section2_tab_dot {
+.product-page-section2_tab_ngs .product-page-section2_tab_dot {
     background: #48c6ef;
 }
 
 /* Active states — filled pill */
-.section2_tab_casebook.section2_tab_active {
+.product-page-section2_tab_casebook.product-page-section2_tab_active {
     background: #00c48c;
     border-color: #00c48c;
     color: #fff;
 }
 
-.section2_tab_mycasebook.section2_tab_active {
+.product-page-section2_tab_mycasebook.product-page-section2_tab_active {
     background: #b085d6;
     border-color: #b085d6;
     color: #fff;
 }
 
-.section2_tab_digitaltwin.section2_tab_active {
+.product-page-section2_tab_digitaltwin.product-page-section2_tab_active {
     background: #3bc2d4;
     border-color: #3bc2d4;
     color: #fff;
 }
 
-.section2_tab_ngs.section2_tab_active {
+.product-page-section2_tab_ngs.product-page-section2_tab_active {
     background: #48c6ef;
     border-color: #48c6ef;
     color: #fff;
 }
 
 /* Active dot turns white */
-.section2_tab_active .section2_tab_dot {
+.product-page-section2_tab_active .product-page-section2_tab_dot {
     background: #fff;
 }
 
 /* Hairline divider below tabs */
-.section2_divider {
+.product-page-section2_divider {
     height: 1px;
     background: #e2e8f0;
     margin: 20px 0 20px;
 }
 
 /* Container for absolute panels */
-.section2_panels {
+.product-page-section2_panels {
     position: relative;
-    height: 600px;
-    /* Switched from 70vh to fixed 600px to tighten up the layout */
     min-height: 500px;
 }
 
 /* Panel — absolute to allow overlapping cross-fades */
-.section2_panel {
+.product-page-section2_panel {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
-    overflow-y: auto;
-    padding-right: 15px;
+    height: auto;
     opacity: 0;
     visibility: hidden;
-    scrollbar-width: thin;
+    overflow: visible;
+    padding-right: 0;
 }
 
 /* Custom scrollbar for better aesthetics */
-.section2_panel::-webkit-scrollbar {
+.product-page-section2_panel::-webkit-scrollbar {
     width: 4px;
 }
 
-.section2_panel::-webkit-scrollbar-track {
+.product-page-section2_panel::-webkit-scrollbar-track {
     background: transparent;
 }
 
-.section2_panel::-webkit-scrollbar-thumb {
+.product-page-section2_panel::-webkit-scrollbar-thumb {
     background: rgba(7, 29, 70, 0.1);
     border-radius: 10px;
 }
 
-.section2_panel_active {
+.product-page-section2_panel_active {
+    position: relative;
     opacity: 1;
     visibility: visible;
 }
 
-.section2_panel_inner {
+.product-page-section2_panel_inner {
     display: flex;
     gap: 60px;
     align-items: flex-start;
@@ -1403,12 +1396,12 @@ h6 {
     }
 }
 
-.section2_left {
+.product-page-section2_left {
     flex: 0 0 41%;
 }
 
 /* Panel label */
-.section2_panel_label {
+.product-page-section2_panel_label {
     display: inline-block;
 
     font-size: 12px;
@@ -1419,53 +1412,52 @@ h6 {
     font-family: "Manrope", sans-serif;
 }
 
-.cion {
+.product-page-cion {
     color: #00d4a8;
 }
 
-.purple {
+.product-page-purple {
     color: #b085d6;
 }
 
-.blue {
+.product-page-blue {
     color: #3bc2d4;
 }
 
-.lightblue {
+.product-page-lightblue {
     color: #48c6ef;
 }
 
 /* Panel title */
-.section2_panel_title {
+.product-page-section2_panel_title {
     color: #071d46;
     font-size: var(--h-sub);
     line-height: 1.1;
     margin-bottom: 20px;
 }
 
-.section2_panel_title_accent {
-    color: inherit;
-    /* Refilled to avoid empty ruleset warning */
+.product-page-section2_panel_title_accent {
+    font-weight: inherit;
 }
 
-.section2_accent_casebook {
+.product-page-section2_accent_casebook {
     color: #00c48c;
 }
 
-.section2_accent_mycasebook {
+.product-page-section2_accent_mycasebook {
     color: #b085d6;
 }
 
-.section2_accent_digitaltwin {
+.product-page-section2_accent_digitaltwin {
     color: #3bc2d4;
 }
 
-.section2_accent_ngs {
+.product-page-section2_accent_ngs {
     color: #48c6ef;
 }
 
 /* Panel description */
-.section2_panel_description {
+.product-page-section2_panel_description {
     color: #5f6978;
     font-size: 16px;
     line-height: 1.8;
@@ -1474,12 +1466,12 @@ h6 {
 }
 
 /* Feature list */
-.section2_features {
+.product-page-section2_features {
     list-style: none;
     margin-bottom: 28px;
 }
 
-.section2_feature {
+.product-page-section2_feature {
     display: grid;
     grid-template-columns: auto 1fr auto;
     grid-template-rows: auto auto;
@@ -1493,12 +1485,12 @@ h6 {
     transition: all 0.3s ease;
 }
 
-.section2_feature:hover {
+.product-page-section2_feature:hover {
 
     transform: translateY(-2px);
 }
 
-.section2-new {
+.product-page-section2-new {
     display: grid;
     grid-template-columns: auto 1fr auto;
     grid-template-rows: auto auto;
@@ -1512,7 +1504,7 @@ h6 {
     transition: all 0.3s ease;
 }
 
-.section2_feature_dot {
+.product-page-section2_feature_dot {
     grid-column: 1;
     grid-row: 1 / 3;
     align-self: center;
@@ -1523,27 +1515,27 @@ h6 {
 }
 
 /* Individual Dot Colors */
-.dot_breast {
+.product-page-dot_breast {
     background: #eec0f4;
 }
 
-.dot_lung {
+.product-page-dot_lung {
     background: #4fc3f7;
 }
 
-.dot_colorectal {
+.product-page-dot_colorectal {
     background: #11b78d;
 }
 
-.dot_ovarian {
+.product-page-dot_ovarian {
     background: #b39ddb;
 }
 
-.dot_liver {
+.product-page-dot_liver {
     background: #ffccbc;
 }
 
-.section2_feature_title {
+.product-page-section2_feature_title {
     grid-column: 2;
     grid-row: 1;
     color: #071d46;
@@ -1553,7 +1545,7 @@ h6 {
     display: block;
 }
 
-.section2_feature_text {
+.product-page-section2_feature_text {
     grid-column: 2;
     grid-row: 2;
     color: #5f6978;
@@ -1564,7 +1556,7 @@ h6 {
 }
 
 /* Badges */
-.section2_feature_badge {
+.product-page-section2_feature_badge {
     grid-column: 3;
     grid-row: 1 / 3;
     align-self: center;
@@ -1576,18 +1568,18 @@ h6 {
     white-space: nowrap;
 }
 
-.section2_badge_live {
+.product-page-section2_badge_live {
     background: #d5f5ec;
     color: #00a878;
 }
 
-.section2_badge_soon {
+.product-page-section2_badge_soon {
     background: #e8f4ff;
     color: #3a87d5;
 }
 
 /* Digital Twin CTA link */
-.section2_cta_link {
+.product-page-section2_cta_link {
     display: inline-flex;
     align-items: center;
     padding: 15px 28px;
@@ -1603,13 +1595,13 @@ h6 {
     margin-top: 8px;
 }
 
-.section2_cta_link:hover {
+.product-page-section2_cta_link:hover {
     background: #3bc2d4;
     color: #fff;
 }
 
 /* NGS Stats */
-.section2_ngs_stats {
+.product-page-section2_ngs_stats {
     display: flex;
     background: #f4fafc;
     border-radius: 12px;
@@ -1618,7 +1610,7 @@ h6 {
     margin-bottom: 20px;
 }
 
-.section2_ngs_stat {
+.product-page-section2_ngs_stat {
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -1627,24 +1619,24 @@ h6 {
     border-right: 1px solid #d9eef5;
 }
 
-.section2_ngs_stat:last-child {
+.product-page-section2_ngs_stat:last-child {
     border-right: none;
     padding-right: 0;
     padding-left: 20px;
 }
 
-.section2_ngs_stat:nth-child(2) {
+.product-page-section2_ngs_stat:nth-child(2) {
     padding-left: 20px;
 }
 
-.section2_ngs_stat_value {
+.product-page-section2_ngs_stat_value {
     font-size: 22px;
     font-weight: 800;
     color: #071d46;
     font-family: "Manrope", sans-serif;
 }
 
-.section2_ngs_stat_label {
+.product-page-section2_ngs_stat_label {
     font-size: 11px;
     font-weight: 600;
     color: #8090a4;
@@ -1654,13 +1646,13 @@ h6 {
 }
 
 /* NGS Certifications */
-.section2_ngs_certs {
+.product-page-section2_ngs_certs {
     background: #f4fafc;
     border-radius: 12px;
     padding: 16px 20px;
 }
 
-.section2_ngs_cert_title {
+.product-page-section2_ngs_cert_title {
     display: block;
     font-size: 13px;
     font-weight: 700;
@@ -1669,13 +1661,13 @@ h6 {
     font-family: "Manrope", sans-serif;
 }
 
-.section2_ngs_cert_tags {
+.product-page-section2_ngs_cert_tags {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
 }
 
-.section2_ngs_cert_tag {
+.product-page-section2_ngs_cert_tag {
     padding: 5px 12px;
     border-radius: 50px;
     background: #daf0f7;
@@ -1686,13 +1678,13 @@ h6 {
 }
 
 /* Right column */
-.section2_right {
+.product-page-section2_right {
     flex: 0 0 57%;
     /* max-height: 100vh; */
 
 }
 
-.section2_media {
+.product-page-section2_media {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1700,7 +1692,7 @@ h6 {
     overflow: hidden;
 }
 
-.section2_media_mycasebook {
+.product-page-section2_media_mycasebook {
     margin: 0 auto;
     display: flex;
     justify-content: center;
@@ -1708,13 +1700,19 @@ h6 {
 }
 
 /* All tab images / videos — uniform sizing, consistent across all tabs */
-.section2_right img,
-.section2_right video {
+.product-page-section2_right img,
+.product-page-section2_right source,
+.product-page-section2_right video {
     width: 100%;
-    /* max-height: 540px; */
+    max-height: 540px;
     object-fit: contain;
     display: block;
     border-radius: 12px;
+    /* height: 500px; */
+}
+
+.product-section2-animate video {
+    height: 500px !important;
 }
 
 /* ==========================
@@ -1727,18 +1725,17 @@ h6 {
 
 /* ── Tablet & Small Laptops (1024px and below) ── */
 @media screen and (max-width: 1024px) {
-    .section2 {
+    .product-page-section2 {
         padding: 80px 0;
-        height: auto !important;
     }
 
     /* Structural Stack: Disable sticky behaviour and allow content to flow naturally */
-    .section2_panels {
+    .product-page-section2_panels {
         height: auto !important;
         position: relative;
     }
 
-    .section2_panel {
+    .product-page-section2_panel {
         position: absolute !important;
         top: 0;
         left: 0;
@@ -1749,13 +1746,13 @@ h6 {
         visibility: hidden;
     }
 
-    .section2_panel.section2_panel_active {
+    .product-page-section2_panel.product-page-section2_panel_active {
         position: relative !important;
         opacity: 1 !important;
         visibility: visible !important;
     }
 
-    .section2_panel_inner {
+    .product-page-section2_panel_inner {
         flex-direction: column;
         gap: 40px;
         align-items: center;
@@ -1763,20 +1760,20 @@ h6 {
         text-align: center;
     }
 
-    .section2_left,
-    .section2_right {
+    .product-page-section2_left,
+    .product-page-section2_right {
         width: 100%;
         flex: 0 0 100%;
     }
 
-    .section2_features {
+    .product-page-section2_features {
         text-align: left;
         /* Keep features readable */
         max-width: 600px;
         margin: 0 auto 28px auto;
     }
 
-    .section2_media_mycasebook {
+    .product-page-section2_media_mycasebook {
         max-width: 320px;
         margin: 0 auto;
     }
@@ -1784,38 +1781,42 @@ h6 {
 
 /* ── Tablet (800px and below) ── */
 @media screen and (max-width: 800px) {
-    .section2_container {
+    .product-page-section2_container {
         padding: 0 40px;
     }
 
-    .section2_title {
+    .product-page-section2_title {
         font-size: 44px;
     }
 
-    .section2_panel_title {
+    .product-page-section2_panel_title {
         font-size: 32px;
     }
 }
 
 /* ── Mobile (500px and below) ── */
 @media screen and (max-width: 500px) {
-    .section2 {
+    .product-page-section2 {
         padding: 60px 0;
     }
 
-    .section2_container {
+    .product-page-section2_container {
         padding: 0 20px;
     }
 
-    .section2_title {
+    .product-page-section2_title {
         font-size: 34px;
     }
 
-    .section2_panel_title {
+    .product-page-section2_feature {
+        padding: 22px 10px;
+    }
+
+    .product-page-section2_panel_title {
         font-size: 26px;
     }
 
-    .section2_tabs {
+    .product-page-section2_tabs {
         gap: 8px;
         justify-content: flex-start;
         padding-left: 20px;
@@ -1823,91 +1824,43 @@ h6 {
         flex-wrap: wrap;
     }
 
-    .section2_tab {
+    .product-page-section2_tab {
         font-size: 12px;
         padding: 8px 14px;
     }
 
-    .section5_buttons_row{
+    .product-page-section5_buttons_row {
         flex-direction: column;
 
     }
-    .section5_buttons {
+
+    .product-page-section5_buttons {
         gap: 15px;
         flex-direction: column;
     }
-    .section5_btn_secondary {
+
+    .product-page-section5_btn_secondary {
         padding: 10px;
         font-size: 12px;
     }
 }
 
-/* ==========================
-   SECTION 2 — CLICK-ONLY VERSION
-   Desktop only (> 1024px). Hidden on tablet & phone.
-========================== */
-
-/* Hide on tablet and phone */
-.section2_clickonly {
-    display: none;
+/* Section 2 standard responsive layout */
+.product-page-section2_tabs_main {
+    display: block;
 }
 
-/* Show only on desktop (above 1024px) */
-@media screen and (min-width: 1025px) {
-    .section2_clickonly {
-        display: block;
-        /* padding: 70px 0 60px; */
-        background: #f9fbfd;
-        /* border-top: 1px solid #e8edf4; */
+@media screen and (max-width: 1024px) {
+    .product-page-section2_panel_inner {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+        text-align: center;
     }
 
-    /* Inner wrapper shares same styling as sticky inner but is NOT sticky */
-    .section2_clickonly_inner {
-        padding: 0;
-        /* override: no sticky padding needed */
-    }
-
-    /* Panels container — auto height, no fixed viewport height */
-    .section2_clickonly .section2_panels {
-        height: auto;
-        position: relative;
-        min-height: 520px;
-    }
-
-    /* All panels hidden by default */
-    .section2_clickonly .section2_panel {
-        position: absolute;
-        top: 0;
-        left: 0;
+    .product-page-section2_left,
+    .product-page-section2_right {
         width: 100%;
-        height: auto;
-        opacity: 0;
-        visibility: hidden;
-        overflow: visible;
-        padding-right: 0;
-        transition: opacity 0.35s ease, visibility 0.35s ease;
-    }
-
-    /* Active panel is visible and in flow */
-    .section2_clickonly .section2_panel.section2_panel_active {
-        position: relative;
-        opacity: 1;
-        visibility: visible;
-    }
-
-    /* Panel inner: horizontal layout on desktop */
-    .section2_clickonly .section2_panel_inner {
-        flex-direction: row;
-        gap: 60px;
-        align-items: flex-start;
-        text-align: left;
-    }
-
-    .section2_clickonly .section2_left {
-        flex: 0 0 41%;
-    }
-
-    .section2_clickonly .section2_right {
-        flex: 0 0 57%;
+        flex: 0 0 100%;
     }
 }

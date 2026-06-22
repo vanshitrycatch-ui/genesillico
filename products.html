@@ -4,16 +4,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Document</title>
+  <title>GeneSilico Products | Precision Oncology Decision Support Platform</title>
+  <meta name="description"
+    content="Experience the GeneSilico Product Suite: Casebook, MyCasebook, Digital Twin, and Deep Precision™ NGS. Integrated AI-native solutions for advanced oncology care and therapy simulation.">
   <link
     href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap"
     rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/products.css" />
-  <link rel="stylesheet" href="assets/css/footer.css" />
   <link rel="stylesheet" href="assets/css/header.css" />
-  <link rel="stylesheet" href="assets/css/styleHome.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
 
 </head>
 
@@ -50,27 +51,27 @@
     </div>
   </header>
   <!-- section 1 - start -->
-  <section class="products_section1">
-    <div class="products_section1_left">
-      <button>
-        <span id="bullet">•</span>
+  <section class="product-page-products_section1">
+    <div class="product-page-products_section1_left">
+      <button class="product-page-powered-btn">
+        <span id="product-page-bullet">•</span>
         POWERED BY THE CANCERAI PLATFORM
       </button>
       <h1>
         Built for each patient.
-        <span class="product_sec1_sub-heading">
+        <span class="product-page-product_sec1_sub-heading">
           Every cancer journey is unique.
         </span>
       </h1>
 
-      <p class="product_sec1_p">
+      <p class="product-page-product_sec1_p">
         The gSage CancerAI Platform brings four integrated products —
         Casebook, MyCasebook, Digital Twin, and Deep Precision™ NGS — together
         at every decision point in cancer care.
       </p>
     </div>
-    <div class="products_section1_right">
-      <img src="assets/images/GS-2026-CancerAI CaseBook My Casebook PNG.png" alt="" />
+    <div class="product-page-products_section1_right">
+      <img src="assets/images/GS-2026-CancerAI CaseBook My Casebook PNG.png" alt="gSage CancerAI Platform Products" />
     </div>
   </section>
 
@@ -78,19 +79,19 @@
 
   <!-- section 2 - start -->
 
-  <section class="section2">
-    <div class="section2_container">
+  <section class="product-page-section2">
+    <div class="product-page-section2_container">
       <!-- Heading -->
 
-      <div class="section2_heading">
-        <!-- <span class="section2_subtitle"> THE PRODUCTS </span> -->
+      <div class="product-page-section2_heading">
+        <!-- <span class="product-page-section2_subtitle"> THE PRODUCTS </span> -->
 
-        <h2 class="section2_title">
+        <h2 class="product-page-section2_title">
           Four products.<br />
-          <span class="section2_title_accent">One platform.</span>
+          <span class="product-page-section2_title_accent">One platform.</span>
         </h2>
 
-        <p class="section2_description">
+        <p class="product-page-section2_description">
           Casebook is the system of record. MyCasebook keeps the patient
           connected. Digital Twin ranks every therapy before a single dose.
           Deep Precision™ NGS is the strongest data input. All four run on the
@@ -98,89 +99,83 @@
         </p>
       </div>
 
-      <!-- ========================================
-                 SCROLL TRACK — gives scroll distance for tabs
-                 Heading above scrolls normally.
-                 Only this zone is sticky.
-            ========================================= -->
-
-      <!-- /.section2_scroll_track -->
-
-      <!-- ========================================
-           CLICK-ONLY VERSION — desktop only (hidden on tablet/phone)
-           No scroll effect. Tabs switch panels on click only.
-           ========================================= -->
-      <div class="section2_clickonly">
-        <div class="section2_sticky_inner section2_clickonly_inner">
-          <!-- Tabs -->
-          <div class="section2_tabs" id="clickonly_tabs">
-            <button class="section2_tab section2_tab_active section2_tab_casebook" data-panel-target="co-1"
-              onclick="switchTabClickOnly(0)">
-              <span class="section2_tab_dot"></span> Casebook
+      <div class="product-page-section2_tabs_main">
+        <div class="product-page-section2_inner">
+          <div class="product-page-section2_tabs" id="product-page-clickonly_tabs">
+            <button
+              class="product-page-section2_tab product-page-section2_tab_active product-page-section2_tab_casebook"
+              data-panel-target="product-page-co-1" onclick="productPageSwitchTabClickOnly(0)">
+              <span class="product-page-section2_tab_dot"></span> Casebook
             </button>
-            <button class="section2_tab section2_tab_mycasebook" data-panel-target="co-2"
-              onclick="switchTabClickOnly(1)">
-              <span class="section2_tab_dot"></span> MyCasebook
+            <button class="product-page-section2_tab product-page-section2_tab_mycasebook"
+              data-panel-target="product-page-co-2" onclick="productPageSwitchTabClickOnly(1)">
+              <span class="product-page-section2_tab_dot"></span> MyCasebook
             </button>
-            <button class="section2_tab section2_tab_digitaltwin" data-panel-target="co-3"
-              onclick="switchTabClickOnly(2)">
-              <span class="section2_tab_dot"></span> Digital Twin
+            <button class="product-page-section2_tab product-page-section2_tab_digitaltwin"
+              data-panel-target="product-page-co-3" onclick="productPageSwitchTabClickOnly(2)">
+              <span class="product-page-section2_tab_dot"></span> Digital Twin
             </button>
-            <button class="section2_tab section2_tab_ngs" data-panel-target="co-4" onclick="switchTabClickOnly(3)">
-              <span class="section2_tab_dot"></span> Deep Precision™ NGS
+            <button class="product-page-section2_tab product-page-section2_tab_ngs"
+              data-panel-target="product-page-co-4" onclick="productPageSwitchTabClickOnly(3)">
+              <span class="product-page-section2_tab_dot"></span> Deep Precision™ NGS
             </button>
           </div>
 
           <!-- Divider -->
-          <div class="section2_divider"></div>
+          <div class="product-page-section2_divider"></div>
 
           <!-- Panels Container -->
-          <div class="section2_panels section2_clickonly_panels">
+          <div class="product-page-section2_panels product-page-section2_clickonly_panels">
             <!-- PANEL 1 - CASEBOOK -->
-            <div class="section2_panel section2_panel_active" id="co-panel-1">
-              <div class="section2_panel_inner">
-                <div class="section2_left">
-                  <span class="section2_panel_label cion">GSAGE® CASEBOOK</span>
-                  <h3 class="section2_panel_title">
+            <div class="product-page-section2_panel product-page-section2_panel_active" id="product-page-co-panel-1">
+              <div class="product-page-section2_panel_inner">
+                <div class="product-page-section2_left">
+                  <span class="product-page-section2_panel_label product-page-icon">GSAGE® CASEBOOK</span>
+                  <h3 class="product-page-section2_panel_title">
                     An AI-native EHR
-                    <span class="section2_panel_title_accent section2_accent_casebook">purpose-built for cancer.</span>
+                    <span
+                      class="product-page-section2_panel_title_accent product-page-section2_accent_casebook">purpose-built
+                      for cancer.</span>
                   </h3>
-                  <p class="section2_panel_description">
+                  <p class="product-page-section2_panel_description">
                     Every test, scan, and note for one patient unified into a
                     single structured, evidence-graded record that every
                     workflow draws on.
                   </p>
-                  <ul class="section2_features">
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Any test, any source</span>
-                      <span class="section2_feature_text">Brings together genomic sequencing from any lab,
+                  <ul class="product-page-section2_features">
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Any test, any source</span>
+                      <span class="product-page-section2_feature_text">Brings together genomic sequencing from any lab,
                         tissue and blood biomarker tests, pathology slides,
                         and scans alongside the patient's existing hospital
                         records.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">One structured record per patient</span>
-                      <span class="section2_feature_text">Every input is typed, organized, and linked into one
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">One structured record per patient</span>
+                      <span class="product-page-section2_feature_text">Every input is typed, organized, and linked into
+                        one
                         longitudinal record — the single source of truth the
                         Digital Twin and every workflow read from.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Workflows built in</span>
-                      <span class="section2_feature_text">Interpret the genome, anticipate resistance, rank
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Workflows built in</span>
+                      <span class="product-page-section2_feature_text">Interpret the genome, anticipate resistance, rank
                         treatments, prepare the tumor board, and match
                         clinical trials powered by the Digital Twin, with the
                         evidence cited.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Hours of test review, synthesized in seconds</span>
-                      <span class="section2_feature_text">What once took 2–4 hours of manual cross-referencing,
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Hours of test review, synthesized in
+                        seconds</span>
+                      <span class="product-page-section2_feature_text">What once took 2–4 hours of manual
+                        cross-referencing,
                         now delivered as a clinician-ready summary, reviewed
                         and signed by a molecular pathologist.</span>
                     </li>
                   </ul>
                 </div>
-                <div class="section2_right">
-                  <div class="section2_media section2_media_casebook">
+                <div class="product-page-section2_right">
+                  <div class="product-page-section2_media product-page-section2_media_casebook">
                     <video autoplay muted loop playsinline>
                       <source src="assets/video/(4) In-Casebook Workflow Execution &amp; Artefact Download.mov" />
                     </video>
@@ -190,209 +185,216 @@
             </div>
 
             <!-- PANEL 2 - MYCASEBOOK -->
-            <div class="section2_panel" id="co-panel-2">
-              <div class="section2_panel_inner">
-                <div class="section2_left">
-                  <span class="section2_panel_label purple">GSAGE® MYCASEBOOK</span>
-                  <h3 class="section2_panel_title">
+            <div class="product-page-section2_panel" id="product-page-co-panel-2">
+              <div class="product-page-section2_panel_inner">
+                <div class="product-page-section2_left">
+                  <span class="product-page-section2_panel_label product-page-purple">GSAGE® MYCASEBOOK</span>
+                  <h3 class="product-page-section2_panel_title">
                     The patient's
-                    <span class="section2_panel_title_accent section2_accent_mycasebook">companion.</span>
+                    <span
+                      class="product-page-section2_panel_title_accent product-page-section2_accent_mycasebook">companion.</span>
                   </h3>
-                  <p class="section2_panel_description">
+                  <p class="product-page-section2_panel_description">
                     Everything the patient needs between visits: their records
                     in plain language, symptom tracking, medication and visit
                     support, and caregiver tools. Always connected to the
                     oncologist's Casebook, always current.
                   </p>
-                  <ul class="section2_features">
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Understand your records</span>
-                      <span class="section2_feature_text">Guided onboarding, document upload and storage, and
+                  <ul class="product-page-section2_features">
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Understand your records</span>
+                      <span class="product-page-section2_feature_text">Guided onboarding, document upload and storage,
+                        and
                         AI interpretation. Reports, labs, and genomic results
                         are explained in plain language, no medical background
                         required.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Symptom management &amp; tracking</span>
-                      <span class="section2_feature_text">Log symptoms day to day, get AI-assisted
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Symptom management &amp; tracking</span>
+                      <span class="product-page-section2_feature_text">Log symptoms day to day, get AI-assisted
                         interpretation, and surface irregularities early,
                         including flags from wearable metrics.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Medication &amp; visits</span>
-                      <span class="section2_feature_text">Medication adherence support, structured visit
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Medication &amp; visits</span>
+                      <span class="product-page-section2_feature_text">Medication adherence support, structured visit
                         preparation, and post-visit analysis keep every
                         appointment on track.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Caregiver tools</span>
-                      <span class="section2_feature_text">Invite caregivers, set access controls, and share a
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Caregiver tools</span>
+                      <span class="product-page-section2_feature_text">Invite caregivers, set access controls, and share
+                        a
                         task board so family can help carry the load.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Connected care</span>
-                      <span class="section2_feature_text">Live sync with the oncologist's Casebook through the
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Connected care</span>
+                      <span class="product-page-section2_feature_text">Live sync with the oncologist's Casebook through
+                        the
                         CancerAI Platform, plus care-team messaging and
                         financial navigation &amp; support.</span>
                     </li>
                   </ul>
                 </div>
-                <div class="section2_right">
-                  <div class="section2_media section2_media_mycasebook">
-                    <img src="assets/images/GS-2026-CancerAI%20CaseBook%20My%20Casebook%20PNG.png"
-                      alt="MyCasebook App" />
+                <div class="product-page-section2_right product-page-product-section2-animate">
+                  <div class="product-page-section2_media product-page-section2_media_mycasebook">
+                    <video src="assets/video/MyCasebook-Demo.mov" controls autoplay muted></video>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- PANEL 3 - DIGITAL TWIN -->
-            <div class="section2_panel" id="co-panel-3">
-              <div class="section2_panel_inner">
-                <div class="section2_left">
-                  <span class="section2_panel_label blue">GSAGE® DIGITAL TWIN</span>
-                  <h3 class="section2_panel_title">
+            <div class="product-page-section2_panel" id="product-page-co-panel-3">
+              <div class="product-page-section2_panel_inner">
+                <div class="product-page-section2_left">
+                  <span class="product-page-section2_panel_label product-page-blue">GSAGE® DIGITAL TWIN</span>
+                  <h3 class="product-page-section2_panel_title">
                     Before you treat the patient,
-                    <span class="section2_panel_title_accent section2_accent_digitaltwin">treat their digital
+                    <span
+                      class="product-page-section2_panel_title_accent product-page-section2_accent_digitaltwin">treat
+                      their digital
                       twin.</span>
                   </h3>
-                  <p class="section2_panel_description">
+                  <p class="product-page-section2_panel_description">
                     A molecular replica of each patient's tumor that ranks
                     every therapy before a single dose. It reasons at the
                     atomic biological level using causal AI, not black-box
                     neural networks, consistent across every hospital,
                     scanner, and patient population.
                   </p>
-                  <ul class="section2_features">
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Ingest from Casebook</span>
-                      <span class="section2_feature_text">Patient data captured via mobile uploads,
+                  <ul class="product-page-section2_features">
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Ingest from Casebook</span>
+                      <span class="product-page-section2_feature_text">Patient data captured via mobile uploads,
                         point-of-care capture, voice dictation, and FHIR
                         integration — a complete, structured longitudinal
                         record per patient. The substrate the twin is built
                         on.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Twin instantiation</span>
-                      <span class="section2_feature_text">Multimodal models extract structured features from
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Twin instantiation</span>
+                      <span class="product-page-section2_feature_text">Multimodal models extract structured features
+                        from
                         biopsy slides, imaging, genomic panels, and labs:
                         hundreds of typed fields, each carrying a calibrated
                         uncertainty estimate.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Specialized AI agents &amp; simulation engines</span>
-                      <span class="section2_feature_text">A team of specialist agents reasons over the twin,
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Specialized AI agents &amp; simulation
+                        engines</span>
+                      <span class="product-page-section2_feature_text">A team of specialist agents reasons over the
+                        twin,
                         drawing on a library of validated, version-locked
                         models: survival, response, toxicity, and recurrence,
                         risk. Each agent owns a domain; together they converge
                         into a single prioritized recommendation.</span>
                     </li>
-                    <li class="section2_feature">
-                      <span class="section2_feature_title">Tumor board decision interface</span>
-                      <span class="section2_feature_text">Embedded in Casebook and tumor-board workflows.
+                    <li class="product-page-section2_feature">
+                      <span class="product-page-section2_feature_title">Tumor board decision interface</span>
+                      <span class="product-page-section2_feature_text">Embedded in Casebook and tumor-board workflows.
                         Compare regimens side by side: survival curves,
                         toxicity, resistance trajectories, all with citations,
                         supporting data, and one reasoned recommendation.
                         Every output auditable and traceable.</span>
                     </li>
                   </ul>
-                  <a href="#" class="section2_cta_link">SEE HOW THE DIGITAL TWIN WORKS →</a>
+                  <a href="#" class="product-page-section2_cta_link">SEE HOW THE DIGITAL TWIN WORKS →</a>
                 </div>
-                <div class="section2_right">
-                  <div class="section2_media section2_media_digitaltwin">
-                    <img src="assets/images/GeneSilico%20Digital%20Twin%20Patient%201UK-65-F%202__Page_4.jpg"
-                      alt="Digital Twin" />
+                <div class="product-page-section2_right">
+                  <div class="product-page-section2_media product-page-section2_media_digitaltwin">
+                    <video src="assets/video/GS-2026-VIDEO-Digital Twin Report.mp4" controls></video>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- PANEL 4 - NGS -->
-            <div class="section2_panel" id="co-panel-4">
-              <div class="section2_panel_inner">
-                <div class="section2_left">
-                  <span class="section2_panel_label lightblue">DEEP PRECISION™ NGS</span>
-                  <h3 class="section2_panel_title">
+            <div class="product-page-section2_panel" id="product-page-co-panel-4">
+              <div class="product-page-section2_panel_inner">
+                <div class="product-page-section2_left">
+                  <span class="product-page-section2_panel_label product-page-lightblue">DEEP PRECISION™ NGS</span>
+                  <h3 class="product-page-section2_panel_title">
                     The strongest
-                    <span class="section2_panel_title_accent section2_accent_ngs">Digital Twin input.</span>
+                    <span class="product-page-section2_panel_title_accent product-page-section2_accent_ngs">Digital Twin
+                      input.</span>
                   </h3>
-                  <p class="section2_panel_description">
+                  <p class="product-page-section2_panel_description">
                     Proprietary cancer sequencing panels built specifically
                     for the Digital Twin, not adapted from general-purpose
                     assays. More data in, stronger twin built.
                   </p>
-                  <ul class="section2_features">
-                    <li class="section2_feature section2-new">
-                      <span class="section2_feature_dot dot_breast"></span>
-                      <span class="section2_feature_title">GS-ST Breast Cancer</span>
-                      <span class="section2_feature_text">BRCA / Pan-cancer backbone. 68 genes.</span>
-                      <!-- <span class="section2_feature_badge section2_badge_live">Live</span> -->
+                  <ul class="product-page-section2_features">
+                    <li class="product-page-section2_feature product-page-section2-new">
+                      <span class="product-page-section2_feature_dot product-page-dot_breast"></span>
+                      <span class="product-page-section2_feature_title">GS-ST Breast Cancer</span>
+                      <span class="product-page-section2_feature_text">BRCA / Pan-cancer backbone. 68 genes.</span>
+                      <!-- <span class="product-page-section2_feature_badge product-page-section2_badge_live">Live</span> -->
                     </li>
-                    <li class="section2_feature section2-new">
-                      <span class="section2_feature_dot dot_lung"></span>
-                      <span class="section2_feature_title">GS-ST Lung NSCLC</span>
-                      <span class="section2_feature_text">Actionable driver mutations + immune cold
+                    <li class="product-page-section2_feature product-page-section2-new">
+                      <span class="product-page-section2_feature_dot product-page-dot_lung"></span>
+                      <span class="product-page-section2_feature_title">GS-ST Lung NSCLC</span>
+                      <span class="product-page-section2_feature_text">Actionable driver mutations + immune cold
                         status.</span>
-                      <!-- <span class="section2_feature_badge section2_badge_soon">June</span> -->
+                      <!-- <span class="product-page-section2_feature_badge product-page-section2_badge_soon">June</span> -->
                     </li>
-                    <li class="section2_feature section2-new">
-                      <span class="section2_feature_dot dot_colorectal"></span>
-                      <span class="section2_feature_title">GS-ST Colorectal</span>
-                      <span class="section2_feature_text">RAS/RAF · Lynch status · MSI.</span>
-                      <!-- <span class="section2_feature_badge section2_badge_soon">June</span> -->
+                    <li class="product-page-section2_feature product-page-section2-new">
+                      <span class="product-page-section2_feature_dot product-page-dot_colorectal"></span>
+                      <span class="product-page-section2_feature_title">GS-ST Colorectal</span>
+                      <span class="product-page-section2_feature_text">RAS/RAF · Lynch status · MSI.</span>
+                      <!-- <span class="product-page-section2_feature_badge product-page-section2_badge_soon">June</span> -->
                     </li>
-                    <li class="section2_feature section2-new">
-                      <span class="section2_feature_dot dot_ovarian"></span>
-                      <span class="section2_feature_title">GS-ST Ovarian</span>
-                      <span class="section2_feature_text">HRR status · DNA repair.</span>
-                      <!-- <span class="section2_feature_badge section2_badge_soon">June</span> -->
+                    <li class="product-page-section2_feature product-page-section2-new">
+                      <span class="product-page-section2_feature_dot product-page-dot_ovarian"></span>
+                      <span class="product-page-section2_feature_title">GS-ST Ovarian</span>
+                      <span class="product-page-section2_feature_text">HRR status · DNA repair.</span>
+                      <!-- <span class="product-page-section2_feature_badge product-page-section2_badge_soon">June</span> -->
                     </li>
-                    <li class="section2_feature section2-new">
-                      <span class="section2_feature_dot dot_liver"></span>
-                      <span class="section2_feature_title">GS-ST Liver HCC + BTC</span>
-                      <span class="section2_feature_text">Tumor evolution, resistance, prognostic.</span>
-                      <!-- <span class="section2_feature_badge section2_badge_soon">June</span> -->
+                    <li class="product-page-section2_feature product-page-section2-new">
+                      <span class="product-page-section2_feature_dot product-page-dot_liver"></span>
+                      <span class="product-page-section2_feature_title">GS-ST Liver HCC + BTC</span>
+                      <span class="product-page-section2_feature_text">Tumor evolution, resistance, prognostic.</span>
+                      <!-- <span class="product-page-section2_feature_badge product-page-section2_badge_soon">June</span> -->
                     </li>
                   </ul>
                 </div>
-                <div class="section2_right">
-                  <div class="section2_media section2_media_ngs">
+                <div class="product-page-section2_right">
+                  <div class="product-page-section2_media product-page-section2_media_ngs">
                     <video autoplay muted loop playsinline>
                       <source src="assets/video/Animate_genomic_data_visualization_202606101439.mp4" />
                     </video>
                   </div>
-                  <div class="section2_ngs_stats">
-                    <div class="section2_ngs_stat">
-                      <span class="section2_ngs_stat_value">1500x</span>
-                      <span class="section2_ngs_stat_label">AVERAGE DEPTH</span>
+                  <div class="product-page-section2_ngs_stats">
+                    <div class="product-page-section2_ngs_stat">
+                      <span class="product-page-section2_ngs_stat_value">1500x</span>
+                      <span class="product-page-section2_ngs_stat_label">AVERAGE DEPTH</span>
                     </div>
-                    <div class="section2_ngs_stat">
-                      <span class="section2_ngs_stat_value">3–5x</span>
-                      <span class="section2_ngs_stat_label">DEEPER THAN STANDARD</span>
+                    <div class="product-page-section2_ngs_stat">
+                      <span class="product-page-section2_ngs_stat_value">3–5x</span>
+                      <span class="product-page-section2_ngs_stat_label">DEEPER THAN STANDARD</span>
                     </div>
-                    <div class="section2_ngs_stat">
-                      <span class="section2_ngs_stat_value">2.0%</span>
-                      <span class="section2_ngs_stat_label">LOD THRESHOLD</span>
+                    <div class="product-page-section2_ngs_stat">
+                      <span class="product-page-section2_ngs_stat_value">2.0%</span>
+                      <span class="product-page-section2_ngs_stat_label">LOD THRESHOLD</span>
                     </div>
                   </div>
-                  <div class="section2_ngs_certs">
-                    <span class="section2_ngs_cert_title">Certifications</span>
-                    <div class="section2_ngs_cert_tags">
-                      <span class="section2_ngs_cert_tag">AMP/ACSG/CAP-tiered</span>
-                      <span class="section2_ngs_cert_tag">FHIR HL7 output</span>
-                      <span class="section2_ngs_cert_tag">Molecular pathologist sign-off</span>
-                      <span class="section2_ngs_cert_tag">FDA-approved therapy mapping</span>
+                  <div class="product-page-section2_ngs_certs">
+                    <span class="product-page-section2_ngs_cert_title">Certifications</span>
+                    <div class="product-page-section2_ngs_cert_tags">
+                      <span class="product-page-section2_ngs_cert_tag">AMP/ACSG/CAP-tiered</span>
+                      <span class="product-page-section2_ngs_cert_tag">FHIR HL7 output</span>
+                      <span class="product-page-section2_ngs_cert_tag">Molecular pathologist sign-off</span>
+                      <span class="product-page-section2_ngs_cert_tag">FDA-approved therapy mapping</span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <!-- /.section2_clickonly_panels -->
         </div>
-        <!-- /.section2_clickonly_inner -->
+        <!-- /.product-page-section2_inner -->
       </div>
-      <!-- /.section2_clickonly -->
+      <!-- /.product-page-section2_tabs_main -->
 
     </div>
     <!-- /.section2_container -->
@@ -402,15 +404,15 @@
 
   <!-- section 3 - start -->
 
-  <section class="section3">
-    <div class="section3_container">
-      <div class="section3_content">
-        <!-- <span class="section3_subtitle">DATA FLYWHEEL</span> -->
-        <h2 class="section3_title">
-          Every patient <span class="section3_title_highlight">makes the</span><br />
-          <span class="section3_title_highlight">system smarter.</span>
+  <section class="product-page-section3">
+    <div class="product-page-section3_container">
+      <div class="product-page-section3_content">
+        <!-- <span class="product-page-section3_subtitle">DATA FLYWHEEL</span> -->
+        <h2 class="product-page-section3_title">
+          Every patient <span class="product-page-section3_title_highlight">makes the</span><br />
+          <span class="product-page-section3_title_highlight">system smarter.</span>
         </h2>
-        <p class="section3_description">
+        <p class="product-page-section3_description">
           Every patient seen makes the next recommendation sharper. The more
           the CancerAI Platform is used, the more labeled clinical data it
           generates — and the more accurate the Digital Twin becomes for the
@@ -419,58 +421,58 @@
       </div>
 
       <!-- New Matrix Layout: All 4 cards visible -->
-      <div class="section3_matrix_grid">
+      <div class="product-page-section3_matrix_grid">
         <!-- Card 1 -->
-        <div class="section3_js_card" data-tilt>
-          <div class="card-shine"></div>
-          <div class="card-inner-content">
-            <div class="section3_card_icon">
+        <div class="product-page-section3_js_card" data-tilt>
+          <div class="product-page-card-shine"></div>
+          <div class="product-page-card-inner-content">
+            <div class="product-page-section3_card_icon">
               <img src="assets/icons/GS-2026-ICON-patient-data-ingested.svg" alt="" />
             </div>
-            <h3 class="section3_card_title">Patient data ingested</h3>
-            <p class="section3_card_text">
+            <h3 class="product-page-section3_card_title">Patient data ingested</h3>
+            <p class="product-page-section3_card_text">
               Tests, outcomes, and notes structured for the twin.
             </p>
           </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="section3_js_card" data-tilt>
-          <div class="card-shine"></div>
-          <div class="card-inner-content">
-            <div class="section3_card_icon">
+        <div class="product-page-section3_js_card" data-tilt>
+          <div class="product-page-card-shine"></div>
+          <div class="product-page-card-inner-content">
+            <div class="product-page-section3_card_icon">
               <img src="assets/icons/GS-2026-ICON-Digital Twin.svg" alt="" />
             </div>
-            <h3 class="section3_card_title">Digital Twin simulates</h3>
-            <p class="section3_card_text">
+            <h3 class="product-page-section3_card_title">Digital Twin simulates</h3>
+            <p class="product-page-section3_card_text">
               Ranked therapies and evidence in one Therapy Selection Report.
             </p>
           </div>
         </div>
 
         <!-- Card 3 -->
-        <div class="section3_js_card" data-tilt>
-          <div class="card-shine"></div>
-          <div class="card-inner-content">
-            <div class="section3_card_icon">
+        <div class="product-page-section3_js_card" data-tilt>
+          <div class="product-page-card-shine"></div>
+          <div class="product-page-card-inner-content">
+            <div class="product-page-section3_card_icon">
               <img src="assets/icons/GS-2026-ICON-clinician-decides.svg" alt="" />
             </div>
-            <h3 class="section3_card_title">Clinician decides</h3>
-            <p class="section3_card_text">
+            <h3 class="product-page-section3_card_title">Clinician decides</h3>
+            <p class="product-page-section3_card_text">
               The Twin informs. The oncologist decides.
             </p>
           </div>
         </div>
 
         <!-- Card 4 -->
-        <div class="section3_js_card" data-tilt>
-          <div class="card-shine"></div>
-          <div class="card-inner-content">
-            <div class="section3_card_icon">
+        <div class="product-page-section3_js_card" data-tilt>
+          <div class="product-page-card-shine"></div>
+          <div class="product-page-card-inner-content">
+            <div class="product-page-section3_card_icon">
               <img src="assets/icons/GS-2026-ICON-outcomes-feed-back-in.svg" alt="" />
             </div>
-            <h3 class="section3_card_title">Outcomes feed back in</h3>
-            <p class="section3_card_text">
+            <h3 class="product-page-section3_card_title">Outcomes feed back in</h3>
+            <p class="product-page-section3_card_text">
               Real-world results recalibrate every engine.
             </p>
           </div>
@@ -483,172 +485,168 @@
                 <span class="button-text">SEE THE DIGITAL TWIN</span>
             </a>
         </div> -->
-    <button class="homeSection3Btn product-sec3-btn">
-      SEE THE DIGITAL TWIN
-
-      <span class="star star1">✦</span>
-      <span class="star star2">✦</span>
-      <span class="star star3">✦</span>
-      <span class="star star4">✦</span>
-      <span class="star star5">✦</span>
-      <span class="star star6">✦</span>
-    </button>
+    <div class="product-page-section3_button_wrapper">
+      <a href="#" class="product-page-section3_button">
+        <span class="product-page-button-track"></span>
+        <span class="product-page-button-text">SEE THE DIGITAL TWIN</span>
+      </a>
+    </div>
   </section>
   <!-- section 3 - end -->
 
   <!-- section 4 - start -->
-  <section class="section4">
-    <div class="section4_container">
-      <div class="section4_heading">
-        <h2 class="section4_title">
+  <section class="product-page-section4">
+    <div class="product-page-section4_container">
+      <div class="product-page-section4_heading">
+        <h2 class="product-page-section4_title">
           Preparation precedes<br />
           precision.
         </h2>
-        <p class="section4_description">
+        <p class="product-page-section4_description">
           Platform-wide capablities, powered by the Digital Twin and applied at every decision point in cancer care.
         </p>
       </div>
 
-      <div class="section4_cards">
-        <div class="section4_card section4_card_blue">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+      <div class="product-page-section4_cards">
+        <div class="product-page-section4_card product-page-section4_card_blue">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/1.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Therapy Selection & Sequencing</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Therapy Selection & Sequencing</h3>
+          <p class="product-page-section4_card_text">
             Ranked regimens with predicted response, resistance trajectory,
             and sequencing implications before any dose.
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_cyan">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_cyan">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/2.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Clinical Trial Matching</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Clinical Trial Matching</h3>
+          <p class="product-page-section4_card_text">
             Continuous background matching against open trials eligibility
             surfaced the moment it is met
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_purple">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_purple">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/3.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Resistance Anticipation</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Resistance Anticipation</h3>
+          <p class="product-page-section4_card_text">
             Resistance trajectory modeled before treatment begins,
             recalculated continuously as ctDNA and imaging arrive.
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
-            <span class="section4_tag">Deep Precision™ NGS</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
+            <span class="product-page-section4_tag">Deep Precision™ NGS</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_green">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_green">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/4.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Toxicity & Safety Surveillance</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Toxicity & Safety Surveillance</h3>
+          <p class="product-page-section4_card_text">
             Pharmacogenomic flags and adverse-event early-warning classifiers
             running in parallel. Risk surfaced before it becomes harm
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
-            <span class="section4_tag">Deep Precision™ NGS</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
+            <span class="product-page-section4_tag">Deep Precision™ NGS</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_purple">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_purple">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/5.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Tumor Board Prep</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Tumor Board Prep</h3>
+          <p class="product-page-section4_card_text">
             Every data source synthesised and ranked before the patient enters
             the room; a complete case brief in seconds.
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_green">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_green">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/6.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">Point-of-Care Evidence Lookup</h3>
-          <p class="section4_card_text">
+          <h3 class="product-page-section4_card_title">Point-of-Care Evidence Lookup</h3>
+          <p class="product-page-section4_card_text">
             NCCN, ESMO, and NCG guidelines reconciled with this patient’s
             molecular reality in the consultation room
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_blue">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_blue">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/7.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">
+          <h3 class="product-page-section4_card_title">
             Continuous Re-analysis on New Data
           </h3>
-          <p class="section4_card_text">
+          <p class="product-page-section4_card_text">
             Every new lab, scan, or report re-runs the twin updated
             recommendations with the reason for every change
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
 
-        <div class="section4_card section4_card_cyan">
-          <div class="laser_track_top"></div>
-          <div class="laser_track_bottom"></div>
-          <div class="section4_card_icon">
+        <div class="product-page-section4_card product-page-section4_card_cyan">
+          <div class="product-page-laser_track_top"></div>
+          <div class="product-page-laser_track_bottom"></div>
+          <div class="product-page-section4_card_icon">
             <img src="assets/icons/2.svg" alt="" />
           </div>
-          <h3 class="section4_card_title">
+          <h3 class="product-page-section4_card_title">
             Drug Discovery & Real-World Evidence
           </h3>
-          <p class="section4_card_text">
+          <p class="product-page-section4_card_text">
             De-identified outcomes power biomarker studies, trial enrichment,
             and data feeds. Fully governed separate from clinician workflows
           </p>
-          <div class="section4_tags">
-            <span class="section4_tag">Digital Twin</span>
-            <span class="section4_tag">Casebook</span>
+          <div class="product-page-section4_tags">
+            <span class="product-page-section4_tag">Digital Twin</span>
+            <span class="product-page-section4_tag">Casebook</span>
           </div>
         </div>
       </div>
@@ -659,19 +657,19 @@
 
   <!-- SECTION 5 START -->
 
-  <section class="cta">
-    <div class="section5_container">
-      <div class="section5_content">
-        <h2 class="section5_title">See every product live.</h2>
+  <section class="product-page-cta">
+    <div class="product-page-section5_container">
+      <div class="product-page-section5_content">
+        <h2 class="product-page-section5_title">See every product live.</h2>
 
-        <p class="section5_description">
+        <p class="product-page-section5_description">
           Request a demo — or explore the science behind the platform.
         </p>
 
-        <div class="section5_buttons_row">
-          <a href="#" class="section5_btn_secondary"> REQUEST A DEMO </a>
+        <div class="product-page-section5_buttons_row">
+          <a href="#" class="product-page-section5_btn_secondary"> REQUEST A DEMO </a>
 
-          <a href="#" class="section5_btn_secondary"> THE SCIENCE </a>
+          <a href="#" class="product-page-section5_btn_secondary"> THE SCIENCE </a>
         </div>
       </div>
     </div>
