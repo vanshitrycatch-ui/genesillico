@@ -1,5 +1,5 @@
 // section 1 js
-const canvas = document.getElementById('science-section-1-network-canvas');
+const canvas = document.getElementById('science-page-section-1-network-canvas');
 const ctx = canvas.getContext('2d');
 
 let width, height, centerX, centerY;
@@ -14,7 +14,7 @@ function resize() {
     canvas.height = height * dpr;
     ctx.scale(dpr, dpr);
 
-    const hubRect = document.querySelector('.science-section-1-hub-center').getBoundingClientRect();
+    const hubRect = document.querySelector('.science-page-section-1-hub-center').getBoundingClientRect();
     const canvasRect = canvas.getBoundingClientRect();
 
     centerX = (hubRect.left - canvasRect.left) + hubRect.width / 2;
@@ -99,7 +99,7 @@ class HexNode {
     }
 }
 
-const twinCanvas = document.getElementById('science-section-1-twin-particle-canvas');
+const twinCanvas = document.getElementById('science-page-section-1-twin-particle-canvas');
 const twinCtx = twinCanvas.getContext('2d');
 let twinDpr = window.devicePixelRatio || 2;
 
@@ -183,7 +183,7 @@ function animate() {
         ctx.stroke();
     }
 
-    const twinContainer = document.querySelector('.science-section-1-digital-twin-container');
+    const twinContainer = document.querySelector('.science-page-section-1-digital-twin-container');
     if (twinContainer && window.innerWidth > 800) {
         const twinRect = twinContainer.getBoundingClientRect();
         const canvasRect = canvas.getBoundingClientRect();
@@ -204,7 +204,7 @@ function animate() {
         node.draw();
     });
 
-    const rotatingSvg = document.querySelector('.science-section-1-rotating-text-ring');
+    const rotatingSvg = document.querySelector('.science-page-section-1-rotating-text-ring');
     if (rotatingSvg) {
         rotatingSvg.style.transform = `rotate(${rotation * 15}deg)`;
     }
@@ -224,12 +224,12 @@ animate();
 
 // section 3 js
 document.addEventListener("DOMContentLoaded", () => {
-    const scienceNodes = document.querySelectorAll(".science-section-2-node");
-    const arrowChannels = document.querySelectorAll(".science-section-2-arrow-channel");
+    const scienceNodes = document.querySelectorAll(".science-page-section-2-node");
+    const arrowChannels = document.querySelectorAll(".science-page-section-2-arrow-channel");
     const ambientGlow = document.getElementById("scienceSectionGlow");
 
     scienceNodes.forEach((node) => {
-        const card = node.querySelector(".science-section-2-glass-card");
+        const card = node.querySelector(".science-page-section-2-glass-card");
         const colorHex = node.getAttribute("data-color");
         const nodeIdx = parseInt(node.getAttribute("data-node-idx"));
 
@@ -297,9 +297,9 @@ document.addEventListener("DOMContentLoaded", () => {
 // section 4
 
 document.addEventListener("DOMContentLoaded", () => {
-    const flowContainer = document.querySelector('.science-section-3-flow-container');
-    const nodes = document.querySelectorAll('.science-section-3-step-node');
-    const arrows = document.querySelectorAll('.science-section-3-vector-arrow');
+    const flowContainer = document.querySelector('.science-page-section-3-flow-container');
+    const nodes = document.querySelectorAll('.science-page-section-3-step-node');
+    const arrows = document.querySelectorAll('.science-page-section-3-vector-arrow');
     const ambientGlow = document.getElementById('scienceSection3Glow');
 
     if (!flowContainer) return;
@@ -339,132 +339,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // section 5
 // --- Section 4: Premium GSAP Card Carousel ---
-const scienceSec4Deck = document.getElementById('science-sec-4-deck');
+/* Carousel disabled as per user request for static layout
+const scienceSec4Deck = document.getElementById('science-page-sec-4-deck');
 if (scienceSec4Deck) {
-    const cards = gsap.utils.toArray('.science-sec-4-card');
-    let isHovered = false;
-    let mm = gsap.matchMedia();
-
-    // Configuration for "Focusing Spread"
-    const config = {
-        rotation: 8,
-        xOffset: 30,
-        spread: 140,       // Distance between cards when fanned
-        focusPush: 60,     // Extra space pushed to neighbors when localized focus is active
-        scaleSide: 0.95,
-        opacitySide: 0.85,
-        duration: 0.7,
-        ease: "power2.out"
-    };
-
-    // Only run interactive deck logic on Deskrop Screens (>1204px)
-    mm.add("(min-width: 1205px)", () => {
-        function updateCardPositions(isFanned = false, hoveredCard = null) {
-            let hoveredIndex = -1;
-            if (hoveredCard) {
-                hoveredIndex = cards.indexOf(hoveredCard);
-            }
-
-            cards.forEach((card, i) => {
-                const isThisHovered = card === hoveredCard;
-
-                let xPos, yPos, zPos, rotate, scale, opacity, zIndex, shadow;
-
-                if (isFanned) {
-                    // DYNAMIC SIDE-BY-SIDE DISTRIBUTION (Works for any number of cards)
-                    const totalWidth = (cards.length - 1) * config.spread;
-                    xPos = (i * config.spread) - (totalWidth / 2);
-
-                    if (hoveredIndex !== -1 && !isThisHovered) {
-                        if (i < hoveredIndex) xPos -= config.focusPush;
-                        else if (i > hoveredIndex) xPos += config.focusPush;
-                    }
-
-                    yPos = 0;
-                    zPos = 0;
-                    rotate = 0;
-                    scale = 0.95;
-                    opacity = 1;
-
-                    if (hoveredIndex !== -1) {
-                        zIndex = (100 - Math.abs(i - hoveredIndex)) + (0.01 * i);
-                    } else {
-                        zIndex = 100 - i;
-                    }
-
-                    shadow = "0 25px 50px -15px rgba(0,0,0,0.3)";
-                } else {
-                    // NORMAL STACK
-                    let side = i % 2 === 0 ? 1 : -1;
-                    let depth = Math.ceil(i / 2);
-
-                    xPos = (i === 0) ? 0 : (side * config.xOffset * depth);
-                    yPos = (i * -8);
-                    zPos = (i * -40);
-                    rotate = (i === 0) ? 0 : (side * config.rotation);
-                    scale = (i === 0) ? 1 : config.scaleSide;
-                    opacity = (i === 0) ? 1 : Math.max(0.6, config.opacitySide - (i * 0.12));
-                    zIndex = 30 - i;
-                    shadow = (i === 0) ? "0 20px 40px -10px rgba(0, 0, 0, 0.2)" : "0 5px 12px -3px rgba(0, 0, 0, 0.1)";
-                }
-
-                if (isThisHovered) {
-                    yPos = -40;
-                    zPos = 300;
-                    scale = 0.8; // User preferred decent scale
-                    zIndex = 500;
-                    rotate = 0;
-                    opacity = 1;
-                    shadow = "0 60px 120px -30px rgba(0, 0, 0, 0.45)";
-                }
-
-                gsap.to(card, {
-                    x: xPos,
-                    y: yPos,
-                    z: zPos,
-                    rotateZ: rotate,
-                    scale: scale,
-                    opacity: opacity,
-                    zIndex: zIndex,
-                    boxShadow: shadow,
-                    duration: isThisHovered ? 0.4 : config.duration,
-                    ease: "power2.out",
-                    overwrite: true
-                });
-            });
-        }
-
-        // Initialize Desktop State
-        gsap.set(cards, { transformPerspective: 2000 });
-        updateCardPositions();
-
-        // Interaction Listeners
-        const enterFn = () => { isHovered = true; updateCardPositions(true); };
-        const leaveFn = () => { isHovered = false; updateCardPositions(false); };
-
-        scienceSec4Deck.addEventListener('mouseenter', enterFn);
-        scienceSec4Deck.addEventListener('mouseleave', leaveFn);
-
-        const cardListeners = cards.map(card => {
-            const cEnter = (e) => { e.stopPropagation(); if (isHovered) updateCardPositions(true, card); };
-            const cLeave = () => { if (isHovered) updateCardPositions(true); };
-            card.addEventListener('mouseenter', cEnter);
-            card.addEventListener('mouseleave', cLeave);
-            return { card, cEnter, cLeave };
-        });
-
-        // Cleanup function for when screen size decreases below 1205px
-        return () => {
-            scienceSec4Deck.removeEventListener('mouseenter', enterFn);
-            scienceSec4Deck.removeEventListener('mouseleave', leaveFn);
-            cardListeners.forEach(({ card, cEnter, cLeave }) => {
-                card.removeEventListener('mouseenter', cEnter);
-                card.removeEventListener('mouseleave', cLeave);
-            });
-            gsap.set(cards, { clearProps: "all" });
-        };
-    });
+    ... (omitted for brevity in replacement chunk) ...
 }
+*/
 
 // Master Scroll Reveal Engine
 window.addEventListener('load', () => {
@@ -473,12 +353,12 @@ window.addEventListener('load', () => {
 
         // 1. Single Reveals (Headings, Lead paragraphs, etc.)
         const reveals = [
-            '.science-section-1-hero-content > *',
-            '.science-section-2-header > *',
-            '.science-section-3-header > *',
-            '.science-sec-4-header > *',
-            '.science-sec-5-reveal-element',
-            '.science-sec-7-reveal',
+            '.science-page-section-1-hero-content > *',
+            '.science-page-section-2-header > *',
+            '.science-page-section-3-header > *',
+            '.science-page-sec-4-header > *',
+            '.science-page-sec-5-reveal-element',
+            '.science-page-sec-7-reveal',
             '.gs-reveal'
         ];
 
@@ -490,11 +370,11 @@ window.addEventListener('load', () => {
                         opacity: 1,
                         y: 0,
                         visibility: "visible",
-                        duration: 1,
+                        duration: 0.7,
                         ease: "power2.out",
                         scrollTrigger: {
                             trigger: el,
-                            start: "top 85%",
+                            start: "top 105%",
                             toggleActions: "play none none none"
                         }
                     }
@@ -504,11 +384,11 @@ window.addEventListener('load', () => {
 
         // 2. Staggered Reveals (Cards, Grid Items, etc.)
         const staggerGroups = [
-            { parent: '.science-section-2-container', items: '.science-section-2-node' },
-            { parent: '.science-section-3-flow-container', items: '.science-section-3-step-node, .science-section-3-vector-arrow' },
-            { parent: '.science-sec-4-deck-container', items: '.science-sec-4-card' },
-            { parent: '.science-sec-6-list', items: '.science-sec-6-item' },
-            { parent: '.science-sec-7-matrix-grid', items: '.science-sec-7-matrix-card' }
+            { parent: '.science-page-section-2-container', items: '.science-page-section-2-node' },
+            { parent: '.science-page-section-3-flow-container', items: '.science-page-section-3-step-node, .science-page-section-3-vector-arrow' },
+            { parent: '.science-page-sec-4-deck-container', items: '.science-page-sec-4-card' },
+            { parent: '.science-page-sec-6-list', items: '.science-page-sec-6-item' },
+            { parent: '.science-page-sec-7-matrix-grid', items: '.science-page-sec-7-matrix-card' }
         ];
 
         staggerGroups.forEach(group => {
@@ -520,12 +400,12 @@ window.addEventListener('load', () => {
                         opacity: 1,
                         y: 0,
                         visibility: "visible",
-                        duration: 1,
-                        stagger: 0.15,
+                        duration: 0.8,
+                        stagger: 0.08,
                         ease: "power2.out",
                         scrollTrigger: {
                             trigger: container,
-                            start: "top 80%",
+                            start: "top 105%",
                             toggleActions: "play none none none"
                         }
                     }
@@ -534,7 +414,7 @@ window.addEventListener('load', () => {
         });
 
         // Special Case: Closed Loop Feedback Path Animation
-        const feedbackLoop = document.querySelector('.science-section-3-loop-pulse');
+        const feedbackLoop = document.querySelector('.science-page-section-3-loop-pulse');
         if (feedbackLoop) {
             gsap.fromTo(feedbackLoop,
                 { strokeDashoffset: 1000, opacity: 0 },
@@ -544,7 +424,7 @@ window.addEventListener('load', () => {
                     duration: 3,
                     ease: "power1.inOut",
                     scrollTrigger: {
-                        trigger: '.science-section-3-flow-container',
+                        trigger: '.science-page-section-3-flow-container',
                         start: "top 50%"
                     }
                 }
@@ -557,38 +437,19 @@ window.addEventListener('load', () => {
 
 // section 6
 
+/* IntersectionObserver disabled in favor of Master Scroll Reveal Engine
 document.addEventListener("DOMContentLoaded", () => {
-    const revealTargets = document.querySelectorAll('.science-sec-5-reveal-element');
-
-    const scrollObserverOptions = {
-        root: null,         // Tracks boundaries relative to device browser viewport frames
-        rootMargin: "0px",  // No calculation expansion offsets
-        threshold: 0.15     // Triggers animation when 15% of the element becomes visible
-    };
-
-    const scrollObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Injects tracking class to fire high-performance layout transitions
-                entry.target.classList.add('science-sec-5-visible');
-                // Unobserves the element so the animation only plays once on downscroll
-                observer.unobserve(entry.target);
-            }
-        });
-    }, scrollObserverOptions);
-
-    // Bind observer monitoring instances to specific document tree fragments
-    revealTargets.forEach(target => {
-        scrollObserver.observe(target);
-    });
+    const revealTargets = document.querySelectorAll('.science-page-sec-5-reveal-element');
+    ...
 });
+*/
 
 
 // section 6
 
 document.addEventListener("DOMContentLoaded", () => {
     // --- 1. Dynamic Intersection Cascade Observer ---
-    const cascadeTargets = document.querySelectorAll('.science-sec-6-scroll-reveal');
+    const cascadeTargets = document.querySelectorAll('.science-page-sec-6-scroll-reveal');
 
     const cascadeObserverOptions = {
         root: null,
@@ -599,7 +460,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const cascadeObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.classList.add('science-sec-6-triggered');
+                entry.target.classList.add('science-page-sec-6-triggered');
                 observer.unobserve(entry.target);
             }
         });
@@ -609,7 +470,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // --- 2. Interactive 3D Card Parallax Tilt Matrix ---
-    const cards = document.querySelectorAll('.science-sec-6-item');
+    const cards = document.querySelectorAll('.science-page-sec-6-item');
 
     cards.forEach(card => {
         card.addEventListener('mousemove', (e) => {
