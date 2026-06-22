@@ -205,3 +205,86 @@ if (timelineLine) {
 
 }
 
+
+/* ====================================
+   SMOOTH SCROLL REVEAL
+   Targets existing elements by class —
+   zero changes to platform.html
+==================================== */
+
+(function () {
+
+  /* Skip if user prefers reduced motion */
+  if (window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches) return;
+
+  /* ---- IntersectionObserver ---- */
+  const observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('sr-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12,
+      rootMargin: '0px 0px -48px 0px'
+    }
+  );
+
+  /* ---- Helper: add class + optional delay, then observe ---- */
+  function prep(el, animClass, delayMs) {
+    if (!el) return;
+    el.classList.add(animClass);
+    if (delayMs) el.style.transitionDelay = delayMs + 'ms';
+    observer.observe(el);
+  }
+
+  /* ---- Register all elements ---- */
+  function initReveal() {
+
+    /* === HERO CARDS SECTION === */
+    document.querySelectorAll('.platformhero-card').forEach(function (card, i) {
+      prep(card, 'sr-fade-up', i * 130);
+    });
+
+    /* === SECTION 2 === */
+    prep(document.querySelector('.platformSection2-header'), 'sr-fade-up', 0);
+    document.querySelectorAll('.platformSection2_card').forEach(function (card, i) {
+      prep(card, 'sr-fade-up', i * 120);
+    });
+
+    /* === SECTION 3 === */
+    prep(document.querySelector('.platformSection3-header'), 'sr-fade-left', 0);
+    prep(document.querySelector('.platformSection3-accordion'), 'sr-fade-up', 160);
+    prep(document.querySelector('.platformSection3-right'), 'sr-fade-right', 0);
+
+    /* === SECTION 4 — TRUST STACK === */
+    prep(document.querySelector('.trustStack-header'), 'sr-fade-up', 0);
+
+    /* === SECTION 5 === */
+    prep(document.querySelector('.platformSection5-heading'), 'sr-fade-up', 0);
+    document.querySelectorAll('.platformSection5-item').forEach(function (item, i) {
+      prep(item, 'sr-fade-up', i * 110);
+    });
+
+    /* === SECTION 6 === */
+    prep(document.querySelector('.platformSection6-quote'), 'sr-fade-scale', 0);
+    prep(document.querySelector('.platformSection6-author'), 'sr-fade-up', 220);
+
+    /* === CTA === */
+    prep(document.querySelector('.section5_container'), 'sr-fade-up', 0);
+
+  }
+
+  /* Run after DOM is ready */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initReveal);
+  } else {
+    initReveal();
+  }
+
+}());

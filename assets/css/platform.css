@@ -24,16 +24,16 @@
       #071d46 100%); */
 }
 
-.platformHero::before{
-   content: "";
-    position: absolute;
-    width: 520px;
-    height: 520px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(0, 212, 168, 0.12) 0%, transparent 70%);
-    top: -120px;
-    right: -100px;
-    pointer-events: none;
+.platformHero::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 212, 168, 0.12) 0%, transparent 70%);
+  top: -120px;
+  right: -100px;
+  pointer-events: none;
 }
 
 /* TAG */
@@ -167,8 +167,8 @@
   padding: 100px;
 }
 
-.sectionHero_cards::before{
-   content: "";
+.sectionHero_cards::before {
+  content: "";
   position: absolute;
   top: -250px;
   right: -250px;
@@ -185,8 +185,9 @@
 
   pointer-events: none;
 }
-.sectionHero_cards::after{
-   content: "";
+
+.sectionHero_cards::after {
+  content: "";
   position: absolute;
   bottom: -250px;
   left: -250px;
@@ -239,7 +240,7 @@
 }
 
 .platformhero-card p {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   color: #343d4b;
   margin-bottom: 25px;
@@ -314,7 +315,6 @@
   position: relative;
   border-radius: 28px;
   height: 270px;
-
   overflow: hidden;
 }
 
@@ -795,7 +795,7 @@
 }
 
 
-/* .platformSection3-glow {
+.platformSection3-glow {
   position: absolute;
   width: 180px;
   height: 180px;
@@ -810,7 +810,7 @@
 
   transform:
     translate(-50%, -50%);
-} */
+}
 
 
 .platformSection3-human {
@@ -916,7 +916,7 @@
   position: absolute;
   padding: 15px;
   width: 170px;
-  height: 65px;
+  height: 67px;
   background: #fff;
   border-radius: 30px;
   display: flex;
@@ -928,14 +928,13 @@
   font-weight: 600;
   box-shadow:
     0 10px 25px rgba(0, 0, 0, .08);
-
   animation:
     platformSection3Appear .8s ease forwards;
 }
 
 .platformSection3-agent img {
   margin-top: 10px;
-  width: 20px;
+  width: 22px;
 
 }
 
@@ -1481,9 +1480,79 @@
     align-items: flex-start;
   }
 
+.sectionHero_cards{
+    padding:60px 20px;
+  }
 
+  .platformhero-cards{
+    flex-direction:column;
+    height:auto;
+    gap:24px;
+  }
 
+  .platformhero-card{
+    width:100%;
+    min-height:auto;
+    padding:20px;
+  }
 
+  .platformhero-card h3{
+    font-size:26px;
+  }
+  .platformhero-input input{
+    padding: 13px;
+  }
+
+  .platformhero-card p{
+    font-size:14px;
+  }
+
+  .platformhero-video-wrapper{
+    height: 350px;
+  }
+
+  .platformhero-pill-grid{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .platformhero-pill{
+    height:45px;
+    font-size:11px;
+  }
+
+  .platformhero-video-wrapper{
+    height:220px;
+  }
+
+  .platformhero-chip-row{
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  .platformhero-chip-row span{
+    font-size:10px;
+    padding:5px 10px;
+  }
+
+  .platformhero-input{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .platformhero-input button{
+    width:100%;
+    margin-left:0;
+    height:50px;
+  }
+
+  .platformhero-progress-header{
+    font-size:14px;
+  }
+
+  .platformhero-bullets li{
+    font-size:14px;
+  }
   /* SECTION 2 */
 
   .platformSection2-header h2 {
@@ -1668,6 +1737,28 @@
     font-size: 45px;
   }
 
+   .sectionHero_cards{
+    padding:80px 40px;
+  }
+
+  .platformhero-cards{
+    flex-direction:column;
+    height:auto;
+    gap:30px;
+  }
+
+  .platformhero-card{
+    width:100%;
+  }
+
+  .platformhero-card h3{
+    font-size:30px;
+  }
+
+  .platformhero-video-wrapper{
+    height:300px;
+  }
+
   /* SECTION 2 */
 
   .platformSection2-header h2 {
@@ -1755,6 +1846,32 @@
     font-size: 48px;
   }
 
+   .sectionHero_cards{
+    padding:80px 60px;
+  }
+
+  .platformhero-cards{
+    gap:20px;
+    height:auto;
+  }
+
+  .platformhero-card{
+    padding:22px;
+  }
+
+  .platformhero-card h3{
+    font-size:22px;
+  }
+
+  .platformhero-pill{
+    font-size:10px;
+    height:44px;
+  }
+
+  .platformhero-video-wrapper{
+    height:220px;
+  }
+
 
   /* SECTION 2 */
 
@@ -1839,5 +1956,64 @@
 
   .platformSection6-quote {
     font-size: 38px;
+  }
+}
+
+
+/* =====================================================
+   SMOOTH SCROLL REVEAL
+   Classes injected by platform.js — no HTML changes
+===================================================== */
+
+.sr-fade-up {
+  opacity: 0;
+  transform: translateY(44px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-left {
+  opacity: 0;
+  transform: translateX(-55px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-right {
+  opacity: 0;
+  transform: translateX(55px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-fade-scale {
+  opacity: 0;
+  transform: scale(0.93) translateY(28px);
+  transition:
+    opacity 0.80s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.80s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-visible {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sr-fade-up,
+  .sr-fade-left,
+  .sr-fade-right,
+  .sr-fade-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
   }
 }
