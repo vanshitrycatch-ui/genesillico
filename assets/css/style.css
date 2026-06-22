@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: url("../fonts/texgyrepagella-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: url("../fonts/texgyrepagella-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "TeX Gyre Pagella", serif;
+}
+
+h1 {
+  font-size: 55px;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 30px;
+  font-weight: 400;
+}
+
+
+p,
+li,
+span,
+a,
+button,
+input,
+textarea,
+label {
+  font-family: "Manrope", sans-serif;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* span {
+
+    font-family: "Manrope", sans-serif;
+
+} */
+
+:root {
+  --primary-color: #aceef9;
+  --secondary-color: #0A0F1C;
+  --accent-color: #6C63FF;
+  --bg-color: #243a6e;
+  --text-white: #FFFFFF;
+  --text-light: #D1D5DB;
+  --text-dark: #111827;
+
+  --overlay-color: rgba(0, 0, 0, 0.5);
+
+  --border-color: rgba(255, 255, 255, 0.2);
+}
+
+.tag {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+  /* color: #0DB68D; */
+  color: #53D0A5;
+}
+
+/* ==========================================
+   COMMON CARD SYSTEM
+   Used by Home + Platform Pages
+========================================== */
+
+.card {
+  position: relative;
+  min-height: 300px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 20px rgba(6, 29, 70, 0.07),
+    0 1px 4px rgba(6, 29, 70, 0.04);
+
+  transition:
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+
+  box-shadow:
+    0 20px 40px rgba(6, 29, 70, 0.12),
+    0 4px 12px rgba(6, 29, 70, 0.05);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 24px;
+  transition: 0.35s;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "TeX Gyre Pagella", serif;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1f2228;
+  font-family: "Manrope", sans-serif;
+}
+
+/* ==========================================
+   COLOR VARIANTS
+========================================== */
+
+.greenCard {
+  border: 1px solid #57c49a;
+  border-top-width: 6px;
+}
+
+.greenCard h3 {
+  color: #57c49a;
+}
+
+.blueCard {
+  border: 1px solid #6686ff;
+  border-top-width: 6px;
+}
+
+.blueCard h3 {
+  color: #6686ff;
+}
+
+.purpleCard {
+  border: 1px solid #a47bc8;
+  border-top-width: 6px;
+}
+
+.purpleCard h3 {
+  color: #a47bc8;
+}
+
+.cyanCard {
+  border: 1px solid #56cfff;
+  border-top-width: 6px;
+}
+
+.cyanCard h3 {
+  color: #56cfff;
+}
+
+/* ==========================================
+   HOVER GLOWS
+========================================== */
+
+.greenCard:hover {
+  box-shadow:
+    0 0 15px rgba(139, 235, 198, 0.4),
+    0 0 35px rgba(171, 224, 204, 0.25),
+    0 0 60px rgba(171, 224, 204, 0.15);
+}
+
+.blueCard:hover {
+  box-shadow:
+    0 0 15px rgba(102, 134, 255, 0.45),
+    0 0 35px rgba(102, 134, 255, 0.25),
+    0 0 60px rgba(102, 134, 255, 0.15);
+}
+
+.purpleCard:hover {
+  box-shadow:
+    0 0 15px rgba(204, 166, 238, 0.4),
+    0 0 35px rgba(204, 166, 238, 0.25),
+    0 0 60px rgba(204, 166, 238, 0.15);
+}
+
+.cyanCard:hover {
+  box-shadow:
+    0 0 15px rgba(86, 207, 255, 0.45),
+    0 0 35px rgba(86, 207, 255, 0.25),
+    0 0 60px rgba(86, 207, 255, 0.15);
+}
+
+/* hero buttons */
+.comman-page-hero-buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.comman-page-button-secondary {
+  position: relative;
+  overflow: hidden;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 999px;
+    margin-top: 25px;
+
+  /* border: 1px solid rgb(70, 215, 181); */
+  border: 1px solid #35d6ff;
+  background: transparent;
+
+  color: white;
+  text-decoration: none;
+}
+
+.comman-page-button-secondary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+
+  width: 60px;
+  height: 100%;
+
+  background: linear-gradient(90deg,
+      transparent,
+      rgb(70, 215, 181),
+      rgba(70, 215, 181, 0.583),
+      rgba(53, 214, 255, 0.25),
+      transparent);
+
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.comman-page-button-secondary:hover {
+  box-shadow:
+    0 0 12px rgba(53, 214, 255, 0.25),
+    inset 0 0 12px rgba(53, 214, 255, 0.08);
+}
+
+.comman-page-button-secondary:hover::before {
+  left: 130%;
+}
+
+.comman-page-section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 35px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  border: 1px solid rgba(78, 217, 199, .25);
+  background: rgba(78, 217, 199, .08);
+  color: #b8f6ff;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.comman-page-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #4ed9c7;
+  background: #42ff9e;
+}
