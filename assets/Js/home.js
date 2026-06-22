@@ -29,11 +29,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // On-scroll reveal animation logic
-    const revealElements = document.querySelectorAll(".gs-reveal");
+    const revealElements = document.querySelectorAll(".home-page-gs-reveal");
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.classList.add("gs-reveal-active");
+                entry.target.classList.add("home-page-gs-reveal-active");
             }
         });
     }, {
@@ -50,24 +50,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // section 5
 
-const accordionItems = document.querySelectorAll(".section5-item");
+const accordionItems = document.querySelectorAll(".home-page-section5-item");
 
 accordionItems.forEach(item => {
 
-  const button = item.querySelector(".section5-title");
-  const icon = item.querySelector(".section5-icon");
+    const button = item.querySelector(".home-page-section5-title");
+    const icon = item.querySelector(".home-page-section5-icon");
 
-  button.addEventListener("click", () => {
+    button.addEventListener("click", () => {
 
-    item.classList.toggle("active");
+        item.classList.toggle("active");
 
-    if (item.classList.contains("active")) {
-      icon.textContent = "−";
-    } else {
-      icon.textContent = "+";
-    }
+        if (item.classList.contains("active")) {
+            icon.textContent = "−";
+        } else {
+            icon.textContent = "+";
+        }
 
-  });
+    });
 
 });
 
@@ -79,18 +79,18 @@ document.addEventListener("DOMContentLoaded", () => {
     // as soon as the progress-bar card enters the viewport.
     // On desktop: observe the whole section5 as before.
     const triggerEl = isMobile
-        ? document.querySelector(".section5-card")
-        : document.querySelector(".section5");
+        ? document.querySelector(".home-page-section5-card")
+        : document.querySelector(".home-page-section5");
 
     if (!triggerEl) return;
 
     const runAnimation = () => {
-        document.querySelectorAll(".section5-fill").forEach(bar => {
+        document.querySelectorAll(".home-page-section5-fill").forEach(bar => {
             const width = bar.dataset.width;
             bar.style.width = width + "%";
         });
 
-        document.querySelectorAll(".section5-count").forEach(counter => {
+        document.querySelectorAll(".home-page-section5-count").forEach(counter => {
             const target = +counter.dataset.target;
             let current = 0;
             const increment = target / 60;
@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 window.addEventListener("DOMContentLoaded", () => {
 
-    const statsGrid = document.querySelector(".statsGrid");
+    const statsGrid = document.querySelector(".home-page-statsGrid");
     if (!statsGrid) return;
 
     // On mobile/tablet (≤800 px) use a low threshold so the counter fires
@@ -141,7 +141,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
             if (!entry.isIntersecting) return;
 
-            document.querySelectorAll(".statCounter").forEach(counter => {
+            document.querySelectorAll(".home-page-statCounter").forEach(counter => {
 
                 const target = Number(counter.dataset.target);
                 const suffix = counter.dataset.suffix || "";
@@ -184,7 +184,7 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 
 // section 3 js
-const particles = document.querySelectorAll(".homeSection3Particle");
+const particles = document.querySelectorAll(".home-page-homeSection3Particle");
 
 particles.forEach((particle, index) => {
 

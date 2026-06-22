@@ -1,9 +1,9 @@
 
 
-const openButtons = document.querySelectorAll(".openVideoModal");
-const modal = document.getElementById("videoModal");
-const closeBtn = document.querySelector(".close-modal");
-const video = document.getElementById("modalVideo");
+const openButtons = document.querySelectorAll(".home-page-openVideoModal");
+const modal = document.getElementById("home-page-videoModal");
+const closeBtn = document.querySelector(".home-page-close-modal");
+const video = document.getElementById("home-page-modalVideo");
 
 // Open Modal from any button
 openButtons.forEach(button => {
