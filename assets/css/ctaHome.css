@@ -59,7 +59,7 @@ p.home-page-cta-description {
 }
 
 a.home-page-cta_btn_secondary {
-    display: inline-block !important;
+    /* display: inline-block !important;
     padding: 16px 36px !important;
     border-radius: 50px !important;
     border: 1px solid rgba(255, 255, 255, 0.4) !important;
@@ -70,12 +70,26 @@ a.home-page-cta_btn_secondary {
     font-weight: 600 !important;
     transition: all 0.3s ease-in-out !important;
     backdrop-filter: blur(10px) !important;
-    white-space: nowrap !important;
+    white-space: nowrap !important; */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 100px;
+    border: 2px solid #93ced8;
+    color: #b8f8ff;
+    font-size: 15px;
+    font-weight: 700;
+    transition: .3s;
 }
 
 a.home-page-cta_btn_secondary:hover {
-    background: rgba(255, 255, 255, 0.25) !important;
-    border-color: rgba(255, 255, 255, 0.7) !important;
+    background: #bff6ff !important;
+    /* border-color: rgba(255, 255, 255, 0.7) !important; */
     transform: translateY(-3px) !important;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3) !important;
+    color: #07224c;
+  box-shadow: 0 8px 24px rgba(53, 214, 255, 0.25);
+
+    /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3) !important; */
 }
