@@ -22,7 +22,7 @@ section.home-page-cta {
 }
 
 h2.home-page-cta-title {
-    font-size: 55px !important;
+    font-size: 55px;
     font-family: "TeX Gyre Pagella", serif !important;
     line-height: 1.1 !important;
     color: #ffffff !important;

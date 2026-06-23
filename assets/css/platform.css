@@ -6,7 +6,6 @@
 
 /* Typography Standards */
 
-
 /* -------------------------------------------------------
    Scoped overrides — hero card small-text elements
    (must come AFTER global rule to win the cascade)
@@ -44,7 +43,7 @@
 
 /* Section 3 accordion trigger */
 .platform-page-section3-trigger {
-  font-size: 20px !important;
+  font-size: 17px !important;
 }
 
 /* Section 4 timeline card number */
@@ -64,17 +63,15 @@
 
 /* Section 5 bullet text */
 .platform-page-bullets-list li {
-  font-size: 17px !important;
+  font-size: 14px !important;
 }
-
-
 
 /* =========================
    PLATFORM HERO
 ========================= */
 
 .platform-page-hero {
-  padding: 100px;
+  padding: 160px 100px 100px;
   background-color: #071d46;
   position: relative;
   overflow: hidden;
@@ -86,7 +83,11 @@
   width: 520px;
   height: 520px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 212, 168, 0.12) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(0, 212, 168, 0.12) 0%,
+    transparent 70%
+  );
   top: -120px;
   right: -100px;
   pointer-events: none;
@@ -101,8 +102,8 @@
   margin-top: 35px;
   padding: 10px 18px;
   border-radius: 50px;
-  border: 1px solid rgba(78, 217, 199, .25);
-  background: rgba(78, 217, 199, .08);
+  border: 1px solid rgba(78, 217, 199, 0.25);
+  background: rgba(78, 217, 199, 0.08);
   color: #b8f6ff;
   font-size: 12px;
   letter-spacing: 1px;
@@ -129,9 +130,8 @@
 
 .platform-page-hero h1 span {
   display: block;
-    color: var(--primary-color);
-  font-family: 'Tex gyre pagella', 'serif' !important;
-
+  color: var(--primary-color);
+  font-family: "Tex gyre pagella", "serif" !important;
 }
 
 /* TEXT */
@@ -139,7 +139,7 @@
 .platform-page-hero p {
   margin-top: 20px;
   max-width: 650px;
-  color: rgba(255, 255, 255, .82);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 18px;
   line-height: 1.7;
 }
@@ -161,7 +161,9 @@
   border-radius: 999px;
   text-decoration: none;
   display: inline-block;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .platform-page-button:hover {
@@ -192,12 +194,14 @@
   width: 60px;
   height: 100%;
 
-  background: linear-gradient(90deg,
-      transparent,
-      rgb(70, 215, 181),
-      rgba(70, 215, 181, 0.583),
-      rgba(53, 214, 255, 0.25),
-      transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(70, 215, 181),
+    rgba(70, 215, 181, 0.583),
+    rgba(53, 214, 255, 0.25),
+    transparent
+  );
 
   transform: skewX(-25deg);
   transition: left 0.6s ease;
@@ -213,17 +217,13 @@
   left: 130%;
 }
 
-
 /* HERO SECTION END */
 
 /* =============PLATFORM HERO CARDS START ==================== */
 .platform-page-hero-cards-section {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(90deg,
-      #f4f5fb 0%,
-      #f4f5fb 72%,
-      #eef5fb 100%);
+  background: linear-gradient(90deg, #f4f5fb 0%, #f4f5fb 72%, #eef5fb 100%);
   padding: 100px;
 }
 
@@ -237,10 +237,12 @@
   height: 600px;
   border-radius: 50%;
 
-  background: radial-gradient(circle,
-      rgba(125, 190, 255, 0.35) 0%,
-      rgba(125, 190, 255, 0.15) 40%,
-      transparent 75%);
+  background: radial-gradient(
+    circle,
+    rgba(125, 190, 255, 0.35) 0%,
+    rgba(125, 190, 255, 0.15) 40%,
+    transparent 75%
+  );
   filter: blur(80px);
 
   pointer-events: none;
@@ -255,10 +257,12 @@
   height: 600px;
   border-radius: 50%;
 
-  background: radial-gradient(circle,
-      rgba(110, 170, 255, 0.3) 0%,
-      rgba(110, 170, 255, 0.12) 45%,
-      transparent 75%);
+  background: radial-gradient(
+    circle,
+    rgba(110, 170, 255, 0.3) 0%,
+    rgba(110, 170, 255, 0.12) 45%,
+    transparent 75%
+  );
 
   pointer-events: none;
 }
@@ -275,10 +279,10 @@
 .platform-page-hero-card {
   flex: 1;
   background: #fff;
-  border: 3px solid #7b9cff;
+  border: 2px solid #7b9cff;
   border-radius: 32px;
   padding: 28px;
-  transition: .4s;
+  transition: 0.4s;
   overflow: hidden;
   position: relative;
   min-height: 500px;
@@ -286,15 +290,15 @@
 
 .platform-page-hero-card:hover {
   transform: translateY(-8px);
-  box-shadow:
-    0 20px 40px rgba(70, 105, 255, .15);
+  box-shadow: 0 20px 40px rgba(70, 105, 255, 0.15);
 }
 
 .platform-page-hero-card .platform-page-hero-card-title {
   font-size: 24px;
   line-height: 1.1;
   color: #24304f;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
+  font-weight: bold;
 }
 
 .platform-page-hero-card p {
@@ -319,7 +323,7 @@
 /* PILL */
 
 .platform-page-hero-pill {
-  height: 50px;
+  height: 35px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -328,11 +332,8 @@
   font-size: 12px;
   font-weight: 600;
   color: white;
-  background:
-    linear-gradient(90deg,
-      #6b89ff 0%,
-      #9f8dff 100%);
-  transition: .35s;
+  background: linear-gradient(90deg, #6b89ff 0%, #9f8dff 100%);
+  transition: 0.35s;
   cursor: pointer;
 }
 
@@ -340,8 +341,7 @@
 
 .platform-page-hero-pill:hover {
   transform: translateY(-4px) scale(1.04);
-  box-shadow:
-    0 10px 25px rgba(103, 130, 255, .35);
+  box-shadow: 0 10px 25px rgba(103, 130, 255, 0.35);
 }
 
 .platform-page-hero-input-label {
@@ -349,7 +349,7 @@
   text-align: center;
   font-size: 16px;
   font-weight: 700;
-  letter-spacing: .08em;
+  letter-spacing: 0.08em;
   color: #8aa4ff;
   padding-top: 50px;
 }
@@ -404,7 +404,7 @@
   border: 2px solid #8ba3ff;
   border-radius: 22px;
   padding: 16px;
-  /* margin-top: 24px; */
+  margin-top: 24px;
 }
 
 .platform-page-askbox .platform-page-hero-ask-title {
@@ -474,7 +474,7 @@
   height: 100%;
   width: 0;
   border-radius: 50px;
-  transition: 2s cubic-bezier(.22, .61, .36, 1);
+  transition: 2s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 .platform-page-progress-fill.blue {
@@ -501,13 +501,11 @@
 
 /* =============PLATFORM HERO CARDS END ==================== */
 
-
 /* ==================== SECTION 2 START ======================*/
 .platform-page-section2 {
   padding: 100px;
   background: #f3f4f5;
 }
-
 
 .platform-page-section2-header {
   max-width: 1000px;
@@ -515,7 +513,7 @@
 
 .platform-page-section2-header h2 {
   font-size: 55px;
-  line-height: 1.1;
+  /* line-height: 1.1; */
   font-weight: 300;
   color: #091c43;
 }
@@ -603,7 +601,7 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 5px;
 }
 
 .platform-page-bullets-list li {
@@ -712,7 +710,6 @@
     0 0 60px rgba(102, 134, 255, 0.15);
 } */
 
-
 /* ==================== SECTION 2 END =========================*/
 /* ======================= Section3 start============= */
 .platform-page-section3 {
@@ -729,7 +726,7 @@
 
 .platform-page-section3-header h2 {
   font-size: 55px;
-  line-height: 1.1;
+  /* line-height: 1.1; */
   font-weight: 300;
   color: #091c43;
   margin-bottom: 20px;
@@ -757,7 +754,7 @@
   color: #51617f;
   line-height: 1.7;
   font-family: "Manrope", sans-serif;
-  transition: max-height .45s ease;
+  transition: max-height 0.45s ease;
 }
 
 .platform-page-section3-trigger {
@@ -796,16 +793,14 @@
 
 .platform-page-section3-item {
   border-bottom: 1px solid #d9d9d9;
-  padding: 18px 0;
+  padding: 10px 0;
 }
-
 
 .platform-page-section3-orbit {
   width: 630px;
   height: 630px;
   position: relative;
 }
-
 
 .platform-page-section3-glow {
   position: absolute;
@@ -814,23 +809,20 @@
   border-radius: 50%;
   background: #7948eb;
   filter: blur(80px);
-  opacity: .45;
+  opacity: 0.45;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
-
 
 .platform-page-section3-human {
   position: absolute;
   width: 220px;
   top: 50%;
   left: 50%;
-  transform:
-    translate(-50%, -50%);
+  transform: translate(-50%, -50%);
   z-index: 5;
 }
-
 
 .platform-page-section3-ring {
   position: absolute;
@@ -858,7 +850,6 @@
   width: 100%;
   height: 100%;
 }
-
 
 .platform-page-section3-lines path {
   fill: none;
@@ -916,12 +907,12 @@
   gap: 7px;
   font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
-  animation: platform-page-section3Appear .8s ease forwards;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  animation: platform-page-section3Appear 0.8s ease forwards;
 }
 
 .platform-page-section3-agent img {
-  margin-top: 10px;
+  /* margin-top: 10px; */
   width: 20px;
 }
 
@@ -1033,7 +1024,7 @@
 .platform-page-trust-stack-header p {
   margin-top: 20px;
   max-width: 800px;
-  color: rgba(255, 255, 255, .82);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 18px;
   line-height: 1.7;
 }
@@ -1053,11 +1044,7 @@
   top: 3px;
   width: 2px;
   height: 0;
-  background: linear-gradient(to bottom,
-      #73ffe4,
-      #4fc3ff,
-      #8e6bff,
-      #d38cff);
+  background: linear-gradient(to bottom, #73ffe4, #4fc3ff, #8e6bff, #d38cff);
   border-radius: 20px;
 }
 
@@ -1093,7 +1080,7 @@
   border-radius: 50%;
   background: inherit;
   filter: blur(15px);
-  opacity: .8;
+  opacity: 0.8;
 }
 
 .platform-page-timeline-dot.platform-page-dot-success {
@@ -1113,21 +1100,20 @@
 }
 
 .platform-page-dot-green {
-
   background: #69ffd0;
 
   box-shadow:
     0 0 10px #69ffd0,
     0 0 20px #69ffd0,
-    0 0 30px rgba(105, 255, 208, .8);
+    0 0 30px rgba(105, 255, 208, 0.8);
 }
 
 .platform-page-dot-grey {
   background: #d7dbe6;
 
   box-shadow:
-    0 0 10px rgba(215, 219, 230, .7),
-    0 0 20px rgba(215, 219, 230, .4);
+    0 0 10px rgba(215, 219, 230, 0.7),
+    0 0 20px rgba(215, 219, 230, 0.4);
 }
 
 .platform-page-timeline-top .platform-page-content,
@@ -1143,9 +1129,10 @@
   display: flex;
   align-items: center;
   /* gap:30px; */
+  width: 65%;
   min-height: 90px;
-  padding: 10px 20px;
-  background: rgba(255, 255, 255, .05);
+  padding: 10px 40px;
+  background: rgba(255, 255, 255, 0.05);
   border-radius: 20px;
   backdrop-filter: blur(15px);
   position: relative;
@@ -1231,11 +1218,13 @@
 .platform-page-content h3 {
   color: #fff;
   margin-bottom: 8px;
-  font-size: 20px;
+  font-size: 17px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
 }
 
 .platform-page-content p {
-  color: rgba(255, 255, 255, .75);
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .timeline-top h3,
@@ -1246,7 +1235,7 @@
 
 .platform-page-timeline-top p,
 .platform-page-timeline-bottom p {
-  color: rgba(255, 255, 255, .7);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 /* ======================= Section 4 end============= */
@@ -1259,10 +1248,7 @@
 .platform-page-section5 {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(90deg,
-      #f4f5fb 0%,
-      #f4f5fb 72%,
-      #eef5fb 100%);
+  background: linear-gradient(90deg, #f4f5fb 0%, #f4f5fb 72%, #eef5fb 100%);
   padding: 100px;
 }
 
@@ -1274,10 +1260,12 @@
   width: 600px;
   height: 600px;
   border-radius: 50%;
-  background: radial-gradient(circle,
-      rgba(125, 190, 255, 0.35) 0%,
-      rgba(125, 190, 255, 0.15) 40%,
-      transparent 75%);
+  background: radial-gradient(
+    circle,
+    rgba(125, 190, 255, 0.35) 0%,
+    rgba(125, 190, 255, 0.15) 40%,
+    transparent 75%
+  );
   filter: blur(80px);
   pointer-events: none;
 }
@@ -1290,10 +1278,12 @@
   width: 600px;
   height: 600px;
   border-radius: 50%;
-  background: radial-gradient(circle,
-      rgba(110, 170, 255, 0.3) 0%,
-      rgba(110, 170, 255, 0.12) 45%,
-      transparent 75%);
+  background: radial-gradient(
+    circle,
+    rgba(110, 170, 255, 0.3) 0%,
+    rgba(110, 170, 255, 0.12) 45%,
+    transparent 75%
+  );
   pointer-events: none;
 }
 
@@ -1319,7 +1309,7 @@
 
 .platform-page-section5-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 24px;
   padding: 24px 0;
   border-bottom: 1px solid #bfc3cc;
@@ -1351,10 +1341,11 @@
 }
 
 .platform-page-section5-content h3 {
-  font-size: 27px;
+  font-size: 20px;
   font-weight: 700;
   color: #21304b;
   margin-bottom: 8px;
+  font-family: "Manrope", sans-serif;
 }
 
 .platform-page-section5-content p {
@@ -1400,19 +1391,19 @@
 
 /* ======================= Section 6 end============= */
 
-
-
-
 /* media  */
 @media screen and (max-width: 500px) {
-
-  .platform-page-hero,
+  
   .platform-page-section2,
   .platform-page-section3,
   .platform-page-trust-stack,
   .platform-page-section5,
   .platform-page-section6 {
     padding: 60px 20px;
+  }
+
+  .platform-page-hero{
+    padding: 150px 20px;
   }
 
   .platform-page-hero h1 {
@@ -1444,7 +1435,7 @@
 
   .platform-page-section2-card {
     min-height: auto;
-    padding: 20px 18px;
+    padding: 30px 20px;
     border-radius: 20px;
   }
 
@@ -1484,6 +1475,7 @@
   .platform-page-section3-orbit {
     width: 100%;
     height: 420px;
+    text-align: center;
   }
 
   .platform-page-section3-human {
@@ -1497,7 +1489,7 @@
 
   .platform-page-section3-agent {
     width: 120px;
-    height: 55px;
+    /* height: 55px; */
     font-size: 10px;
     padding: 8px;
   }
@@ -1554,6 +1546,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 15px;
+    width: 100%;
   }
 
   .platform-page-timeline-top .platform-page-content,
@@ -1620,12 +1613,11 @@
   }
 
   .platform-page-hero-cards-section {
-    padding: 20px !important;
+    padding: 60px 20px !important;
   }
 }
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
-
   .platform-page-hero,
   .platform-page-section2,
   .platform-page-section3,
@@ -1668,8 +1660,6 @@
     gap: 12px;
     margin-top: 36px;
   }
-
-
 
   .platform-page-section2-card {
     min-height: auto;
@@ -1727,25 +1717,38 @@
 }
 
 @media screen and (min-width: 801px) and (max-width: 1200px) {
-
-  .platform-page-hero,
+  
   .platform-page-section2,
   .platform-page-section3,
   .platform-page-trust-stack,
   .platform-page-section5 {
-    padding: 80px 60px;
+    padding: 100px 50px;
+  }
+
+  .platform-page-hero{
+    padding: 130px 50px 100px;
+  }
+
+  .platform-page-timeline-card{
+    width: 100%;
+  }
+
+  .platform-page-hero-cards-section{
+    padding: 100px 50px;
   }
 
   .platform-page-hero-cards {
     flex-direction: column;
     gap: 32px;
     height: auto;
+    align-items: center;
   }
 
   .platform-page-hero-card {
     min-height: auto;
     height: auto;
     padding: 32px;
+    max-width: 400px;
   }
 
   .platform-page-hero h1 {
@@ -1757,7 +1760,7 @@
   }
 
   .platform-page-section2-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
 
@@ -1834,7 +1837,6 @@
   }
 }
 
-
 /* =====================================================
    SMOOTH SCROLL REVEAL
    Classes injected by platform.js — no HTML changes
@@ -1871,8 +1873,8 @@
   opacity: 0;
   transform: scale(0.93) translateY(28px);
   transition:
-    opacity 0.80s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.80s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
@@ -1882,7 +1884,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .sr-fade-up,
   .sr-fade-left,
   .sr-fade-right,
@@ -1891,4 +1892,42 @@
     transform: none !important;
     transition: none !important;
   }
+}
+
+.platform-page-askbox .platform-page-hero-ask-title {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 7px;
+}
+
+.platform-page-input-wrapper input {
+  font-size: 15px;
+}
+
+
+
+
+.green-heading {
+  color: #4bffbb !important;
+}
+
+.blue1-heading{
+  color: #8ef2ff !important;
+}
+
+.blue2-heading{
+  color: #38b5ff !important;
+}
+
+.purple-heading{
+  color: #6770ff !important;
+}
+
+.pink-heading{
+  color: #b780ff !important;
+}
+
+.platform-page-number{
+  font-family: "TeX Gyre Pagella", serif ;
 }
