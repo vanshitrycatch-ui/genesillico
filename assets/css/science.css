@@ -1747,7 +1747,40 @@ body {
   color: #64748b;
   font-weight: 400;
 }
+/* --- Animated Feedback Ring Overlay --- */
+.science-section-3-feedback-loop-svg {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 140px;
+    pointer-events: none;
+    z-index: 1;
+    margin-top: 70px;
+}
 
+.science-section-3-loop-track {
+    stroke: rgba(16, 185, 129, 0.25);
+    stroke-width: 2.5;
+    stroke-dasharray: 5 6;
+    fill: none;
+}
+
+.science-section-3-loop-pulse {
+    stroke: #10b981;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-dasharray: 15 150;
+    fill: none;
+    /* CHANGED: Slowed down from 3.5s to 9s for a more elegant, relaxed flow */
+    animation: feedbackLightLoop 9s infinite linear;
+}
+
+/* CHANGED: Swapped values to make the light pulse travel from Right to Left */
+@keyframes feedbackLightLoop {
+    0% { stroke-dashoffset: 1100; }
+    100% { stroke-dashoffset: 0; }
+}
 /* ==========================================================================
    EXPLICIT SYSTEM BREAKPOINT MEDIA QUERIES
    ========================================================================== */
@@ -1805,6 +1838,9 @@ body {
 
 /* 📑 BREAKPOINT 2: Small Tablets / Landscape Mobile (501px to 800px) */
 @media (min-width: 501px) and (max-width: 800px) {
+  .science-section-3-feedback-loop-svg{
+    display: none;
+  }
   .science-page-section-3-wrapper {
     padding: 60px 5%;
   }
@@ -1864,6 +1900,9 @@ body {
 
 /* 📱 BREAKPOINT 1: Compact/Vertical Mobile Interfaces (0px to 500px) */
 @media (max-width: 500px) {
+  .science-section-3-feedback-loop-svg{
+    display: none;
+  }
   .science-page-section-3-wrapper {
     padding: 50px 20px;
   }

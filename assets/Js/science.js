@@ -296,6 +296,46 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // section 4
 
+// document.addEventListener("DOMContentLoaded", () => {
+//     const flowContainer = document.querySelector('.science-page-section-3-flow-container');
+//     const nodes = document.querySelectorAll('.science-page-section-3-step-node');
+//     const arrows = document.querySelectorAll('.science-page-section-3-vector-arrow');
+//     const ambientGlow = document.getElementById('scienceSection3Glow');
+
+//     if (!flowContainer) return;
+
+//     // 1. Configure initial states for entry performance cascade
+//     nodes.forEach(node => {
+//         node.style.opacity = "0";
+//         node.style.transform = "scale(0.85) translateY(20px)";
+//         node.style.transition = "all 0.7s cubic-bezier(0.16, 1, 0.3, 1)";
+//     });
+
+//     arrows.forEach(arrow => {
+//         arrow.style.opacity = "0";
+//         arrow.style.transition = "opacity 0.5s ease";
+//     });
+
+//     // (Legacy observer removed in favor of Master Scroll Reveal Engine)
+
+//     // 3. Optional interactive background ambient color engine tracking on node hovers
+//     nodes.forEach(node => {
+//         const structuralColorGlow = node.getAttribute('data-glow');
+
+//         node.addEventListener('mouseenter', () => {
+//             if (ambientGlow && structuralColorGlow) {
+//                 ambientGlow.style.background = `radial-gradient(circle at center, ${structuralColorGlow} 0%, transparent 70%)`;
+//             }
+//         });
+
+//         node.addEventListener('mouseleave', () => {
+//             if (ambientGlow) {
+//                 ambientGlow.style.background = "radial-gradient(circle at center, rgba(56, 189, 248, 0.04) 0%, transparent 70%)";
+//             }
+//         });
+//     });
+// });
+
 document.addEventListener("DOMContentLoaded", () => {
     const flowContainer = document.querySelector('.science-page-section-3-flow-container');
     const nodes = document.querySelectorAll('.science-page-section-3-step-node');
@@ -307,13 +347,17 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. Configure initial states for entry performance cascade
     nodes.forEach(node => {
         node.style.opacity = "0";
-        node.style.transform = "scale(0.85) translateY(20px)";
-        node.style.transition = "all 0.7s cubic-bezier(0.16, 1, 0.3, 1)";
+        // CHANGED: Changed translateX from a negative/zero to positive 30px so it drifts from right to left
+        // Also adjusted translateY for a smoother combination
+        node.style.transform = "scale(0.85) translateX(30px) translateY(10px)";
+        // CHANGED: Increased duration from 0.7s to 1.4s to slow down the animation
+        node.style.transition = "all 1.4s cubic-bezier(0.16, 1, 0.3, 1)";
     });
 
     arrows.forEach(arrow => {
         arrow.style.opacity = "0";
-        arrow.style.transition = "opacity 0.5s ease";
+        // CHANGED: Increased duration from 0.5s to 1.0s to slow down the arrow fade-in
+        arrow.style.transition = "opacity 1.0s ease";
     });
 
     // (Legacy observer removed in favor of Master Scroll Reveal Engine)
@@ -335,8 +379,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
-
-
 // section 5
 // --- Section 4: Premium GSAP Card Carousel ---
 /* Carousel disabled as per user request for static layout
