@@ -33,7 +33,7 @@ h1 {
 }
 
 h2 {
-  font-size: 40px;
+  font-size: 55px;
   font-weight: 400;
 }
 
@@ -41,7 +41,6 @@ h3 {
   font-size: 30px;
   font-weight: 400;
 }
-
 
 p,
 li,
@@ -52,6 +51,15 @@ input,
 textarea,
 label {
   font-family: "Manrope", sans-serif;
+}
+
+h2 span {
+  font-family: "TeX Gyre Pagella", serif !important;
+  font-weight: 400;
+}
+
+h3 span {
+  font-family: "TeX Gyre Pagella", serif !important;
 }
 
 p {
@@ -67,11 +75,11 @@ p {
 
 :root {
   --primary-color: #aceef9;
-  --secondary-color: #0A0F1C;
-  --accent-color: #6C63FF;
+  --secondary-color: #0a0f1c;
+  --accent-color: #6c63ff;
   --bg-color: #243a6e;
-  --text-white: #FFFFFF;
-  --text-light: #D1D5DB;
+  --text-white: #ffffff;
+  --text-light: #d1d5db;
   --text-dark: #111827;
 
   --overlay-color: rgba(0, 0, 0, 0.5);
@@ -85,7 +93,7 @@ p {
   text-transform: uppercase;
   font-weight: 600;
   /* color: #0DB68D; */
-  color: #53D0A5;
+  color: #53d0a5;
 }
 
 /* ==========================================
@@ -133,14 +141,22 @@ p {
   font-size: 20px;
   font-weight: 700;
   margin-bottom: 10px;
-  font-family: "TeX Gyre Pagella", serif;
+  /* font-family: "TeX Gyre Pagella", serif; */
+  font-family: "Manrope", sans-serif;
+
 }
+
 
 .card p {
   font-size: 15px;
   line-height: 1.5;
   color: #1f2228;
   font-family: "Manrope", sans-serif;
+}
+
+.card-bold{
+  font-weight: 700;
+  font-family: "TeX Gyre Pagella", serif !important;
 }
 
 /* ==========================================
@@ -229,7 +245,7 @@ p {
   padding: 10px 15px;
   font-size: 14px;
   border-radius: 999px;
-    margin-top: 25px;
+  margin-top: 25px;
 
   /* border: 1px solid rgb(70, 215, 181); */
   border: 1px solid #35d6ff;
@@ -248,12 +264,14 @@ p {
   width: 60px;
   height: 100%;
 
-  background: linear-gradient(90deg,
-      transparent,
-      rgb(70, 215, 181),
-      rgba(70, 215, 181, 0.583),
-      rgba(53, 214, 255, 0.25),
-      transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(70, 215, 181),
+    rgba(70, 215, 181, 0.583),
+    rgba(53, 214, 255, 0.25),
+    transparent
+  );
 
   transform: skewX(-25deg);
   transition: left 0.6s ease;
@@ -276,8 +294,8 @@ p {
   margin-top: 35px;
   padding: 10px 18px;
   border-radius: 50px;
-  border: 1px solid rgba(78, 217, 199, .25);
-  background: rgba(78, 217, 199, .08);
+  border: 1px solid rgba(78, 217, 199, 0.25);
+  background: rgba(78, 217, 199, 0.08);
   color: #b8f6ff;
   font-size: 12px;
   letter-spacing: 1px;
@@ -289,4 +307,137 @@ p {
   border-radius: 50%;
   box-shadow: 0 0 12px #4ed9c7;
   background: #42ff9e;
+}
+
+@media screen and (min-width: 500px) and (max-width: 1200px) {
+  h1,
+  h2 {
+    font-size: 45px !important;
+  }
+
+
+  h3{
+    font-size: 35px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  h1,
+  h2 {
+    font-size: 32px !important;
+  }
+
+  .home-page-access-btn {
+    width: 100%;
+    padding: 16px;
+  }
+  .home-page-hero-tag {
+    font-size: 11px;
+    padding: 8px 14px;
+  }
+}
+
+.home-page-access-btn {
+  position: relative;
+  overflow: hidden;
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1px solid #35d6ff;
+  background: rgba(53, 214, 255, 0.1);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+  min-width: max-content;
+  text-decoration: none;
+  text-align: center;
+}
+
+.home-page-access-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60px;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(53, 214, 255, 0.25),
+    rgba(53, 214, 255, 0.45),
+    rgba(53, 214, 255, 0.25),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.home-page-access-btn:hover {
+  background: var(--bg-color);
+  box-shadow:
+    0 0 12px rgba(53, 214, 255, 0.25),
+    inset 0 0 12px rgba(53, 214, 255, 0.08);
+}
+
+.home-page-access-btn:hover::before {
+  left: 130%;
+}
+
+
+.home-page-hero-tag {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 10px;
+  border: 1px solid rgba(83, 208, 165, 0.8);
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+      rgba(4, 24, 67, 0.95) 0%,
+      rgba(8, 38, 90, 0.75) 50%,
+      rgba(4, 24, 67, 0.95) 100%);
+  background: linear-gradient(90deg,
+      rgba(4, 24, 67, 0) 0%,
+      rgba(8, 38, 90, 0.75) 50%,
+      rgba(4, 24, 67, 0) 100%);
+
+  box-shadow:
+    0 0 25px rgba(83, 208, 165, 0.08),
+    inset 0 0 20px rgba(83, 208, 165, 0.03);
+
+  color: #b8f6ff;
+  font-size: 14px;
+  font-weight: 300;
+  font-family: "Manrope", sans-serif;
+  letter-spacing: 0.3px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(8px);
+}
+
+.home-page-hero-tag h1 span {
+  font-family: 'Tex gyre pagella', 'serif' !important;
+}
+
+
+
+.green-heading {
+  color: #4bffbb !important;
+}
+
+.blue1-heading{
+  color: #8ef2ff !important;
+}
+
+.blue2-heading{
+  color: #38b5ff !important;
+}
+
+.purple-heading{
+  color: #6770ff !important;
+}
+
+.pink-heading{
+  color: #b780ff !important;
 }
