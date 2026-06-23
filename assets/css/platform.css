@@ -366,6 +366,7 @@
   display: block;
   border-radius: 28px;
   transition: 1s;
+  margin-top: -40px;
 }
 
 .platform-page-video-card:hover .platform-page-video {
@@ -1393,7 +1394,6 @@
 
 /* media  */
 @media screen and (max-width: 500px) {
-  
   .platform-page-section2,
   .platform-page-section3,
   .platform-page-trust-stack,
@@ -1402,7 +1402,7 @@
     padding: 60px 20px;
   }
 
-  .platform-page-hero{
+  .platform-page-hero {
     padding: 150px 20px;
   }
 
@@ -1717,7 +1717,6 @@
 }
 
 @media screen and (min-width: 501px) and (max-width: 1200px) {
-  
   .platform-page-section2,
   .platform-page-section3,
   .platform-page-trust-stack,
@@ -1725,18 +1724,18 @@
     padding: 100px 50px;
   }
 
-  .platform-page-hero{
+  .platform-page-hero {
     padding: 130px 50px 100px;
   }
 
-  .platform-page-timeline-card{
+  .platform-page-timeline-card {
     width: 100%;
   }
 
-  .platform-page-hero-cards-section{
+  .platform-page-hero-cards-section {
     padding: 100px 50px;
   }
-  .platform-page-section5-heading{
+  .platform-page-section5-heading {
     font-size: 43px !important;
   }
 
@@ -1908,29 +1907,26 @@
   font-size: 15px;
 }
 
-
-
-
 .green-heading {
   color: #4bffbb !important;
 }
 
-.blue1-heading{
+.blue1-heading {
   color: #8ef2ff !important;
 }
 
-.blue2-heading{
+.blue2-heading {
   color: #38b5ff !important;
 }
 
-.purple-heading{
+.purple-heading {
   color: #6770ff !important;
 }
 
-.pink-heading{
+.pink-heading {
   color: #b780ff !important;
 }
 
-.platform-page-number{
-  font-family: "TeX Gyre Pagella", serif ;
+.platform-page-number {
+  font-family: "TeX Gyre Pagella", serif;
 }
