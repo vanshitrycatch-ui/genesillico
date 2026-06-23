@@ -93,3 +93,14 @@ a.home-page-cta_btn_secondary:hover {
 
     /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3) !important; */
 }
+
+/* media  */
+@media screen and (max-width: 500px){
+    .home-page-cta_buttons_row{
+        gap: 14px !important;
+    }
+
+    a.home-page-cta_btn_secondary{
+        padding: 11px 18px;
+    }
+}
