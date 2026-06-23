@@ -99,7 +99,111 @@ body {
   letter-spacing: 1.5px;
   transition: all 0.3s ease;
 }
+/* 23rd start */
+/* --- Make all text in the center white --- */
+/* --- High-Performance CSS Connection Line Bridge --- */
+@media (min-width: 801px) {
+  .science-page-section-1-right-visual {
+    position: relative; /* Targets the main parent wrapper wrapping both modules */
+  }
 
+  .science-page-section-1-right-visual::before {
+    content: "";
+    position: absolute;
+    /* Centers the line vertically between both element horizons */
+    top: 50%; 
+    left: 15%;  /* Begins right at the center core of gSage AI */
+    right: 15%; /* Ends perfectly at the center core of the Digital Twin */
+    height: 4px; /* Matches your desired 4px thickness */
+    transform: translateY(-50%);
+    
+    /* Elegant rounded pill-dashes using linear-gradient background matching your color scheme */
+    background-image: linear-gradient(to right, rgba(56, 189, 248, 0.85) 50%, transparent 50%);
+    background-size: 20px 100%; /* First value controls dash array length spacing */
+    
+    pointer-events: none;
+    z-index: 1; /* Places the pipeline safely behind both circular interactive elements */
+  }
+}
+.science-page-section-1-twin-image {
+  /* Set explicit dimensions to maximize size inside the larger core container */
+  height: 95% !important; /* Increased from 100% height bounding box auto-widths to maximum vertical space */
+  width: 105% !important;
+  object-fit: contain; /* Ensures the skeleton doesn't warp or get cut off */
+  filter: drop-shadow(0 0 20px rgba(56, 189, 248, 0.4));
+  z-index: 4;
+  mix-blend-mode: screen;
+  
+  /* Optional: Boost visibility scale slightly if needed */
+  transform: scale(1.15); 
+}
+.science-page-section-1-hub-center {
+  color: #ffffff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.15) 0%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  backdrop-filter: blur(5px);
+  z-index: 10;
+}
+
+.science-page-section-1-hub-label {
+  font-size: 0.55rem;
+  color: #ffffff; /* Updated from var(--text-muted) to pure white */
+  font-weight: 500;
+}
+
+/* --- Make the Digital Twin larger --- */
+.science-page-section-1-digital-twin-container {
+  position: relative;
+  width: 280px; /* Increased from 200px */
+  height: 280px; /* Increased from 200px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+.science-page-section-1-digital-twin-container::before {
+  content: "";
+  position: absolute;
+  width: 340px; /* Increased scaling proportionally */
+  height: 340px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.science-page-section-1-twin-core {
+  position: relative;
+  width: 210px; /* Increased from 150px */
+  height: 210px; /* Increased from 150px */
+  border-radius: 50%;
+  background: radial-gradient(circle, #0e1b30 30%, #050b14 100%);
+  border: 2px solid rgba(56, 189, 248, 0.5);
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.3);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+}
+/* 23rd end */
 .science-page-section-1-nav-links a:hover {
   color: var(--text-primary);
   text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
@@ -440,8 +544,8 @@ body {
 
 .science-page-section-1-hub-container {
   position: relative;
-  width: 480px;
-  height: 480px;
+  width: 400px;
+  height: 400px;
   flex-shrink: 0;
 }
 
@@ -492,7 +596,6 @@ body {
 }
 
 .science-page-section-1-digital-twin-wrapper {
-  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
