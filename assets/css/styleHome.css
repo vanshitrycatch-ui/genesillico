@@ -237,10 +237,8 @@ section 2 css start============
 
 .home-page-section2-title span {
   display: block;
-  color: #7f97ff;
+  color: #5d74d4;
   font-style: italic;
-  /* margin-top:10px; */
-  /* letter-spacing: 2px; */
   font-weight: 300;
   font-family: "TeX Gyre Pagella", serif;
 }
@@ -923,7 +921,7 @@ section 2 css start============
 
 .home-page-section4-header p {
   margin-top: 20px;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.7;
   color: #222;
 }
@@ -1203,10 +1201,9 @@ section 2 css start============
 
 .home-page-section5-heading {
   max-width: 1100px;
-  font-size: 60px;
   line-height: 1.05;
   font-weight: 100;
-  color: #6f82ff;
+  color: #5d74d4;
   margin-top: 15px;
 }
 
@@ -1323,6 +1320,7 @@ section 2 css start============
   display: flex;
   justify-content: space-between;
   margin-bottom: 30px;
+  gap: 6px;
 }
 
 .home-page-section5-card-top h4 {
@@ -1621,7 +1619,7 @@ section 2 css start============
   }
 
   .home-page-heroContent p {
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.7;
   }
 
@@ -1632,8 +1630,13 @@ section 2 css start============
     gap: 12px;
   }
 
-  
+  .card h3 {
+  font-size: 26px;
+}
 
+.home-page-explore-btn{
+  font-size: 14px;
+}
   /* modal */
   /* .close-modal {
         top: 15px;
@@ -1801,7 +1804,7 @@ section 2 css start============
   }
 
   .home-page-section5-heading {
-    font-size: 30px;
+    font-size: 29px !important;
     line-height: 1.1;
     margin-top: 10px;
   }
@@ -1880,7 +1883,9 @@ section 2 css start============
     padding-left: 40px;
     max-width: 85%;
   }
-
+.home-page-hero-tag{
+  font-size: 16px !important;
+}
   .home-page-heroContent h1 {
     font-size: 40px;
   }
@@ -1890,13 +1895,13 @@ section 2 css start============
     flex-wrap: wrap;
   }
 
-  /* modal */
-  /* 
-   .close-modal {
-        top: 80px;
-        right: 20px;
-    } */
+  .home-page-heroContent p{
+    font-size: 20px;
+  }
 
+  .home-page-hero-tag{
+    font-size: 17px;
+  }
   /* SECTION 2 */
 
   .home-page-homeSection2 {
@@ -1906,16 +1911,24 @@ section 2 css start============
   .home-page-section2-title {
     font-size: 40px;
   }
+.home-page-platform-content {
+  display: block;
+}
+.home-page-banner-content span{
+  font-size:  20px;
 
+}
   .home-page-section2-bottom {
-    font-size: 18px;
+    font-size: 21px;
     padding: 20px 10px;
   }
 
   .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
-
+ .home-page-section2-title{
+  font-size: 41px !important;
+}
   /* SECTION 3 */
 
   .home-page-homeSection3 {

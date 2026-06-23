@@ -59,9 +59,9 @@
 }
 
 .aboutHero h1 {
-    font-size: 70px;
+    font-size: 55px;
     line-height: 1.05;
-    font-weight: 400;
+    font-weight: 100;
     color: white;
     margin-bottom: 25px;
 }
@@ -70,12 +70,14 @@
     display: block;
     color: #b3f7ff;
     font-weight: 400;
+    font-family: "Tex gyre pagella", "serif" !important;
+
 }
 
 .aboutHero p {
-    max-width: 530px;
+    max-width: 600px;
     /* color: rgba(255, 255, 255, .75); */
-    color: #ffffff80;
+    color: #ffffffd1;
     font-size: 18px;
     line-height: 1.7;
     letter-spacing: 0;
@@ -89,90 +91,6 @@
 
 
 /*============================== section 2  ===================================*/
-/* .about_section2 {
-    position: relative;
-    overflow: hidden;
-    padding: 100px;
-    background: #f4f6f9;
-}
-
-.about_section2Content {
-    max-width: 800px;
-    position: relative;
-    z-index: 2;
-}
-
-.about_section2Content h2 {
-    font-size: 50px;
-    line-height: 1.05;
-    font-weight: 600;
-    color: #0B1F3B;
-    margin-top: 15px;
-    margin-bottom: 30px;
-    font-weight: 500;
-
-}
-
-.about_section2Content h2 span {
-    display: block;
-    color: #688efb;
-    font-weight: 500;
-}
-
-.missionLead {
-    max-width: 520px;
-    font-size: 19px;
-    letter-spacing: .5px;
-    line-height: 1.7;
-    font-weight: 400;
-    color: #6b7a96;
-    margin-bottom: 35px;
-}
-
-.about_section2subContent {
-    max-width: 530px;
-    font-size: 16px;
-    line-height: 1.7;
-    font-weight: 400;
-    color: #6b7a96;
-    margin-bottom: 24px;
-}
-
-.missionGlowOne {
-    position: absolute;
-
-    width: 500px;
-    height: 500px;
-
-    right: -150px;
-    top: 80px;
-
-    border-radius: 50%;
-
-    background: rgba(117, 144, 255, .12);
-
-    filter: blur(90px);
-
-    animation: pulseGlow 6s ease-in-out infinite;
-}
-
-.missionGlowTwo {
-    position: absolute;
-
-    width: 250px;
-    height: 250px;
-
-    right: 120px;
-    bottom: 100px;
-
-    border-radius: 50%;
-
-    background: rgba(78, 217, 199, .12);
-
-    filter: blur(70px);
-
-    animation: pulseGlow 5s ease-in-out infinite;
-} */
 
 .about_section2 {
     position: relative;
@@ -206,7 +124,7 @@
     top: 0;
     right: -1px;
     /* width: 50%; */
-     width: calc(50% + 2px);
+    width: calc(50% + 2px);
     height: 100%;
     z-index: 1;
     overflow: hidden;
@@ -246,11 +164,12 @@
     z-index: 5;
     max-width: 600px;
 }
+
 .about_section2Content h2 {
-    font-size: 50px;
+    font-size: 55px;
     line-height: 1.05;
-    font-weight: 600;
-    color: #0B1F3B;
+    font-weight: 300;
+    color: #091c43;
     margin-top: 15px;
     margin-bottom: 30px;
     font-weight: 500;
@@ -259,9 +178,11 @@
 
 .about_section2Content h2 span {
     display: block;
-    color: #688efb;
+    color: #5d74d4;
+    font-family: "TeX Gyre Pagella", serif !important;
     font-weight: 500;
 }
+
 .missionLead {
     max-width: 520px;
     font-size: 19px;
@@ -271,6 +192,7 @@
     color: #6b7a96;
     margin-bottom: 35px;
 }
+
 .about_section2subContent {
     max-width: 530px;
     font-size: 16px;
@@ -327,18 +249,19 @@
 }
 
 .aboutSection_team-title {
-    font-size: 50px;
+    font-size: 55px;
     line-height: 1.05;
-    font-weight: 600;
-    color: #0B1F3B;
-    margin-top: 15PX;
-    margin-bottom: 24px;
+    font-weight: 300;
+    color: #091c43;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    font-weight: 500;
 }
 
 .aboutSection_team-title span {
     display: block;
-    color: #688efb;
-    font-weight: 400;
+    color: #5d74d4;
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .aboutSection_team-description {
@@ -725,21 +648,19 @@
 }
 
 .about_section4_title {
-    margin-top: 12px;
-
-    font-size: 50px;
-
-    line-height: 1.12;
-    color: #0B1F3B;
-    font-weight: 600;
+   font-size: 55px;
+    line-height: 1.05;
+    font-weight: 300;
+    color: #091c43;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    font-weight: 500;
 }
 
 .about_section4_title_italic {
-    color: #0DB68D;
-
-    font-style: italic;
-
-    position: relative;
+   display: block;
+    color: #5d74d4;
+    font-weight: 500;
 }
 
 .about_section4_description {
