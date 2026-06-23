@@ -521,11 +521,13 @@ textarea {
     .product-page-products_section1_left h1 {
         font-size: 52px;
         line-height: 1.1;
+        text-align: left;
     }
 
     .product-page-product_sec1_p {
         max-width: 700px;
         margin: auto;
+        text-align: left;
     }
 
     .products_section1 button {
