@@ -319,6 +319,10 @@ p {
   h3{
     font-size: 35px;
   }
+
+  p{
+    font-size: 15px !important;
+  }
 }
 
 @media screen and (max-width: 500px) {
@@ -326,7 +330,9 @@ p {
   h2 {
     font-size: 32px !important;
   }
-
+  h3{
+    font-size: 26px;
+  }
   .home-page-access-btn {
     width: 100%;
     padding: 16px;

@@ -92,19 +92,7 @@
     border: 1px solid rgba(0, 212, 168, 0.3);
     border-radius: 100px;
 }
-.resourseSectionTag {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 18px;
-    border-radius: 50px;
-    border: 1px solid rgba(78, 217, 199, .25);
-    background: rgba(78, 217, 199, .08);
-    color: #b8f6ff;
-    font-size: 12px;
-    letter-spacing: 1px;
-    margin-bottom: 30px;
-}
+
 
 
 .resource_dot {
@@ -115,13 +103,13 @@
     background: #42ff9e;
 }
 .resource-hero-section h1 {
-    font-family: var(--font-heading);
-    font-size: 4.4rem;
-    font-weight: 400;
+    font-size: 55px;
+    font-weight: 100;
+    line-height: 1.15;
     font-style: normal;
-    line-height: 1.1;
     margin-bottom: 1.5rem;
     letter-spacing: -0.01em;
+
 }
 
 .resource-hero-section h1 .resource-italic-serif {
@@ -138,9 +126,7 @@
 }
 
 /* --- Layout Block Structuring --- */
-.resource-main-content {
-    padding: 2rem 0;
-}
+
 
 .resource-content-block {
     padding: 5rem 0;
@@ -151,12 +137,12 @@
 }
 
 .resource-block-header h2 {
-    font-family: var(--font-heading);
-    font-size: 2.9rem;
+    
+    font-size: 55px;
     font-weight: 400;
     line-height: 1.18;
     letter-spacing: -0.01em;
-    color: var(--text-dark);
+    color: #0e1e38;
 }
 
 .resource-section-badge {
@@ -357,7 +343,7 @@
 
 .resource-feature-gradient-card h3 {
     font-family: var(--font-heading);
-    font-size: 1.28rem;
+    font-size: 30px;
     font-weight: 400;
     line-height: 1.38;
     margin-bottom: 1rem;
@@ -551,7 +537,7 @@
 .resource-date-node {
     width: 72px;
     height: 72px;
-    background-color: var(--slate-navy);
+    background-color: #071d46;
     border-radius: 14px;
     display: flex;
     flex-direction: column;
@@ -564,7 +550,7 @@
 }
 
 .resource-date-node .resource-node-mth {
-    font-family: var(--font-body);
+    /* font-family: var(--font-body); */
     font-size: 0.78rem;
     font-weight: 500;
     opacity: 0.75;
@@ -572,7 +558,7 @@
 }
 
 .resource-date-node .resource-node-yr {
-    font-family: var(--font-body);
+    /* font-family: var(--font-body); */
     font-size: 1.1rem;
     font-weight: 700;
     line-height: 1.2;
@@ -592,7 +578,7 @@
 }
 
 .resource-alt-navy {
-    background: linear-gradient(135deg, var(--slate-navy), #1a3d6e);
+    background: linear-gradient(135deg, #071d46, #1a3d6e);
 }
 
 .resource-publisher-tag {
@@ -696,7 +682,7 @@
 
 .resource-timeline-row.is-active .resource-date-node {
     transform: scale(1.06);
-    border-color: var(--accent-teal);
+    border-color: rgb(184, 248, 255);
     box-shadow: 0 8px 24px rgba(0, 212, 168, 0.22);
 }
 
@@ -757,11 +743,20 @@
     }
 
     .resource-timeline-card-content h3 {
-        font-size: 1.1rem;
+        font-size: 20px;
+    }
+    .resource-theme-gold-award h3{
+        font-size: 20px;
+    }
+    .resource-hero-subtitle{
+        font-size: 20px !important;
     }
 }
 
 @media screen and (max-width: 500px) {
+    .resource-feature-gradient-card .resource-meta-date{
+        font-size: 12px;
+    }
     .resource-timeline-container {
         padding-left: 30px;
         margin-top: 2.5rem;
@@ -846,6 +841,9 @@
         align-self: center;
         font-size: 0.95rem;
         color: var(--accent-teal);
+    }
+    .resource-hero-subtitle{
+        font-size: 15px;
     }
 }
 
@@ -957,8 +955,7 @@
 }
 
 .resource-glow-card p {
-    font-family: var(--font-body);
-    font-size: 0.92rem;
+    font-size: 14px;
     line-height: 1.65;
 }
 
@@ -1613,7 +1610,9 @@
 .resource-links-right a:hover {
     color: var(--pure-white);
 }
-
+.resource-feature-gradient-card h3{
+    font-family: "Manrope", sans-serif;
+}
 
 /* ==========================================================================
    ANIMATION STATES
@@ -1656,7 +1655,7 @@
     }
 
     .resource-capabilities-display-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1, 1fr);
         gap: 1.5rem;
     }
 }
@@ -1713,7 +1712,8 @@
     }
 
     .resource-feature-gradient-card h3 {
-        font-size: 1.1rem;
+        font-size: 20px;
+        font-family: "Manrope", sans-serif;
     }
 
     .resource-feature-gradient-card p {
