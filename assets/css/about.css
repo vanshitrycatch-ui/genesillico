@@ -12,6 +12,7 @@
     align-items: center;
     padding: 100px;
     background-color: #071d46;
+    padding-top: 160px;
 }
 
 /* Glow circles */
@@ -925,7 +926,8 @@
     }
 
     .aboutHero {
-        min-height: 620px;
+        min-height: fit-content;
+        padding: 150px 20px;
     }
 
     .aboutHero h1 {
@@ -990,7 +992,7 @@
     }
 
     .about_section4_grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: auto auto;
         gap: 20px;
     }
 
@@ -1044,7 +1046,7 @@
 
     /* Advisors Section */
     .about_section4_grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 22px;
     }
 

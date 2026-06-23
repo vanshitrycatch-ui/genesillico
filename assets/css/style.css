@@ -234,6 +234,7 @@ p {
 /* hero buttons */
 .comman-page-hero-buttons {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
   margin-top: 40px;
   align-items: center;
