@@ -180,7 +180,7 @@ textarea {
 
 .product-page-section3_title {
     color: #fff;
-    font-size: var(--h-sub);
+   
     font-weight: 300;
     line-height: 1.1;
     margin-bottom: 30px;
@@ -321,7 +321,7 @@ textarea {
 
 .product-page-section3_card_title {
     color: #fff;
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 500;
     line-height: 1.3;
     margin-bottom: 15px;
@@ -329,7 +329,7 @@ textarea {
 
 .product-page-section3_card_text {
     color: #8fa0b5;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
 }
 
@@ -986,7 +986,7 @@ textarea {
     }
 
     .product-page-section4_card_title {
-        font-size: 18px;
+        font-size: 26px;
         margin-bottom: 12px;
     }
 
@@ -1002,6 +1002,9 @@ textarea {
     .product-page-section4_tag {
         font-size: 11px;
         padding: 5px 10px;
+    }
+    .product-page-section3_card_title{
+        font-size: 26px;
     }
 }
 
@@ -1222,7 +1225,7 @@ textarea {
 
 .product-page-section2_description {
     color: #5f6978;
-    font-size: var(--p-main);
+    font-size: 15px;
     line-height: 1.8;
     font-family: "Manrope", sans-serif;
 }
@@ -1855,6 +1858,9 @@ textarea {
 
     .product-page-products_section1{
         padding: 150px 20px !important;
+    }
+    .product-page-section2_panel_description{
+        font-size: 15px;
     }
 }
 
