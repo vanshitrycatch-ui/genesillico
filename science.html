@@ -429,13 +429,18 @@
             </div>
 
             <!-- Global Returning Feedback Loop Path Overlay -->
-            <div class="science-page-section-3-feedback-loop-svg">
-                <svg viewBox="0 0 1000 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Return path tracking curves exactly below steps 5 to 2 -->
-                    <path d="M 870,20 C 870,125 210,125 210,20" class="science-page-section-3-loop-track" />
-                    <path d="M 870,20 C 870,125 210,125 210,20" class="science-page-section-3-loop-pulse" />
-                </svg>
-            </div>
+            <div class="science-section-3-feedback-loop-svg">
+    <svg viewBox="0 0 1000 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <marker id="arrow-left" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 10 1 L 2 5 L 10 9 z" fill="#10b981"/>
+            </marker>
+        </defs>
+        
+        <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-track" marker-start="url(#arrow-left)" />
+        <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-pulse" />
+    </svg>
+</div>
         </div>
 
         <!-- Loop Footer Typography Subtext -->
