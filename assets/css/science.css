@@ -203,6 +203,42 @@ body {
   align-items: center;
   z-index: 3;
 }
+
+
+/* Ensure the parent visual section handles horizontal layouts flawlessly */
+.science-page-section-1-hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+
+/* --- High-Performance CSS Connection Line Bridge Class --- */
+@media (min-width: 801px) {
+  .science-page-section-1-line-bridge {
+    flex-grow: 1;      /* Forces the line element to stretch precisely between both items */
+    height: 4px;       /* Line thickness */
+    margin: 0 10px;    /* Optional tiny gap safety spacing away from element borders */
+    
+    /* Rounded pill-dashes using an absolute linear-gradient image mask */
+    background-image: linear-gradient(to right, rgba(56, 189, 248, 0.85) 50%, transparent 50%);
+    background-size: 20px 100%; /* Controls dash segment spacing lengths */
+    
+    pointer-events: none;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 800px) {
+  /* Hides the structural link cleanly when modules stack vertically on mobile screens */
+  .science-page-section-1-line-bridge {
+    display: none;
+  }
+}
+
+
+
 /* 23rd end */
 .science-page-section-1-nav-links a:hover {
   color: var(--text-primary);
