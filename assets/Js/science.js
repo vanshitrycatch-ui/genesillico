@@ -10,9 +10,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const ctx = canvas.getContext('2d');
 
     function getDynamicRadius() {
-        if (window.innerWidth <= 500) return 90;   // Scaled down for mobile
-        if (window.innerWidth <= 1024) return 130; // Scaled down for tablets
-        return 160;                                // Scaled down for desktop (from 220)
+        if (window.innerWidth <= 500) return 115;  // Increased from 90 to spread out nodes
+        if (window.innerWidth <= 1024) return 160; // Increased from 130
+        return 160;                                // Desktop
     }
 
     function positionNodes() {
@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const twinCenterY = (twinRect.top + twinRect.height / 2) - parentRect.top;
 
         const currentRadius = getDynamicRadius();
-        const innerHubRadius = window.innerWidth <= 500 ? 45 : 65;
+        const innerHubRadius = window.innerWidth <= 500 ? 55 : 65;
 
         // 1. Draw left-side radiating rays
         nodes.forEach(node => {
