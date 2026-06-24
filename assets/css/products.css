@@ -66,7 +66,8 @@ textarea {
 }
 
 .product-page-products_section1_right img {
-    width: 100%;
+    width: 60%;
+    margin: auto;
     display: block;
 }
 
@@ -1884,4 +1885,30 @@ textarea {
         width: 100%;
         flex: 0 0 100%;
     }
+}
+
+
+
+.product-page-section2_right video{
+    border: 2px solid #d4dce8;
+    overflow: hidden;
+}
+
+.product-page-section2_right video.no-border{
+    border: 0;
+}
+
+
+.product-page-section2-new{
+    border: 0;
+    column-gap: 10px;
+    margin: 0;
+    padding: 5px;
+}
+
+.product-page-section2-block{
+    /* border: 1px solid #eef2f6; */
+    border: 1px solid #d4dce8;
+    padding: 10px;
+    border-radius: 10px;
 }

@@ -27,12 +27,13 @@ label {
   font-family: "Manrope", sans-serif !important;
 }
 
-
 /* --- On-scroll reveal animations --- */
 .home-page-gs-reveal {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
   visibility: hidden;
 }
 
@@ -42,13 +43,16 @@ label {
   visibility: visible;
 }
 
-.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal-stagger > * {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
 }
 
-.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger
+  > * {
   opacity: 1;
   transform: translateY(0);
 }
@@ -84,11 +88,13 @@ label {
 .home-page-bgOverlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,
-      rgba(36, 58, 110, 0.9) 0%,
-      rgba(36, 58, 110, 0.75) 25%,
-      rgba(36, 58, 110, 0.4) 50%,
-      rgba(36, 58, 110, 0) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(36, 58, 110, 0.9) 0%,
+    rgba(36, 58, 110, 0.75) 25%,
+    rgba(36, 58, 110, 0.4) 50%,
+    rgba(36, 58, 110, 0) 100%
+  );
   z-index: 1;
 }
 
@@ -111,17 +117,15 @@ label {
 
 .home-page-heroContent span {
   color: var(--primary-color);
-  font-family: 'Tex gyre pagella', 'serif' !important;
+  font-family: "Tex gyre pagella", "serif" !important;
 }
 
 .home-page-heroContent p {
-  font-size: 18px;  
+  font-size: 18px;
   line-height: 1.8;
   letter-spacing: 0;
   margin-top: 25px;
 }
-
-
 
 .home-page-tagDot {
   width: 8px;
@@ -137,7 +141,6 @@ label {
   gap: 15px;
   margin-top: 30px;
 }
-
 
 /* ================= VIDEO MODAL ================= */
 
@@ -179,7 +182,6 @@ label {
   border-radius: 16px;
 }
 
-
 .home-page-close-modal {
   position: absolute;
   top: -15px;
@@ -201,7 +203,6 @@ label {
   z-index: 10000;
 }
 
-
 .home-page-close-modal:hover {
   transform: scale(1.1);
   border-color: #35d6ff;
@@ -221,7 +222,6 @@ section 2 css start============
   background: #b3b5b9;
   text-align: center;
 }
-
 
 .home-page-section2-title {
   font-size: 55px;
@@ -342,11 +342,13 @@ section 2 css start============
 .home-page-section2-bottom {
   margin-top: 50px;
   /* background: #081f4d; */
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   color: white;
   padding: 30px 15px;
   border-radius: 24px;
@@ -354,7 +356,6 @@ section 2 css start============
   text-align: center;
   font-weight: 200;
   font-family: "TeX Gyre Pagella", serif;
-
 }
 
 /* ======================================== section 2 end=========================== */
@@ -362,11 +363,13 @@ section 2 css start============
 
 .home-page-homeSection3 {
   padding: 100px;
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   overflow: hidden;
 }
 
@@ -391,7 +394,7 @@ section 2 css start============
 .home-page-homeSection3Heading span {
   display: block;
   color: #baf4ff;
-  font-family: 'TeX Gyre Pagella', serif !important;
+  font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .home-page-homeSection3Text {
@@ -421,7 +424,7 @@ section 2 css start============
 
 .home-page-homeSection3Bullet p {
   margin: 0;
-  color: rgba(255, 255, 255, .9);
+  color: rgba(255, 255, 255, 0.9);
   font-size: 18px;
   line-height: 1.5;
 }
@@ -438,23 +441,23 @@ section 2 css start============
 /* COLORS */
 
 .home-page-dotMint {
-  background: #8EF5E8;
-  box-shadow: 0 0 10px rgba(142, 245, 232, .8);
+  background: #8ef5e8;
+  box-shadow: 0 0 10px rgba(142, 245, 232, 0.8);
 }
 
 .home-page-dotBlue {
-  background: #6E8BFF;
-  box-shadow: 0 0 10px rgba(110, 139, 255, .8);
+  background: #6e8bff;
+  box-shadow: 0 0 10px rgba(110, 139, 255, 0.8);
 }
 
 .home-page-dotPurple {
-  background: #C69BFF;
-  box-shadow: 0 0 10px rgba(198, 155, 255, .8);
+  background: #c69bff;
+  box-shadow: 0 0 10px rgba(198, 155, 255, 0.8);
 }
 
 .home-page-dotCyan {
-  background: #A7F5FF;
-  box-shadow: 0 0 10px rgba(167, 245, 255, .8);
+  background: #a7f5ff;
+  box-shadow: 0 0 10px rgba(167, 245, 255, 0.8);
 }
 
 .home-page-homeSection3Btn {
@@ -781,9 +784,11 @@ section 2 css start============
 
   border: 2px solid #4f84ff;
 
-  background: radial-gradient(circle,
-      rgba(50, 100, 255, 0.25),
-      rgba(0, 0, 0, 0.9));
+  background: radial-gradient(
+    circle,
+    rgba(50, 100, 255, 0.25),
+    rgba(0, 0, 0, 0.9)
+  );
 
   box-shadow: 0 0 50px rgba(79, 132, 255, 0.4);
 }
@@ -876,7 +881,6 @@ section 2 css start============
 }
 
 @keyframes pulseParticle {
-
   0%,
   100% {
     transform: scale(1);
@@ -1132,6 +1136,7 @@ section 2 css start============
   cursor: pointer;
   overflow: hidden;
   z-index: 1;
+  text-decoration: none;
 }
 
 /* Rotating glow ring */
@@ -1143,12 +1148,14 @@ section 2 css start============
 
   border-radius: inherit;
   filter: blur(2px);
-  background: conic-gradient(from 0deg,
-      transparent,
-      #4ed9c7,
-      #7f97ff,
-      #4ed9c7,
-      transparent);
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    #4ed9c7,
+    #7f97ff,
+    #4ed9c7,
+    transparent
+  );
 
   animation: rotateBorder 3s linear infinite;
 
@@ -1246,14 +1253,14 @@ section 2 css start============
   font-weight: 600;
   margin: 0;
   transition:
-    color .35s ease,
-    transform .35s ease;
+    color 0.35s ease,
+    transform 0.35s ease;
 }
 
 .home-page-section5-icon {
   font-size: 28px;
   color: #6f82ff;
-  transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* CONTENT */
@@ -1304,8 +1311,6 @@ section 2 css start============
   color: #0d224c;
   font-family: "TeX Gyre Pagella", serif !important;
 }
-
-
 
 .home-page-section5-card {
   background: #fff;
@@ -1381,7 +1386,7 @@ section 2 css start============
   margin-bottom: 22px;
 }
 
-.home-page-section5-green+.home-page-section5-count {
+.home-page-section5-green + .home-page-section5-count {
   color: #13c391;
 }
 
@@ -1572,7 +1577,9 @@ section 2 css start============
   flex-direction: column;
   overflow: hidden;
   box-shadow: 0 4px 20px rgba(6, 29, 70, 0.07);
-  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  transition:
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .home-page-card:hover {
@@ -1623,20 +1630,18 @@ section 2 css start============
     line-height: 1.7;
   }
 
-  
-
   .home-page-hero-buttons {
     flex-direction: column;
     gap: 12px;
   }
 
   .card h3 {
-  font-size: 26px;
-}
+    font-size: 26px;
+  }
 
-.home-page-explore-btn{
-  font-size: 14px;
-}
+  .home-page-explore-btn {
+    font-size: 14px;
+  }
   /* modal */
   /* .close-modal {
         top: 15px;
@@ -1883,9 +1888,9 @@ section 2 css start============
     padding-left: 40px;
     max-width: 85%;
   }
-.home-page-hero-tag{
-  font-size: 16px !important;
-}
+  .home-page-hero-tag {
+    font-size: 16px !important;
+  }
   .home-page-heroContent h1 {
     font-size: 40px;
   }
@@ -1895,11 +1900,11 @@ section 2 css start============
     flex-wrap: wrap;
   }
 
-  .home-page-heroContent p{
+  .home-page-heroContent p {
     font-size: 20px;
   }
 
-  .home-page-hero-tag{
+  .home-page-hero-tag {
     font-size: 17px;
   }
   /* SECTION 2 */
@@ -1911,13 +1916,12 @@ section 2 css start============
   .home-page-section2-title {
     font-size: 40px;
   }
-.home-page-platform-content {
-  display: block;
-}
-.home-page-banner-content span{
-  font-size:  20px;
-
-}
+  .home-page-platform-content {
+    display: block;
+  }
+  .home-page-banner-content span {
+    font-size: 20px;
+  }
   .home-page-section2-bottom {
     font-size: 21px;
     padding: 20px 10px;
@@ -1926,9 +1930,9 @@ section 2 css start============
   .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
- .home-page-section2-title{
-  font-size: 41px !important;
-}
+  .home-page-section2-title {
+    font-size: 41px !important;
+  }
   /* SECTION 3 */
 
   .home-page-homeSection3 {
@@ -2150,14 +2154,12 @@ section 2 css start============
   }
 }
 
-
-
-@media screen and (max-width: 900px){
-  .home-page-homeSection3Container{
+@media screen and (max-width: 900px) {
+  .home-page-homeSection3Container {
     grid-template-columns: auto;
   }
 
-  .home-page-section6-grid{
+  .home-page-section6-grid {
     flex-wrap: wrap;
   }
 }
