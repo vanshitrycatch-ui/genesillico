@@ -871,7 +871,8 @@
     font-size: 12px;
     line-height: 1.5;
 
-    min-height: 50px;
+    /* min-height: 50px; */
+    margin-bottom: 10px;
 
     display: flex;
     align-items: flex-start;
@@ -1123,4 +1124,13 @@
     opacity: 1;
     transform: translateY(0);
     visibility: visible;
+}
+
+
+.about_section4_avatar{
+    display: none;
+}
+
+.about_section4_card{
+    min-height: fit-content !important;
 }
