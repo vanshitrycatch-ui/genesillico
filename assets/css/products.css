@@ -122,7 +122,7 @@ textarea {
 
 .product-page-product_sec1_sub-heading {
     display: block;
-  color: var(--primary-color);
+  color: var(--color-aqua);
      
   font-family: 'Tex gyre pagella', 'serif' !important;
 
@@ -189,7 +189,7 @@ textarea {
 }
 
 .product-page-section3_title_highlight {
-    color: #bdf6ff;
+    color: var(--color-aqua);
 }
 
 .product-page-section3_description {
@@ -689,7 +689,7 @@ textarea {
     font-size: var(--h-main);
     font-weight: 300;
     line-height: 1.05;
-    color: #061d46;
+    color: var(--text-dark);
     margin-bottom: 25px;
 }
 
@@ -766,12 +766,12 @@ textarea {
 
 /* Blue Theme Mapping */
 .product-page-section4_card_blue {
-    border: 2px solid #6b8dff;
+    border: 2px solid var(--color-periwinkle);
     border-top-width: 6px;
 }
 
 .product-page-section4_card_blue .product-page-section4_card_title {
-    color: #6b8dff;
+    color: var(--color-periwinkle);
 }
 
 .product-page-section4_card_blue .product-page-section4_tag {
@@ -781,19 +781,19 @@ textarea {
 }
 
 .product-page-section4_card_blue:hover .product-page-section4_tag {
-    background: #5f7fff;
+    background: var(--color-periwinkle);
     color: #ffffff;
-    border-color: #5f7fff;
+    border-color: var(--color-periwinkle);
 }
 
 /* Cyan Theme Mapping */
 .product-page-section4_card_cyan {
-    border: 2px solid #42c6ff;
+    border: 2px solid var(--color-dark-aqua);
     border-top-width: 6px;
 }
 
 .product-page-section4_card_cyan .product-page-section4_card_title {
-    color: #42c6ff;
+    color: var(--color-dark-aqua);
 }
 
 .product-page-section4_card_cyan .product-page-section4_tag {
@@ -803,19 +803,19 @@ textarea {
 }
 
 .product-page-section4_card_cyan:hover .product-page-section4_tag {
-    background: #42c6ff;
+    background: var(--color-dark-aqua);
     color: #ffffff;
-    border-color: #42c6ff;
+    border-color: var(--color-dark-aqua);
 }
 
 /* Purple Theme Mapping */
 .product-page-section4_card_purple {
-    border: 2px solid #b085d6;
+    border: 2px solid var(--color-lavender);
     border-top-width: 6px;
 }
 
 .product-page-section4_card_purple .product-page-section4_card_title {
-    color: #b085d6;
+    color: var(--color-lavender);
 }
 
 .product-page-section4_card_purple .product-page-section4_tag {
@@ -825,9 +825,9 @@ textarea {
 }
 
 .product-page-section4_card_purple:hover .product-page-section4_tag {
-    background: #b085d6;
+    background: var(--color-lavender);
     color: #ffffff;
-    border-color: #b085d6;
+    border-color: var(--color-lavender);
 }
 
 /* Green Theme Mapping */
@@ -837,19 +837,19 @@ textarea {
 }
 
 .product-page-section4_card_green .product-page-section4_card_title {
-    color: #1fc79a;
+    color: var(--color-green);
 }
 
 .product-page-section4_card_green .product-page-section4_tag {
     background: #eafbf6;
-    color: #169e7a;
+    color: var(--color-green);
     border: 1px solid #cef5e9;
 }
 
 .product-page-section4_card_green:hover .product-page-section4_tag {
-    background: #1fc79a;
+    background: var(--color-green);
     color: #ffffff;
-    border-color: #1fc79a;
+    border-color: var(--color-green);
 }
 
 /* --- Inner Layout Elements --- */
@@ -1218,12 +1218,12 @@ textarea {
 .product-page-section2_title {
     font-size: var(--h-main);
     line-height: 1.05;
-    color: #071d46;
+    color: var(--text-dark);
     margin-bottom: 25px;
 }
 
 .product-page-section2_title_accent {
-    color: #00d4a8;
+    color:var(--color-green);
 }
 
 .product-page-section2_description {
@@ -1281,43 +1281,43 @@ textarea {
 
 /* Per-product dot colours (inactive) */
 .product-page-section2_tab_casebook .product-page-section2_tab_dot {
-    background: #00c48c;
+    background: var(--color-green);
 }
 
 .product-page-section2_tab_mycasebook .product-page-section2_tab_dot {
-    background: #b085d6;
+    background: var(--color-lavender);
 }
 
 .product-page-section2_tab_digitaltwin .product-page-section2_tab_dot {
-    background: #3bc2d4;
+    background: var(--color-periwinkle);
 }
 
 .product-page-section2_tab_ngs .product-page-section2_tab_dot {
-    background: #48c6ef;
+    background:var( --color-dark-aqua);
 }
 
 /* Active states — filled pill */
 .product-page-section2_tab_casebook.product-page-section2_tab_active {
-    background: #00c48c;
-    border-color: #00c48c;
+    background: var(--color-green);
+    border-color: var(--color-green);
     color: #fff;
 }
 
 .product-page-section2_tab_mycasebook.product-page-section2_tab_active {
-    background: #b085d6;
-    border-color: #b085d6;
+    background: var(--color-lavender);
+    border-color: var(--color-lavender);
     color: #fff;
 }
 
 .product-page-section2_tab_digitaltwin.product-page-section2_tab_active {
-    background: #3bc2d4;
-    border-color: #3bc2d4;
+    background: var(--color-periwinkle);
+    border-color:var(--color-periwinkle);
     color: #fff;
 }
 
 .product-page-section2_tab_ngs.product-page-section2_tab_active {
-    background: #48c6ef;
-    border-color: #48c6ef;
+    background: var(--color-dark-aqua);
+    border-color: var(--color-dark-aqua);
     color: #fff;
 }
 
@@ -1413,20 +1413,20 @@ textarea {
     font-family: "Manrope", sans-serif;
 }
 
-.product-page-cion {
-    color: #00d4a8;
+.product-page-green{
+    color:var(--color-green);
 }
 
 .product-page-purple {
-    color: #b085d6;
+    color: var(--color-lavender);
 }
 
 .product-page-blue {
-    color: #3bc2d4;
+    color: var(--color-periwinkle);
 }
 
 .product-page-lightblue {
-    color: #48c6ef;
+    color: var(--color-dark-aqua);
 }
 
 /* Panel title */
@@ -1442,19 +1442,19 @@ textarea {
 }
 
 .product-page-section2_accent_casebook {
-    color: #00c48c;
+    color: var(--color-green);
 }
 
 .product-page-section2_accent_mycasebook {
-    color: #b085d6;
+    color: var(--color-lavender);
 }
 
 .product-page-section2_accent_digitaltwin {
-    color: #3bc2d4;
+    color: var(--color-periwinkle);
 }
 
 .product-page-section2_accent_ngs {
-    color: #48c6ef;
+    color: var(--color-dark-aqua);
 }
 
 /* Panel description */
@@ -1517,23 +1517,23 @@ textarea {
 
 /* Individual Dot Colors */
 .product-page-dot_breast {
-    background: #eec0f4;
+    background: var(--color-lavender);
 }
 
 .product-page-dot_lung {
-    background: #4fc3f7;
+    background: var(--color-periwinkle);
 }
 
 .product-page-dot_colorectal {
-    background: #11b78d;
+    background: var(--color-green);
 }
 
 .product-page-dot_ovarian {
-    background: #b39ddb;
+    background: var(--color-pink);
 }
 
 .product-page-dot_liver {
-    background: #ffccbc;
+    background: var(--color-peach);
 }
 
 .product-page-section2_feature_title {
@@ -1585,8 +1585,8 @@ textarea {
     align-items: center;
     padding: 15px 28px;
     border-radius: 100px;
-    border: 1.5px solid #3bc2d4;
-    color: #3bc2d4;
+    border: 1.5px solid var(--color-periwinkle);
+    color: var(--color-periwinkle);
     text-decoration: none;
     font-size: 13px;
     font-weight: 700;
@@ -1597,7 +1597,7 @@ textarea {
 }
 
 .product-page-section2_cta_link:hover {
-    background: #3bc2d4;
+    background: var(--color-periwinkle);
     color: #fff;
 }
 
@@ -1888,15 +1888,96 @@ textarea {
     }
 }
 
+.product-page-section2_panel:nth-child(1) {
+    --video-border: var(--color-green);
+}
 
+.product-page-section2_panel:nth-child(2) {
+    --video-border: var(--color-lavender);
+}
 
-.product-page-section2_right video {
-    border: 5px solid transparent; /* slightly thicker for gradient visibility */
+.product-page-section2_panel:nth-child(3) {
+    --video-border: var(--color-periwinkle);
+}
+
+.product-page-section2_panel:nth-child(4) {
+    --video-border: var(--color-dark-aqua);
+}
+
+/* .product-page-section2_panel video {
+    border: 3px solid transparent;
+    border-radius: 12px;
+    background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(
+            135deg,
+            var(--video-border),
+            #fff,
+            var(--video-border)
+        ) border-box;
+} */
+
+.product-page-section2_panel video {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.product-page-section2_media {
+    position: relative;
+    border-radius: 16px;
+    padding: 3px;
+    overflow: hidden;
+}
+
+.product-page-section2_media::before {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    background: conic-gradient(
+        from 0deg,
+        #f4fafc,
+        var(--video-border),
+        #d4dce8,
+        var(--video-border),
+        #e2e8f0
+    );
+    animation: rotateBorder 6s linear infinite;
+}
+
+.product-page-section2_media::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    background: white;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.product-page-section2_media video {
+    position: relative;
+    z-index: 2;
+    border-radius: 12px;
+}
+
+@keyframes rotateBorder {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* .product-page-section2_right video {
+    border: 5px solid transparent;
     border-radius: 12px;
     background: linear-gradient(#ffffff, #ffffff) padding-box,
                 linear-gradient(135deg, #e8b7e7, #f7f4f4, #b39ddb) border-box; 
     overflow: hidden;
-}
+} */
 
 .product-page-section2_right video.no-border{
     border: 0;
