@@ -1956,7 +1956,7 @@ textarea {
     z-index: 1;
 }
 
-.product-page-section2_media video {
+/* .product-page-section2_media video {
     position: relative;
     z-index: 2;
     border-radius: 12px;
@@ -1969,7 +1969,7 @@ textarea {
     to {
         transform: rotate(360deg);
     }
-}
+} */
 
 /* .product-page-section2_right video {
     border: 5px solid transparent;
