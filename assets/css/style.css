@@ -78,13 +78,28 @@ p {
 } */
 
 :root {
-  --primary-color: #aceef9;
-  --secondary-color: #0a0f1c;
-  --accent-color: #6c63ff;
-  --bg-color: #243a6e;
+  --primary-color: #B3F7FF;
+  --secondary-color: #0B1F3B;
+  --accent-color: #688EFB;
+  --bg-color: #0B1F3B;
   --text-white: #ffffff;
   --text-light: #d1d5db;
-  --text-dark: #111827;
+
+   --primary: #688EFB;
+  --secondary: #B89CE8;
+  --accent: #0DB68D;
+  --background-light: #B3F7FF;
+  --background-soft: #FED8DA;
+  --text-dark: #0B1F3B;
+
+   --color-aqua: #B3F7FF;
+   --color-dark-aqua:#4dc8d6;
+  --color-periwinkle: #688EFB;
+  --color-lavender: #B89CE8;
+  --color-pink: #F0C0FA;
+  --color-peach: #FED8DA;
+  --color-green: #0DB68D;
+  --color-navy: #0B1F3B;
 
   --overlay-color: rgba(0, 0, 0, 0.5);
 
@@ -168,7 +183,7 @@ p {
 ========================================== */
 
 .greenCard {
-  border: 1px solid #57c49a;
+  border: 1px solid var(--color-green);
   border-top-width: 6px;
 }
 
@@ -177,7 +192,7 @@ p {
 }
 
 .blueCard {
-  border: 1px solid #6686ff;
+  border: 1px solid var(--color-periwinkle);
   border-top-width: 6px;
 }
 
@@ -186,7 +201,7 @@ p {
 }
 
 .purpleCard {
-  border: 1px solid #a47bc8;
+  border: 1px solid var(--color-lavender);
   border-top-width: 6px;
 }
 
@@ -195,7 +210,7 @@ p {
 }
 
 .cyanCard {
-  border: 1px solid #56cfff;
+  border: 1px solid var(--color-dark-aqua);
   border-top-width: 6px;
 }
 
@@ -310,7 +325,7 @@ p {
   height: 8px;
   border-radius: 50%;
   box-shadow: 0 0 12px #4ed9c7;
-  background: #42ff9e;
+  background: var(--color-green);
 }
 
 @media screen and (min-width: 500px) and (max-width: 1200px) {
@@ -385,7 +400,7 @@ p {
 }
 
 .home-page-access-btn:hover {
-  background: var(--bg-color);
+  background: transparent;
   box-shadow:
     0 0 12px rgba(53, 214, 255, 0.25),
     inset 0 0 12px rgba(53, 214, 255, 0.08);

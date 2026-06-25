@@ -69,7 +69,7 @@
 
 .aboutHero h1 span {
     display: block;
-    color: #b3f7ff;
+    color: var(--color-aqua);
     font-weight: 400;
     font-family: "Tex gyre pagella", "serif" !important;
 
@@ -179,7 +179,7 @@
 
 .about_section2Content h2 span {
     display: block;
-    color: #5d74d4;
+    color: #688efb;
     font-family: "TeX Gyre Pagella", serif !important;
     font-weight: 500;
 }
@@ -279,8 +279,8 @@
 /* Grid */
 .aboutSection_team-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
     margin-top: 64px;
 }
 
@@ -477,60 +477,47 @@
 ========================================== */
 
 .aboutSection_team-tone--emerald {
-    --tone-primary: #10b981;
+    --tone-primary: #0db68d;
     --tone-secondary: #8dd7d157;
     --tone-chip-bg: #ecfdf5;
-    --tone-chip-text: #047857;
+    --tone-chip-text: #0db68d;
 }
 
 .aboutSection_team-tone--sky {
-    --tone-primary: #0ea5e9;
+    --tone-primary: #688efb;
     --tone-secondary: #4b7ade99;
     --tone-chip-bg: #f0f9ff;
-    --tone-chip-text: #0369a1;
+    --tone-chip-text: #688efb;
 }
 
 .aboutSection_team-tone--violet {
-    --tone-primary: #7c3aed89;
+    --tone-primary: #b89ce8;
     --tone-secondary: #bc65c897;
     --tone-chip-bg: #f5f3ff;
     --tone-chip-text: #6d28d9;
 }
 
 .aboutSection_team-tone--lavender {
-    --tone-primary: #a855f7;
+    --tone-primary: #f0c0fa;
     --tone-secondary: #655fdee3;
     --tone-chip-bg: #faf5ff;
     --tone-chip-text: #7e22ce;
 }
 
-.aboutSection_team-tone--indigo {
+/* .aboutSection_team-tone--indigo {
     --tone-primary: #4f46e5;
     --tone-secondary: #3760d0d4;
     --tone-chip-bg: #eef2ff;
     --tone-chip-text: #4338ca;
-}
+} */
 
-.aboutSection_team-tone--teal {
-    --tone-primary: #14b8a6;
+/* .aboutSection_team-tone--teal {
+    --tone-primary: #0db68d;
     --tone-secondary: #0891b2;
     --tone-chip-bg: #f0fdfa;
     --tone-chip-text: #0f766e;
-}
+} */
 
-.aboutSection_team-tone--rose {
-    --tone-primary: #f43f5e;
-    --tone-secondary: #db2777;
-    --tone-chip-bg: #fff1f2;
-    --tone-chip-text: #be123c;
-}
-
-.aboutSection_team-tone--amber {
-    --tone-primary: #f59e0b;
-    --tone-secondary: #ea580c;
-    --tone-chip-bg: #fffbeb;
-    --tone-chip-text: #b45309;
-}
 
 /* Shared Styling */
 
