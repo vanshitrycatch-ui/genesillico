@@ -115,20 +115,20 @@
 
 /* Dynamic Individual Colors for Discs and Text (Loop of 4 colors) */
 /* 1st Color: Pink */
-.sidebar-nav li:nth-child(4n+1) a.active { color: #e8b7e7; }
-.sidebar-nav li:nth-child(4n+1) a::before { background-color: #e8b7e7; }
+.sidebar-nav li:nth-child(4n+1) a.active { color: #b89ce8; }
+.sidebar-nav li:nth-child(4n+1) a::before { background-color: #b89ce8; }
 
 /* 2nd Color: Teal */
-.sidebar-nav li:nth-child(4n+2) a.active { color: #1abc9c; }
-.sidebar-nav li:nth-child(4n+2) a::before { background-color: #1abc9c; }
+.sidebar-nav li:nth-child(4n+2) a.active { color: #0DB68D; }
+.sidebar-nav li:nth-child(4n+2) a::before { background-color: #0DB68D; }
 
 /* 3rd Color: Purple */
-.sidebar-nav li:nth-child(4n+3) a.active { color: #b69fe0; }
-.sidebar-nav li:nth-child(4n+3) a::before { background-color: #b69fe0; }
+.sidebar-nav li:nth-child(4n+3) a.active { color: #b89ce8; }
+.sidebar-nav li:nth-child(4n+3) a::before { background-color: #b89ce8; }
 
 /* 4th Color: Peach */
-.sidebar-nav li:nth-child(4n) a.active { color: #f8c2b1; }
-.sidebar-nav li:nth-child(4n) a::before { background-color: #f8c2b1; }
+.sidebar-nav li:nth-child(4n) a.active { color: #fed8da; }
+.sidebar-nav li:nth-child(4n) a::before { background-color: #fed8da; }
 
 /* Content Area */
 .privacy-content {
@@ -158,20 +158,20 @@
 
 /* Dynamic Section Colors (Border and Heading) (Loop of 4 colors) */
 /* 1st Color: Pink */
-.privacy-section:nth-child(4n+1) { border-color: #e8b7e7; }
-.privacy-section:nth-child(4n+1) h2 { color: #e8b7e7; }
+.privacy-section:nth-child(4n+1) { border-color: #b89ce8; }
+.privacy-section:nth-child(4n+1) h2 { color: #b89ce8; }
 
 /* 2nd Color: Teal */
-.privacy-section:nth-child(4n+2) { border-color: #1abc9c; }
-.privacy-section:nth-child(4n+2) h2 { color: #1abc9c; }
+.privacy-section:nth-child(4n+2) { border-color: #0DB68D; }
+.privacy-section:nth-child(4n+2) h2 { color: #0DB68D; }
 
 /* 3rd Color: Purple */
-.privacy-section:nth-child(4n+3) { border-color: #b69fe0; }
-.privacy-section:nth-child(4n+3) h2 { color: #b69fe0; }
+.privacy-section:nth-child(4n+3) { border-color: #b89ce8; }
+.privacy-section:nth-child(4n+3) h2 { color: #b89ce8; }
 
 /* 4th Color: Peach */
-.privacy-section:nth-child(4n) { border-color: #f8c2b1; }
-.privacy-section:nth-child(4n) h2 { color: #f8c2b1; }
+.privacy-section:nth-child(4n) { border-color: #fed8da; }
+.privacy-section:nth-child(4n) h2 { color: #fed8da; }
 
 .privacy-section p {
   color: #4a5568;
