@@ -1130,11 +1130,11 @@
 }
 
 .platform-page-card-04 .platform-page-number {
-  color: #d8ffff;
+  color: var(--color-aqua);
 }
 
 .platform-page-card-03 .platform-page-number {
-  color: #55d0ff;
+  color: var(--color-dark-aqua);
 }
 
 .platform-page-card-02 .platform-page-number {
@@ -1230,7 +1230,7 @@
 }
 
 .platform-page-section5-heading span {
-  color: #5d74d4;
+  color: var(--color-periwinkle);
 }
 
 .platform-page-section5-list {
@@ -1255,19 +1255,19 @@
 }
 
 .platform-page-section5-number01 {
-  color: #c5b3f2;
+  color: var(--color-lavender);
 }
 
 .platform-page-section5-number02 {
-  color: #6f86ff;
+  color: var(--color-periwinkle);
 }
 
 .platform-page-section5-number03 {
-  color: #7be7f2;
+  color: var(--color-dark-aqua);
 }
 
 .platform-page-section5-number04 {
-  color: #59d7a7;
+  color: var(--color-green);
 }
 
 .platform-page-section5-content h3 {
@@ -1308,7 +1308,7 @@
 }
 
 .platform-page-section6-quote-mark {
-  color: #7d95ff;
+  color: var(--color-periwinkle);
   font-size: 1.1em;
 }
 
@@ -1316,7 +1316,7 @@
   margin-top: 28px;
   font-size: 22px;
   font-weight: 500;
-  color: #476ff3;
+  color: var(--color-periwinkle);
 }
 
 /* ======================= Section 6 end============= */

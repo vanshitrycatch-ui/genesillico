@@ -96,6 +96,7 @@ p {
    --color-dark-aqua:#4dc8d6;
   --color-periwinkle: #688EFB;
   --color-lavender: #B89CE8;
+  --color-dark-lavender: #9e74e7;
   --color-pink: #F0C0FA;
   --color-peach: #FED8DA;
   --color-green: #0DB68D;
@@ -112,7 +113,7 @@ p {
   text-transform: uppercase;
   font-weight: 600;
   /* color: #0DB68D; */
-  color: #53d0a5;
+  color: var(--color-green);
 }
 
 /* ==========================================
@@ -448,15 +449,15 @@ p {
 
 
 .green-heading {
-  color: #4bffbb !important;
+  color: var(--color-green) !important;
 }
 
 .blue1-heading{
-  color: #8ef2ff !important;
+  color: var(--color-dark-aqua) !important;
 }
 
 .blue2-heading{
-  color: #38b5ff !important;
+  color: var(--color-periwinkle) !important;
 }
 
 .purple-heading{
@@ -464,7 +465,7 @@ p {
 }
 
 .pink-heading{
-  color: #b780ff !important;
+  color: var(--color-lavender) !important;
 }
 
 
