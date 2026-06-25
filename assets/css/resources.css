@@ -7,10 +7,10 @@
     --navy-mid: #0b1f3b;
     --off-white: #f6f8fa;
     --pure-white: #ffffff;
-    --text-dark: #0e1e38;
+    --text-dark: #0B1F3B;
     --text-muted: #5a6a82;
     --accent-teal: rgb(184, 248, 255);
-    --accent-blue: #1a6fff;
+    --accent-blue: #688EFB;
     --card-border: rgba(14, 30, 56, 0.08);
     --font-heading:"TeX Gyre Pagella", serif;;
     --font-body: "Manrope", sans-serif;
@@ -40,7 +40,7 @@
 }
 
 .resource-serif-blue {
-    color: #688efb;
+    color: var(--color-periwinkle);
 }
 
 /* --- Hero Section --- */
@@ -113,7 +113,7 @@
 }
 
 .resource-hero-section h1 .resource-italic-serif {
-    color: rgb(184, 248, 255);
+    color: var(--color-aqua);
 }
 
 .resource-hero-subtitle {
@@ -146,7 +146,7 @@
 }
 
 .resource-section-badge {
-    color: #0DB68D;
+    color: var(--color-green);
     font-family: var(--font-body);
     font-size: 0.75rem;
     font-weight: 700;
@@ -311,12 +311,11 @@
 /* ── Hover: lift + coloured glow shadow ── */
 .resource-feature-gradient-card:hover {
     transform: translateY(-6px);
-    border-color: var(--pub-border-hover, rgba(14, 30, 56, 0.14));
+    /* border-color: var(--pub-border-hover, rgba(14, 30, 56, 0.14));
     box-shadow:
         0 0 0 1px var(--pub-border-hover, rgba(14, 30, 56, 0.08)),
         0 4px 0 0 var(--pub-accent, #1a6fff),
-        /* coloured bottom line */
-        0 20px 40px var(--pub-shadow, rgba(7, 29, 70, 0.08));
+        0 20px 40px var(--pub-shadow, rgba(7, 29, 70, 0.08)); */
 }
 
 /* ── Inner layout ── */
@@ -343,7 +342,7 @@
 
 .resource-feature-gradient-card h3 {
     font-family: var(--font-heading);
-    font-size: 25px;
+    font-size: 24px;
     font-weight: 400;
     line-height: 1.38;
     margin-bottom: 1rem;
@@ -385,13 +384,21 @@
     --pub-accent: #1a6fff;
     --pub-shadow: rgba(26, 111, 255, 0.10);
     --pub-border-hover: rgba(26, 111, 255, 0.22);
+
 }
 
 .resource-theme-blue-profile .resource-feature-icon,
 .resource-theme-blue-profile h3 {
-    color: #1a6fff;
+    color: var(--color-periwinkle);
 }
-
+.resource-feature-gradient-card{
+     border-color: var(--pub-border-hover, rgba(14, 30, 56, 0.14));
+    box-shadow:
+        0 0 0 1px var(--pub-border-hover, rgba(14, 30, 56, 0.08)),
+        0 4px 0 0 var(--pub-accent, #1a6fff),
+        /* coloured bottom line */
+        0 20px 40px var(--pub-shadow, rgba(7, 29, 70, 0.08));
+}
 .resource-theme-blue-profile::before {
     background: linear-gradient(90deg, #1a6fff, #64a8ff);
 }
@@ -474,6 +481,32 @@
     color: #047857;
 }
 
+
+/* Card 5 — black (Frontiers) */
+.resource-theme-black-profile {
+    --pub-accent: #0B1F3B;
+    --pub-shadow: rgba(5, 150, 105, 0.10);
+    --pub-border-hover: #0b1f3b86;
+}
+
+.resource-theme-black-profile .resource-feature-icon,
+.resource-theme-black-profile h3 {
+    color: #0B1F3B;
+}
+
+.resource-theme-black-profile::before {
+    background: linear-gradient(90deg, #0b1f3b83, #0B1F3B);
+}
+
+.resource-theme-black-profile .resource-pill-tag {
+    background-color: #0b1f3b22;
+    color: #0B1F3B;
+}
+
+.resource-theme-black-profile .resource-pill-tag.resource-full-tint {
+    background-color: #d1fae5;
+    color: #0B1F3B;
+}
 
 /* ==========================================================================
    TIMELINE — NEWS SECTION

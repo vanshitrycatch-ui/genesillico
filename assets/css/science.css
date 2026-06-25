@@ -1,25 +1,3 @@
-/* :root {
-     --bg-dark: #070c14;
-     --bg-accent: #14243b;
-     --text-primary: #ffffff;
-     --text-secondary: #94a3b8;
-     --text-muted: rgba(255, 255, 255, 0.6);
-
-     --accent-blue: #38bdf8;
-     --accent-blue-glow: rgba(56, 189, 248, 0.3);
-     --accent-green: #10b981;
-     --accent-green-bright: #00ff9d;
-     --accent-purple: #c084fc;
-
-     --glass-bg: rgba(255, 255, 255, 0.03);
-     --glass-border: rgba(255, 255, 255, 0.1);
-
-     --font-heading: 'Playfair Display', serif;
-     --font-body: 'Inter', sans-serif;
-
-     --container-padding: 5%;
-     --header-height: 80px;
- } */
 
 * {
   margin: 0;
@@ -27,11 +5,6 @@
   box-sizing: border-box;
   -webkit-font-smoothing: antialiased;
 }
-
-/* CLEAN BODY GLOBAL SHELL 
-           No background, color, height, or alignment rules applied here.
-           Safe for merging.
-        */
 body {
   overflow-x: hidden;
 }
@@ -441,7 +414,6 @@ body {
   font-family: "TeX Gyre Pagella", serif;
   /* font-size: ; */
   color: #0b2345;
-  /* Deep dark blue */
   line-height: 1.2;
   font-weight: 400;
   text-align: center;
@@ -449,8 +421,7 @@ body {
 
 .science-page-video-subtitle {
   display: block;
-  color: #3b82f6;
-  /* Vibrant sky blue */
+  color: var(--color-periwinkle);
   margin-top: 5px;
 }
 
@@ -1241,14 +1212,13 @@ body {
   font-style: normal;
   /* font-weight: 700; */
   letter-spacing: -1.2px;
-  color: rgb(186, 244, 255);
+  color: var(--primary-color);
 }
 
 .science-page-section-2-subtitle {
-  /* font-size: clamp(0.85rem, 1.6vh, 0.95rem); */
   font-size: 15px;
   line-height: 1.6;
-  color: rgb(186, 244, 255);
+  color: var(--color-aqua);
   /* max-width: 620px; */
 }
 
@@ -1771,10 +1741,7 @@ body {
 
 .science-page-section-3-title span {
   display: block;
-
-  background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-periwinkle);
   letter-spacing: -1px;
 }
 
@@ -2887,7 +2854,7 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #38bdf8;
+  color: var(--color-aqua);
   /* Vibrant light blue accent text line highlight */
   line-height: 1.4;
 }
@@ -3079,7 +3046,7 @@ body {
 
 .science-page-sec-6-header h2 span {
   display: block;
-  color: #4f8bf5;
+  color: var(--color-periwinkle);
   font-weight: 400;
 }
 
@@ -3205,15 +3172,15 @@ body {
 }
 
 .science-page-sec-6-item-blue .science-page-sec-6-big-num {
-  color: #60a5fa;
+  color: var(--color-periwinkle);
 }
 
 .science-page-sec-6-item-green .science-page-sec-6-big-num {
-  color: #34d399;
+  color: var(--color-green);
 }
 
 .science-page-sec-6-item-purple .science-page-sec-6-big-num {
-  color: #a78bfa;
+  color: var(--color-dark-lavender);
 }
 
 .science-page-sec-6-metric-lbl {
@@ -3261,15 +3228,15 @@ body {
 }
 
 .science-page-sec-6-item-blue .science-page-sec-6-case-tag {
-  color: #60a5fa;
+  color: var(--color-periwinkle);
 }
 
 .science-page-sec-6-item-green .science-page-sec-6-case-tag {
-  color: #34d399;
+  color: var(--color-green);
 }
 
 .science-page-sec-6-item-purple .science-page-sec-6-case-tag {
-  color: #a78bfa;
+  color: var(--color-dark-lavender);
 }
 
 .science-page-sec-6-patient-specs {
@@ -3560,7 +3527,7 @@ body {
 
 .science-page-sec-7-text-node h2 span {
   display: block;
-  color: #60a5fa;
+  color: var(--color-aqua);
   font-weight: 400;
 }
 
@@ -3648,7 +3615,7 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #60a5fa;
+  color: var(--color-aqua);
 }
 
 .science-page-sec-7-matrix-title {
@@ -3708,7 +3675,7 @@ body {
   position: absolute;
   top: -14px;
   left: 2rem;
-  background: #38bdf8;
+  background: var(--color-aqua);
   color: #060a12;
   font-size: 0.7rem;
   font-weight: 800;
@@ -3720,12 +3687,12 @@ body {
 }
 
 .science-page-sec-7-matrix-card-hero .science-page-sec-7-matrix-version {
-  color: #38bdf8;
+  color: var(--color-aqua);
   font-weight: 400;
 }
 
 .science-page-sec-7-matrix-card-hero .science-page-sec-7-matrix-tag {
-  color: #38bdf8;
+  color: var(--color-aqua);
 }
 
 .science-page-sec-7-matrix-card-hero .science-page-sec-7-bullets li {
@@ -3733,7 +3700,7 @@ body {
 }
 
 .science-page-sec-7-matrix-card-hero .science-page-sec-7-bullets li::before {
-  color: #38bdf8;
+  color: var(--color-aqua);
 }
 
 /* ==========================================================================

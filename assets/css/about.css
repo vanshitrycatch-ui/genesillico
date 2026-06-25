@@ -179,7 +179,7 @@
 
 .about_section2Content h2 span {
     display: block;
-    color: #688efb;
+    color: var(--color-periwinkle);
     font-family: "TeX Gyre Pagella", serif !important;
     font-weight: 500;
 }
@@ -261,7 +261,7 @@
 
 .aboutSection_team-title span {
     display: block;
-    color: #5d74d4;
+    color: var(--color-periwinkle);
     font-family: "TeX Gyre Pagella", serif !important;
 }
 
@@ -647,7 +647,7 @@
 
 .about_section4_title_italic {
    display: block;
-    color: #5d74d4;
+    color: var(--color-periwinkle);
     font-weight: 500;
 }
 
@@ -779,7 +779,7 @@
 ====================== */
 
 .color_blue {
-    --advisor-color: #5C82FF;
+    --advisor-color: #688EFB;
 }
 
 .color_green {
@@ -787,11 +787,13 @@
 }
 
 .color_purple {
-    --advisor-color: #9b66ef;
+    --advisor-color: #9e74e7;
 }
-
+.color_aqua{
+    --advisor-color:#4dc8d6;
+}
 .color_black {
-    --advisor-color: #091C43;
+    --advisor-color: #0B1F3B;
 }
 
 /* ======================
@@ -838,7 +840,7 @@
 
     font-size: 16px;
 
-    color: #091C43;
+    color: var(--text-dark);
 
     margin-bottom: 6px;
 
