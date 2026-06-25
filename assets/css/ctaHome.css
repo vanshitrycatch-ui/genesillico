@@ -31,6 +31,7 @@ h2.home-page-cta-title {
 }
 
 h2.home-page-cta-title span {
+    color: var(--color-aqua);
     font-family: 'Tex gyre pagella', 'serif' !important;
 }
 
@@ -77,8 +78,8 @@ a.home-page-cta_btn_secondary {
     align-items: center;
     text-decoration: none;
     border-radius: 100px;
-    border: 2px solid #93ced8;
-    color: #b8f8ff;
+    border: 2px solid var(--color-aqua);
+    color: var(--color-aqua);
     font-size: 15px;
     font-weight: 700;
     transition: .3s;

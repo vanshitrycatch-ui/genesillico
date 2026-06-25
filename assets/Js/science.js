@@ -1,624 +1,116 @@
-// // section 1 js
-// const canvas = document.getElementById('science-page-section-1-network-canvas');
-// const ctx = canvas.getContext('2d');
-
-// let width, height, centerX, centerY;
-// let dpr = window.devicePixelRatio || 2;
-// let maxDistance = 240;
-
-// function resize() {
-//     width = canvas.offsetWidth;
-//     height = canvas.offsetHeight;
-
-//     canvas.width = width * dpr;
-//     canvas.height = height * dpr;
-//     ctx.scale(dpr, dpr);
-
-//     const hubRect = document.querySelector('.science-page-section-1-hub-center').getBoundingClientRect();
-//     const canvasRect = canvas.getBoundingClientRect();
-
-//     centerX = (hubRect.left - canvasRect.left) + hubRect.width / 2;
-//     centerY = (hubRect.top - canvasRect.top) + hubRect.height / 2;
-
-//     maxDistance = Math.min(180, Math.min(width, height) * 0.38);
-// }
-
-// window.addEventListener('resize', resize);
-
-// const NODE_LABELS = [
-//     { label: "NGS", color: "#a855f7" },
-//     { label: "Guidelines", color: "#10b981" },
-//     { label: "EHR", color: "#22d3ee" },
-//     { label: "EHR", color: "#10b981" },
-//     { label: "WSI", color: "#22d3ee" },
-//     { label: "IoT Vitals", color: "#a855f7" },
-//     { label: "Pathology", color: "#10b981" },
-//     { label: "ctDNA", color: "#a855f7" },
-//     { label: "Literature", color: "#22d3ee" },
-//     { label: "Clinical Notes", color: "#10b981" },
-//     { label: "DICOM Imaging", color: "#a855f7" },
-//     { label: "Labs", color: "#22d3ee" }
-// ];
-
-// // class HexNode {
-// //     constructor(data) {
-// //         this.label = data.label;
-// //         this.color = data.color;
-// //         this.angle = data.angle;
-// //         this.distanceOffset = 0;
-// //         this.pulse = Math.random() * Math.PI * 2;
-// //         this.pulseSpeed = 0.015 + Math.random() * 0.015;
-// //     }
-
-// //     update() {
-// //         this.pulse += this.pulseSpeed;
-// //         const dynamicDistance = maxDistance + this.distanceOffset + Math.sin(this.pulse) * 6;
-// //         this.x = centerX + Math.cos(this.angle) * dynamicDistance;
-// //         this.y = centerY + Math.sin(this.angle) * dynamicDistance;
-// //     }
-
-// //     draw() {
-// //         const size = window.innerWidth <= 500 ? 22 : 28;
-
-// //         ctx.beginPath();
-// //         ctx.moveTo(centerX, centerY);
-// //         ctx.lineTo(this.x, this.y);
-// //         ctx.strokeStyle = `${this.color}22`;
-// //         ctx.setLineDash([2, 4]);
-// //         ctx.stroke();
-// //         ctx.setLineDash([]);
-
-// //         ctx.beginPath();
-// //         for (let i = 0; i < 6; i++) {
-// //             const a = (Math.PI / 3) * i;
-// //             const hx = this.x + Math.cos(a) * size;
-// //             const hy = this.y + Math.sin(a) * size;
-// //             if (i === 0) ctx.moveTo(hx, hy);
-// //             else ctx.lineTo(hx, hy);
-// //         }
-// //         ctx.closePath();
-
-// //         ctx.fillStyle = `${this.color}1e`;
-// //         ctx.fill();
-// //         ctx.strokeStyle = `${this.color}aa`;
-// //         ctx.lineWidth = 1.5;
-// //         ctx.stroke();
-
-// //         ctx.fillStyle = "#ffffff";
-// //         ctx.font = window.innerWidth <= 500 ? "600 8px 'Inter', sans-serif" : "600 9px 'Inter', sans-serif";
-// //         ctx.textAlign = "center";
-// //         ctx.textBaseline = "middle";
-
-// //         if (this.label.includes(" ")) {
-// //             const words = this.label.split(" ");
-// //             ctx.fillText(words[0], this.x, this.y - 5);
-// //             ctx.fillText(words[1], this.x, this.y + 5);
-// //         } else {
-// //             ctx.fillText(this.label, this.x, this.y);
-// //         }
-// //     }
-// // }
-
-
-
-
-// // --- 1. Keep hexagons Static (Remove distance pulsation oscillation) ---
-// class HexNode {
-//     constructor(data) {
-//         this.label = data.label;
-//         this.color = data.color;
-//         this.angle = data.angle;
-//         this.distanceOffset = 0;
-//         this.pulse = Math.random() * Math.PI * 2;
-//         this.pulseSpeed = 0.015 + Math.random() * 0.015;
-//     }
-
-//     update() {
-//         this.pulse += this.pulseSpeed;
-//         // Removed "+ Math.sin(this.pulse) * 6" to make positions completely static
-//         const dynamicDistance = maxDistance + this.distanceOffset; 
-//         this.x = centerX + Math.cos(this.angle) * dynamicDistance;
-//         this.y = centerY + Math.sin(this.angle) * dynamicDistance;
-//     }
-
-//     draw() {
-//         const size = window.innerWidth <= 500 ? 22 : 28;
-
-//         ctx.beginPath();
-//         ctx.moveTo(centerX, centerY);
-//         ctx.lineTo(this.x, this.y);
-//         ctx.strokeStyle = `${this.color}22`;
-//         ctx.setLineDash([2, 4]);
-//         ctx.stroke();
-//         ctx.setLineDash([]);
-
-//         ctx.beginPath();
-//         for (let i = 0; i < 6; i++) {
-//             const a = (Math.PI / 3) * i;
-//             const hx = this.x + Math.cos(a) * size;
-//             const hy = this.y + Math.sin(a) * size;
-//             if (i === 0) ctx.moveTo(hx, hy);
-//             else ctx.lineTo(hx, hy);
-//         }
-//         ctx.closePath();
-
-//         ctx.fillStyle = `${this.color}1e`;
-//         ctx.fill();
-//         ctx.strokeStyle = `${this.color}aa`;
-//         ctx.lineWidth = 1.5;
-//         ctx.stroke();
-
-//         ctx.fillStyle = "#ffffff";
-//         ctx.font = window.innerWidth <= 500 ? "600 8px 'Inter', sans-serif" : "600 9px 'Inter', sans-serif";
-//         ctx.textAlign = "center";
-//         ctx.textBaseline = "middle";
-
-//         if (this.label.includes(" ")) {
-//             const words = this.label.split(" ");
-//             ctx.fillText(words[0], this.x, this.y - 5);
-//             ctx.fillText(words[1], this.x, this.y + 5);
-//         } else {
-//             ctx.fillText(this.label, this.x, this.y);
-//         }
-//     }
-
-// }
-
-// // --- 2. Fully connect the dotted line from center-to-center behind components ---
-// function animate() {
-//     ctx.clearRect(0, 0, width, height);
-
-//     rotation += 0.003;
-//     // (Keep the central ring pulsing animation block here)
-//     for (let i = 0; i < 3; i++) {
-//         const r = 60 + ((rotation * 50 + i * 20) % 60);
-//         const alpha = 1 - (r - 60) / 60;
-//         ctx.beginPath();
-//         ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
-//         ctx.strokeStyle = `rgba(56, 189, 248, ${alpha * 0.15})`;
-//         ctx.stroke();
-//     }
-
-//     // UPDATED: Fully connect the line directly between gSage and Digital Twin centers
-//     // UPDATED: Fully connect the line directly between gSage and Digital Twin centers
-//     // UPDATED: Perfectly connect the line directly between gSage and Digital Twin centers
-//     // UPDATED: Dynamic dual-bounding box calculation for a flawless link
-//     const gSageHub = document.querySelector('.science-page-section-1-hub-center');
-//     const twinContainer = document.querySelector('.science-page-section-1-digital-twin-container');
-    
-//     if (gSageHub && twinContainer && window.innerWidth > 800) {
-//         const gSageRect = gSageHub.getBoundingClientRect();
-//         const twinRect = twinContainer.getBoundingClientRect();
-//         const canvasRect = canvas.getBoundingClientRect();
-        
-//         // 1. Calculate the exact visual center of gSage AI element relative to canvas layout
-//         const startX = (gSageRect.left - canvasRect.left) + gSageRect.width / 2;
-//         const startY = (gSageRect.top - canvasRect.top) + gSageRect.height / 2;
-
-//         // 2. Calculate the exact visual center of Digital Twin relative to canvas layout
-//         const endX = (twinRect.left - canvasRect.left) + twinRect.width / 2;
-//         const endY = (twinRect.top - canvasRect.top) + twinRect.height / 2;
-
-//         // 3. Render the perfectly bridged connector path
-//         ctx.beginPath();
-//         ctx.setLineDash([8, 8]); // Cleaner dash cadence for thick pipelines
-        
-//         ctx.moveTo(startX, startY); // Locked to gSage core center
-//         ctx.lineTo(endX, endY);     // Locked to Skeleton core center
-        
-//         ctx.strokeStyle = "rgba(56, 189, 248, 0.85)"; 
-//         ctx.lineWidth = 4.0;       // Strong, clear thickness
-//         ctx.lineCap = "round";     // Sleek pill-shaped dashes instead of blocky edges
-        
-//         ctx.stroke();
-        
-//         // Reset canvas context states to defaults
-//         ctx.lineWidth = 1; 
-//         ctx.lineCap = "butt";
-//         ctx.setLineDash([]);
-//     }
-
-//     const rotatingSvg = document.querySelector('.science-page-section-1-rotating-text-ring');
-//     if (rotatingSvg) {
-//         rotatingSvg.style.transform = `rotate(${rotation * 15}deg)`;
-//     }
-
-//     if (twinCanvas) {
-//         const size = twinCanvas.offsetWidth;
-//         twinCtx.clearRect(0, 0, size, size);
-//         twinDots.forEach(dot => dot.draw(twinCtx));
-//     }
-
-//     requestAnimationFrame(animate);
-// }
-// const twinCanvas = document.getElementById('science-page-section-1-twin-particle-canvas');
-// const twinCtx = twinCanvas.getContext('2d');
-// let twinDpr = window.devicePixelRatio || 2;
-
-// function resizeTwinCanvas() {
-//     if (!twinCanvas) return;
-//     const size = twinCanvas.offsetWidth;
-//     twinCanvas.width = size * twinDpr;
-//     twinCanvas.height = size * twinDpr;
-//     twinCtx.scale(twinDpr, twinDpr);
-// }
-// window.addEventListener('resize', resizeTwinCanvas);
-
-// const DOT_DATA = [
-//     { x: 82, y: 105, baseRadius: 4 },
-//     { x: 162, y: 88, baseRadius: 3 },
-//     { x: 118, y: 204, baseRadius: 4.5 },
-//     { x: 185, y: 175, baseRadius: 5 },
-//     { x: 140, y: 190, baseRadius: 3.5 },
-//     { x: 142, y: 145, baseRadius: 4 }
-// ];
-
-// class GlowingDot {
-//     constructor(config) {
-//         this.x = config.x;
-//         this.y = config.y;
-//         this.baseRadius = config.baseRadius;
-//         this.pulseSeed = Math.random() * Math.PI * 2;
-//         this.pulseSpeed = 0.03 + Math.random() * 0.02;
-//     }
-
-//     draw(ctx) {
-//         this.pulseSeed += this.pulseSpeed;
-//         const currentRadius = this.baseRadius + Math.sin(this.pulseSeed) * 1.2;
-//         const alpha = 0.6 + Math.sin(this.pulseSeed) * 0.3;
-
-//         ctx.save();
-//         const gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, currentRadius * 3);
-//         gradient.addColorStop(0, `rgba(244, 114, 182, ${alpha})`);
-//         gradient.addColorStop(0.4, `rgba(244, 114, 182, ${alpha * 0.3})`);
-//         gradient.addColorStop(1, 'rgba(244, 114, 182, 0)');
-
-//         ctx.fillStyle = gradient;
-//         ctx.beginPath();
-//         ctx.arc(this.x, this.y, currentRadius * 3, 0, Math.PI * 2);
-//         ctx.fill();
-
-//         ctx.fillStyle = '#ffffff';
-//         ctx.beginPath();
-//         ctx.arc(this.x, this.y, currentRadius * 0.6, 0, Math.PI * 2);
-//         ctx.fill();
-//         ctx.restore();
-//     }
-// }
-
-// resize();
-// resizeTwinCanvas();
-
-// const totalNodes = NODE_LABELS.length;
-// const nodes = NODE_LABELS.map((data, index) => {
-//     const evenlyDistributedAngle = (Math.PI * 2 / totalNodes) * index;
-//     return new HexNode({
-//         label: data.label,
-//         color: data.color,
-//         angle: evenlyDistributedAngle
-//     });
-// });
-
-// const twinDots = DOT_DATA.map(config => new GlowingDot(config));
-
-// let rotation = 0;
-// function animate() {
-//     ctx.clearRect(0, 0, width, height);
-
-//     rotation += 0.003;
-//     for (let i = 0; i < 3; i++) {
-//         const r = 60 + ((rotation * 50 + i * 20) % 60);
-//         const alpha = 1 - (r - 60) / 60;
-//         ctx.beginPath();
-//         ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
-//         ctx.strokeStyle = `rgba(56, 189, 248, ${alpha * 0.15})`;
-//         ctx.stroke();
-//     }
-
-//     const twinContainer = document.querySelector('.science-page-section-1-digital-twin-container');
-//     if (twinContainer && window.innerWidth > 800) {
-//         const twinRect = twinContainer.getBoundingClientRect();
-//         const canvasRect = canvas.getBoundingClientRect();
-//         const twinX = (twinRect.left - canvasRect.left) + twinRect.width / 2;
-//         const twinY = (twinRect.top - canvasRect.top) + twinRect.height / 2;
-
-//         ctx.beginPath();
-//         ctx.setLineDash([4, 4]);
-//         ctx.moveTo(centerX + 60, centerY);
-//         ctx.lineTo(twinX - 160, twinY);
-//         ctx.strokeStyle = "rgba(56, 189, 248, 0.25)";
-//         ctx.stroke();
-//         ctx.setLineDash([]);
-//     }
-
-//     nodes.forEach(node => {
-//         node.update();
-//         node.draw();
-//     });
-
-//     const rotatingSvg = document.querySelector('.science-page-section-1-rotating-text-ring');
-//     if (rotatingSvg) {
-//         rotatingSvg.style.transform = `rotate(${rotation * 15}deg)`;
-//     }
-
-//     if (twinCanvas) {
-//         const size = twinCanvas.offsetWidth;
-//         twinCtx.clearRect(0, 0, size, size);
-//         twinDots.forEach(dot => dot.draw(twinCtx));
-//     }
-
-//     requestAnimationFrame(animate);
-// }
-
-// animate();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// section 1 js
-const canvas = document.getElementById('science-page-section-1-network-canvas');
-const ctx = canvas.getContext('2d');
-
-let width, height, centerX, centerY;
-let dpr = window.devicePixelRatio || 2;
-let maxDistance = 240;
-
-function resize() {
-    width = canvas.offsetWidth;
-    height = canvas.offsetHeight;
-
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-    ctx.scale(dpr, dpr);
-
-    const hubRect = document.querySelector('.science-page-section-1-hub-center').getBoundingClientRect();
-    const canvasRect = canvas.getBoundingClientRect();
-
-    centerX = (hubRect.left - canvasRect.left) + hubRect.width / 2;
-    centerY = (hubRect.top - canvasRect.top) + hubRect.height / 2;
-
-    maxDistance = Math.min(180, Math.min(width, height) * 0.38);
-}
-
-window.addEventListener('resize', resize);
-
-const NODE_LABELS = [
-    { label: "NGS", color: "#a855f7" },
-    { label: "Guidelines", color: "#10b981" },
-    { label: "EHR", color: "#22d3ee" },
-    { label: "EHR", color: "#10b981" },
-    { label: "WSI", color: "#22d3ee" },
-    { label: "IoT Vitals", color: "#a855f7" },
-    { label: "Pathology", color: "#10b981" },
-    { label: "ctDNA", color: "#a855f7" },
-    { label: "Literature", color: "#22d3ee" },
-    { label: "Clinical Notes", color: "#10b981" },
-    { label: "DICOM Imaging", color: "#a855f7" },
-    { label: "Labs", color: "#22d3ee" }
-];
-
-// --- 1. Keep hexagons Static (Remove distance pulsation oscillation) ---
-class HexNode {
-    constructor(data) {
-        this.label = data.label;
-        this.color = data.color;
-        this.angle = data.angle;
-        this.distanceOffset = 0;
-        this.pulse = Math.random() * Math.PI * 2;
-        this.pulseSpeed = 0.015 + Math.random() * 0.015;
+// section 1
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const visualContainer = document.querySelector('.science-page-section-1-hero-visual');
+    const hubContainer = document.querySelector('.science-page-section-1-hub-container');
+    const twinContainer = document.querySelector('.science-page-section-1-digital-twin-container');
+    const nodes = document.querySelectorAll('.node');
+    const canvas = document.getElementById('science-page-section-1-network-canvas');
+    const ctx = canvas.getContext('2d');
+
+    function getDynamicRadius() {
+        if (window.innerWidth <= 500) return 115;  // Increased from 90 to spread out nodes
+        if (window.innerWidth <= 1024) return 160; // Increased from 130
+        return 160;                                // Desktop
     }
 
-    update() {
-        this.pulse += this.pulseSpeed;
-        const dynamicDistance = maxDistance + this.distanceOffset; 
-        this.x = centerX + Math.cos(this.angle) * dynamicDistance;
-        this.y = centerY + Math.sin(this.angle) * dynamicDistance;
+    function positionNodes() {
+        const centerX = hubContainer.offsetWidth / 2;
+        const centerY = hubContainer.offsetHeight / 2;
+        const currentRadius = getDynamicRadius();
+
+        nodes.forEach(node => {
+            const angleDeg = parseFloat(node.getAttribute('data-angle'));
+            const angleRad = (angleDeg * Math.PI) / 180;
+
+            const x = centerX + currentRadius * Math.cos(angleRad) - (node.offsetWidth / 2);
+            const y = centerY + currentRadius * Math.sin(angleRad) - (node.offsetHeight / 2);
+
+            node.style.left = `${x}px`;
+            node.style.top = `${y}px`;
+        });
     }
 
-    draw() {
-        const size = window.innerWidth <= 500 ? 22 : 28;
+    function drawNetworkConnections() {
+        canvas.width = visualContainer.offsetWidth;
+        canvas.height = visualContainer.offsetHeight;
 
-        ctx.beginPath();
-        ctx.moveTo(centerX, centerY);
-        ctx.lineTo(this.x, this.y);
-        ctx.strokeStyle = `${this.color}22`;
-        ctx.setLineDash([2, 4]);
-        ctx.stroke();
-        ctx.setLineDash([]);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        ctx.beginPath();
-        for (let i = 0; i < 6; i++) {
-            const a = (Math.PI / 3) * i;
-            const hx = this.x + Math.cos(a) * size;
-            const hy = this.y + Math.sin(a) * size;
-            if (i === 0) ctx.moveTo(hx, hy);
-            else ctx.lineTo(hx, hy);
-        }
-        ctx.closePath();
+        const parentRect = visualContainer.getBoundingClientRect();
+        const hubRect = hubContainer.getBoundingClientRect();
+        const twinRect = twinContainer.getBoundingClientRect();
 
-        ctx.fillStyle = `${this.color}1e`;
-        ctx.fill();
-        ctx.strokeStyle = `${this.color}aa`;
-        ctx.lineWidth = 1.5;
-        ctx.stroke();
+        const hubCenterX = (hubRect.left + hubRect.width / 2) - parentRect.left;
+        const hubCenterY = (hubRect.top + hubRect.height / 2) - parentRect.top;
 
-        ctx.fillStyle = "#ffffff";
-        ctx.font = window.innerWidth <= 500 ? "600 8px 'Inter', sans-serif" : "600 9px 'Inter', sans-serif";
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
+        const twinCenterX = (twinRect.left + twinRect.width / 2) - parentRect.left;
+        const twinCenterY = (twinRect.top + twinRect.height / 2) - parentRect.top;
 
-        if (this.label.includes(" ")) {
-            const words = this.label.split(" ");
-            ctx.fillText(words[0], this.x, this.y - 5);
-            ctx.fillText(words[1], this.x, this.y + 5);
-        } else {
-            ctx.fillText(this.label, this.x, this.y);
-        }
-    }
-}
+        const currentRadius = getDynamicRadius();
+        const innerHubRadius = window.innerWidth <= 500 ? 55 : 65;
 
-const twinCanvas = document.getElementById('science-page-section-1-twin-particle-canvas');
-const twinCtx = twinCanvas.getContext('2d');
-let twinDpr = window.devicePixelRatio || 2;
+        // 1. Draw left-side radiating rays
+        nodes.forEach(node => {
+            const angleDeg = parseFloat(node.getAttribute('data-angle'));
+            const angleRad = (angleDeg * Math.PI) / 180;
+            const nodeColor = node.style.getPropertyValue('--color') || '#6ed3eb';
 
-function resizeTwinCanvas() {
-    if (!twinCanvas) return;
-    const size = twinCanvas.offsetWidth;
-    twinCanvas.width = size * twinDpr;
-    twinCanvas.height = size * twinDpr;
-    twinCtx.scale(twinDpr, twinDpr);
-}
-window.addEventListener('resize', resizeTwinCanvas);
+            const dirX = Math.cos(angleRad);
+            const dirY = Math.sin(angleRad);
 
-const DOT_DATA = [
-    { x: 82, y: 105, baseRadius: 4 },
-    { x: 162, y: 88, baseRadius: 3 },
-    { x: 118, y: 204, baseRadius: 4.5 },
-    { x: 185, y: 175, baseRadius: 5 },
-    { x: 140, y: 190, baseRadius: 3.5 },
-    { x: 142, y: 145, baseRadius: 4 }
-];
+            const offsets = [-3, 0, 3];
+            offsets.forEach(offset => {
+                ctx.beginPath();
+                ctx.moveTo(hubCenterX + innerHubRadius * dirX - (dirY * offset), hubCenterY + innerHubRadius * dirY + (dirX * offset));
+                ctx.lineTo(hubCenterX + currentRadius * dirX - (dirY * offset), hubCenterY + currentRadius * dirY + (dirX * offset));
+                ctx.strokeStyle = nodeColor;
+                ctx.globalAlpha = offset === 0 ? 0.35 : 0.12;
+                ctx.lineWidth = 1;
+                ctx.stroke();
+            });
+        });
+        ctx.globalAlpha = 1.0;
 
-class GlowingDot {
-    constructor(config) {
-        this.x = config.x;
-        this.y = config.y;
-        this.baseRadius = config.baseRadius;
-        this.pulseSeed = Math.random() * Math.PI * 2;
-        this.pulseSpeed = 0.03 + Math.random() * 0.02;
-    }
-
-    draw(ctx) {
-        this.pulseSeed += this.pulseSpeed;
-        const currentRadius = this.baseRadius + Math.sin(this.pulseSeed) * 1.2;
-        const alpha = 0.6 + Math.sin(this.pulseSeed) * 0.3;
+        // 2. THE BRIDGE CONNECTION: Direct line passing context layer vectors behind twin axis orientation
+        const isVerticalLayout = window.innerWidth <= 800;
+        const startX = isVerticalLayout ? hubCenterX : hubCenterX + innerHubRadius;
+        const startY = isVerticalLayout ? hubCenterY + innerHubRadius : hubCenterY;
+        const endX = twinCenterX;
+        const endY = twinCenterY;
 
         ctx.save();
-        const gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, currentRadius * 3);
-        gradient.addColorStop(0, `rgba(244, 114, 182, ${alpha})`);
-        gradient.addColorStop(0.4, `rgba(244, 114, 182, ${alpha * 0.3})`);
-        gradient.addColorStop(1, 'rgba(244, 114, 182, 0)');
+        ctx.shadowBlur = 15;
+        ctx.shadowColor = 'rgba(110, 211, 235, 0.6)';
 
-        ctx.fillStyle = gradient;
         ctx.beginPath();
-        ctx.arc(this.x, this.y, currentRadius * 3, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.moveTo(startX, startY);
+        ctx.lineTo(endX, endY);
 
-        ctx.fillStyle = '#ffffff';
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, currentRadius * 0.6, 0, Math.PI * 2);
-        ctx.fill();
+        let gradient = ctx.createLinearGradient(startX, startY, endX, endY);
+        gradient.addColorStop(0, 'rgba(110, 211, 235, 0.8)');
+        gradient.addColorStop(0.6, 'rgba(110, 211, 235, 0.5)');
+        gradient.addColorStop(1, 'rgba(162, 142, 240, 0.0)');
+
+        ctx.strokeStyle = gradient;
+        ctx.lineWidth = 2;
+        ctx.stroke();
         ctx.restore();
     }
-}
 
-// Initialization calls
-resize();
-resizeTwinCanvas();
+    function init() {
+        positionNodes();
+        setTimeout(drawNetworkConnections, 60);
+    }
 
-const totalNodes = NODE_LABELS.length;
-const nodes = NODE_LABELS.map((data, index) => {
-    const evenlyDistributedAngle = (Math.PI * 2 / totalNodes) * index;
-    return new HexNode({
-        label: data.label,
-        color: data.color,
-        angle: evenlyDistributedAngle
-    });
+    window.addEventListener('resize', init);
+    init();
 });
 
-const twinDots = DOT_DATA.map(config => new GlowingDot(config));
-let rotation = 0;
 
-// --- 2. Master animation loop fixing coordinate spaces perfectly ---
-// --- 2. Master animation loop fixing coordinate spaces perfectly ---
-function animate() {
-    ctx.clearRect(0, 0, width, height);
 
-    rotation += 0.003;
-    
-    // Ambient Central Hub Pulse
-    for (let i = 0; i < 3; i++) {
-        const r = 60 + ((rotation * 50 + i * 20) % 60);
-        const alpha = 1 - (r - 60) / 60;
-        ctx.beginPath();
-        ctx.arc(centerX, centerY, r, 0, Math.PI * 2);
-        ctx.strokeStyle = `rgba(56, 189, 248, ${alpha * 0.15})`;
-        ctx.stroke();
-    }
-
-    // Dynamic bounding box math normalizing coordinates to the canvas plane
-    const gSageHub = document.querySelector('.science-page-section-1-hub-center');
-    const twinContainer = document.querySelector('.science-page-section-1-digital-twin-container');
-    
-    if (gSageHub && twinContainer && window.innerWidth > 800) {
-        const gSageRect = gSageHub.getBoundingClientRect();
-        const twinRect = twinContainer.getBoundingClientRect();
-        const canvasRect = canvas.getBoundingClientRect();
-        
-        // CORRECTION: Subtracting canvasRect coordinates normalizes the points to 0,0 of the canvas space
-        const startX = (gSageRect.left - canvasRect.left) + (gSageRect.width / 2);
-        const startY = (gSageRect.top - canvasRect.top) + (gSageRect.height / 2);
-
-        const endX = (twinRect.left - canvasRect.left) + (twinRect.width / 2);
-        const endY = (twinRect.top - canvasRect.top) + (twinRect.height / 2);
-
-        // Render the perfectly bridged connector path
-        ctx.beginPath();
-        ctx.setLineDash([8, 8]); 
-        
-        ctx.moveTo(startX, startY); // Locked to gSage core center
-        ctx.lineTo(endX, endY);     // Locked to Skeleton core center
-        
-        ctx.strokeStyle = "rgba(56, 189, 248, 0.85)"; 
-        ctx.lineWidth = 2;       
-        ctx.lineCap = "round";     
-        
-        ctx.stroke();
-        
-        // Reset canvas context states to defaults
-        ctx.lineWidth = 1; 
-        ctx.lineCap = "butt";
-        ctx.setLineDash([]);
-    }
-
-    // Update and draw hexagons
-    nodes.forEach(node => {
-        node.update();
-        node.draw();
-    });
-
-    const rotatingSvg = document.querySelector('.science-page-section-1-rotating-text-ring');
-    if (rotatingSvg) {
-        rotatingSvg.style.transform = `rotate(${rotation * 15}deg)`;
-    }
-
-    if (twinCanvas) {
-        const size = twinCanvas.offsetWidth;
-        twinCtx.clearRect(0, 0, size, size);
-        twinDots.forEach(dot => dot.draw(twinCtx));
-    }
-
-    requestAnimationFrame(animate);
-}
-
-// Start the animation
-animate();
-// section 1 js end
+// section 1 end
 
 
 // section 3 js

@@ -77,15 +77,15 @@
 
                 <div class="science-page-section-1-cta-group">
                     <!-- <a href="#" class="comman-page-button comman-page-button-secondary ">SEE THE -->
-                    <a href="#" class="home-page-access-btn">SEE THE
+                    <a href="./platform.html" class="home-page-access-btn">SEE THE
                         PLATFORM</a>
                     <!-- <a href="#" class="scomman-page-button comman-page-button-secondary ">READ THE -->
-                    <a href="#" class="home-page-access-btn">READ THE
+                    <a href="./resources.html" class="home-page-access-btn">READ THE
                         RESEARCH</a>
                 </div>
             </div>
 
-            <div class="science-page-section-1-hero-visual">
+            <!-- <div class="science-page-section-1-hero-visual">
                 <div class="science-page-section-1-hub-container">
                     <canvas id="science-page-section-1-network-canvas"></canvas>
                     <div class="science-page-section-1-hub-center">
@@ -132,6 +132,81 @@
                         <div class="science-page-section-1-corner-dot science-page-section-1-bottom-right"></div>
                     </div>
                 </div>
+            </div> -->
+
+            <div class="science-page-section-1-hero-visual">
+                <canvas id="science-page-section-1-network-canvas"></canvas>
+
+                <div class="science-page-section-1-hub-container">
+                    <div class="science-page-section-1-hub-center">
+                        <div class="hub-pulse-ring ring-1"></div>
+                        <div class="hub-pulse-ring ring-2"></div>
+                        <div class="science-page-section-1-hub-name">gSage CancerAI</div>
+                        <div class="science-page-section-1-hub-label">Single context layer</div>
+                    </div>
+
+                    <div class="node hexagon" data-angle="308" style="--color: #a491f2;"><span
+                            class="node-text">NGS</span></div>
+                    <div class="node hexagon" data-angle="340" style="--color: #6ed3eb;"><span
+                            class="node-text">Labs</span></div>
+                    <div class="node hexagon" data-angle="17" style="--color: #92abf7;"><span
+                            class="node-text">DICOM<br>Imaging</span></div>
+                    <div class="node hexagon" data-angle="45" style="--color: #42df96;"><span
+                            class="node-text">Clinical<br>Notes</span></div>
+                    <div class="node hexagon" data-angle="80" style="--color: #63ccd6;"><span
+                            class="node-text">Literature</span></div>
+                    <div class="node hexagon" data-angle="120" style="--color: #a28ef0;"><span
+                            class="node-text">ctDNA</span></div>
+                    <div class="node hexagon" data-angle="155" style="--color: #3bca84;"><span
+                            class="node-text">Pathology</span></div>
+                    <div class="node hexagon" data-angle="185" style="--color: #5ecad4;"><span
+                            class="node-text">WSI</span></div>
+                    <div class="node hexagon" data-angle="216" style="--color: #a38ff1;"><span
+                            class="node-text">IoT<br>Vitals</span></div>
+                    <div class="node hexagon" data-angle="245" style="--color: #3bca84;"><span
+                            class="node-text">EHR</span></div>
+                    <div class="node hexagon" data-angle="275" style="--color: #5fcbd5;"><span
+                            class="node-text">EHR</span></div>
+                </div>
+
+                <div class="science-page-section-1-line-bridge"></div>
+
+                <div class="science-page-section-1-digital-twin-wrapper">
+                    <div class="science-page-section-1-digital-twin-container">
+                        <div class="science-page-section-1-twin-crosshair-h"></div>
+                        <div class="science-page-section-1-twin-crosshair-v"></div>
+
+                        <div class="science-page-section-1-rotating-text-ring">
+                            <svg viewBox="0 0 400 400">
+                                <defs>
+                                    <path id="textCirclePath"
+                                        d="M 200,200 m -185,0 a 185,185 0 1,1 370,0 a 185,185 0 1,1 -370,0" />
+                                </defs>
+                                <text fill="rgba(255,255,255,0.4)" font-size="11.5" letter-spacing="5"
+                                    font-family="'Inter', sans-serif" font-weight="500">
+                                    <textPath href="#textCirclePath" startOffset="0%">
+                                        CAUSAL • PERSONALIZED • MULTI-OMICS • MULTI-MODAL • CAUSAL • PERSONALIZED •
+                                        MULTI-OMICS • MULTI-MODAL •
+                                    </textPath>
+                                </text>
+                            </svg>
+                        </div>
+
+                        <div class="science-page-section-1-twin-core">
+                            <div class="science-page-section-1-circles-overlay science-page-section-1-circle-1"></div>
+                            <div class="science-page-section-1-circles-overlay science-page-section-1-circle-2"></div>
+                            <div class="science-page-section-1-circles-overlay science-page-section-1-circle-3"></div>
+
+                            <img src="assets/images/digitalTwin.png" alt="Digital Twin Human Silhouette"
+                                class="science-page-section-1-twin-image">
+                        </div>
+
+                        <div class="science-page-section-1-corner-dot science-page-section-1-top-left"></div>
+                        <div class="science-page-section-1-corner-dot science-page-section-1-top-right"></div>
+                        <div class="science-page-section-1-corner-dot science-page-section-1-bottom-left"></div>
+                        <div class="science-page-section-1-corner-dot science-page-section-1-bottom-right"></div>
+                    </div>
+                </div>
             </div>
     </section>
 
@@ -148,7 +223,7 @@
             <div class="science-page-video-player-container gs-reveal">
                 <div class="science-page-video-frame">
                     <video class="science-page-video-asset" controls autoplay muted loop playsinline>
-                        <source src="assets/video/Tumor_Drug_Resistance.mp4" type="video/mp4">
+                        <source src="assets/video/GS-2026-VIDEO-Tumor Drug Resistance v1.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
 
@@ -430,17 +505,19 @@
 
             <!-- Global Returning Feedback Loop Path Overlay -->
             <div class="science-section-3-feedback-loop-svg">
-    <svg viewBox="0 0 1000 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <marker id="arrow-left" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 10 1 L 2 5 L 10 9 z" fill="#10b981"/>
-            </marker>
-        </defs>
-        
-        <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-track" marker-start="url(#arrow-left)" />
-        <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-pulse" />
-    </svg>
-</div>
+                <svg viewBox="0 0 1000 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <marker id="arrow-left" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6"
+                            orient="auto-start-reverse">
+                            <path d="M 10 1 L 2 5 L 10 9 z" fill="#10b981" />
+                        </marker>
+                    </defs>
+
+                    <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-track"
+                        marker-start="url(#arrow-left)" />
+                    <path d="M 870,20 C 870,125 210,125 210,20" class="science-section-3-loop-pulse" />
+                </svg>
+            </div>
         </div>
 
         <!-- Loop Footer Typography Subtext -->
@@ -642,26 +719,31 @@
                 <div class="science-page-sec-7-row-validation science-page-sec-7-reveal">
                     <div class="science-page-sec-7-journal-stack">
 
-                        <div
-                            class="science-page-sec-7-journal-card science-page-sec-7-reveal science-page-sec-7-delay-1">
-                            <!-- <div class="science-page-sec-7-journal-badge science-page-sec-7-badge-npj">npj</div> -->
-                             <img src="assets/images/npj.png" class="science-page-sec-7-com" alt="">
-                            <div class="science-page-sec-7-journal-meta">
-                                <span class="science-page-sec-7-journal-tag">npj Systems Biology and Applications</span>
-                                <h4 class="science-page-sec-7-journal-title">Optimizing genomics-aware clinical agents
-                                    in
-                                    precision oncology</h4>
-                                <span class="science-page-sec-7-journal-date">Nature Portfolio · 2026</span>
+                        <a href="https://www.nature.com/articles/s41540-026-00753-9" target="_blank">
+                            <div
+                                class="science-page-sec-7-journal-card science-page-sec-7-reveal science-page-sec-7-delay-1">
+                                <!-- <div class="science-page-sec-7-journal-badge science-page-sec-7-badge-npj">npj</div> -->
+                                <img src="assets/images/npj.png" class="science-page-sec-7-com" alt="">
+                                <div class="science-page-sec-7-journal-meta">
+                                    <span class="science-page-sec-7-journal-tag">npj Systems Biology and
+                                        Applications</span>
+                                    <h4 class="science-page-sec-7-journal-title">Optimizing genomics-aware clinical
+                                        agents
+                                        in
+                                        precision oncology</h4>
+                                    <span class="science-page-sec-7-journal-date">Nature Portfolio · 2026</span>
+                                </div>
                             </div>
-                        </div>
+                        </a>
 
                         <div
                             class="science-page-sec-7-journal-card science-page-sec-7-reveal science-page-sec-7-delay-2">
                             <!-- <div class="science-page-sec-7-journal-badge science-page-sec-7-badge-humboldt">HST</div> -->
-                             <img src="assets/images/HUMBOLDT-STIFTUNG.png" class="science-page-sec-7-com" alt="">
+                            <img src="assets/images/HUMBOLDT-STIFTUNG.png" class="science-page-sec-7-com" alt="">
 
                             <div class="science-page-sec-7-journal-meta">
-                                <span class="science-page-sec-7-journal-tag science-page-sec-7-hum">Humboldt Stiftung</span>
+                                <span class="science-page-sec-7-journal-tag science-page-sec-7-hum">Humboldt
+                                    Stiftung</span>
                                 <h4 class="science-page-sec-7-journal-title">AI-guided therapy selection and resistance
                                     anticipation in clinical oncology</h4>
                                 <span class="science-page-sec-7-journal-date">Alexander von Humboldt Foundation ·
@@ -673,7 +755,8 @@
 
                     <div class="science-page-sec-7-text-node science-page-sec-7-reveal science-page-sec-7-delay-3">
                         <h2>Peer-reviewed. <span>Clinically validated.</span></h2>
-                        <a href="#" class="science-page-sec-7-btn-pill">More Research And Whitepapers →</a>
+                        <a href="./resources.html" class="science-page-sec-7-btn-pill">More Research And Whitepapers
+                            →</a>
                     </div>
                 </div>
 
@@ -841,17 +924,22 @@
                         <ul class="col_list">
                             <li><a href="#">Platform</a></li>
                             <li><a href="#">Science</a></li>
-                            <li><a href="about-page-about.html">ABOUT</a></li>
+                            <li><a href="#">About</a></li>
                             <li><a href="#">Resources</a></li>
+                            <li><a href="https://www.genesilico.ai/contact-us">Contact</a></li>
+
                         </ul>
                     </div>
 
                     <div class="gs_footer_col">
-                        <h4 class="col_title">CONTACT</h4>
+                        <h4 class="col_title">POLICIES</h4>
                         <ul class="col_list">
-                            <li>
-                                <a href="mailto:contact@genesilico.ai" class="contact_email">contact@genesilico.ai</a>
-                            </li>
+                            <li><a href="#">Terms of Use</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Data Processing Agreement</a></li>
+                            <li><a href="#">Refund Policy</a></li>
+                            <li><a href="#">Shipping Policy</a></li>
+                            <li><a href="#">Privacy</a></li>
                         </ul>
                     </div>
                 </div>

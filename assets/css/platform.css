@@ -279,7 +279,7 @@
 .platform-page-hero-card {
   flex: 1;
   background: #fff;
-  border: 2px solid #7b9cff;
+  border: 2px solid var(--color-periwinkle);
   border-radius: 32px;
   padding: 28px;
   transition: 0.4s;
@@ -390,15 +390,15 @@
 }
 
 .platform-page-chip-row span:nth-child(1) {
-  background: #6d8cff;
+  background: var(--color-periwinkle);
 }
 
 .platform-page-chip-row span:nth-child(2) {
-  background: #6fd3ab;
+  background: var(--color-green);
 }
 
 .platform-page-chip-row span:nth-child(3) {
-  background: #b893f6;
+  background: var(--color-lavender);
 }
 
 .platform-page-askbox {
@@ -479,15 +479,15 @@
 }
 
 .platform-page-progress-fill.blue {
-  background: #6d8cff;
+  background: var(--color-periwinkle);
 }
 
 .platform-page-progress-fill.green {
-  background: #58c48f;
+  background: var(--color-green);
 }
 
 .platform-page-progress-fill.purple {
-  background: #b893f6;
+  background: var(--color-lavender);
 }
 
 .platform-page-bullets {
@@ -521,7 +521,7 @@
 
 .platform-page-section2-header h2 span {
   display: block;
-  color: #5d74d4;
+  color: var(--color-periwinkle);
   font-weight: 200;
   font-family: "TeX Gyre Pagella", serif;
   margin-top: 5px;
@@ -625,91 +625,19 @@
 
 /* Green Card Bullets */
 .platform-page-card-green .platform-page-bullets-list li::before {
-  color: #57c49a;
+  color: var(--color-green);
 }
 
 /* Blue Card Bullets */
 .platform-page-card-blue .platform-page-bullets-list li::before {
-  color: #6686ff;
+  color: var(--color-periwinkle);
 }
 
 /* Purple Card Bullets */
 .platform-page-card-purple .platform-page-bullets-list li::before {
-  color: #9b69c6;
+  color: var(--color-lavender);
 }
 
-/* ==========================
-   PRODUCT CARD COLORS
-========================== */
-
-/* .platGreen {
-  border: 3px solid #57c49a;
-  border-top-width: 6px;
-}
-
-.platGreen h3 {
-  color: #57c49a;
-  margin-bottom: 10px;
-}
-.platGreen  p{
-  font-weight: 600;
-  color: #343333;
-}
-
-.platPurple {
-  border: 3px solid #a47bc8;
-  border-top-width: 6px;
-}
-
-.platPurple h3 {
-  color: #a47bc8;
-  margin-bottom: 10px;
-
-}
-.platPurple p{
-  color: #343333;
- 
-  font-weight: 600;
-   
-}
-
-.platBlue {
-  border: 3px solid #6686ff;
-  border-top-width: 6px;
-  
-}
-
-.platBlue h3 {
-  color: #6686ff;
-  margin-bottom: 10px;
-
-}
-.platBlue p{ 
-    font-weight: 600;
-  color: #343333;
-}
-
-
-.platGreen:hover {
-  box-shadow:
-    0 0 15px rgba(139, 235, 198, 0.4),
-    0 0 35px rgba(171, 224, 204, 0.25),
-    0 0 60px rgba(171, 224, 204, 0.15);
-}
-
-.platPurple:hover {
-  box-shadow:
-    0 0 15px rgba(204, 166, 238, 0.4),
-    0 0 35px rgba(204, 166, 238, 0.25),
-    0 0 60px rgba(204, 166, 238, 0.15);
-}
-
-.platBlue:hover {
-  box-shadow:
-    0 0 15px rgba(102, 134, 255, 0.45),
-    0 0 35px rgba(102, 134, 255, 0.25),
-    0 0 60px rgba(102, 134, 255, 0.15);
-} */
 
 /* ==================== SECTION 2 END =========================*/
 /* ======================= Section3 start============= */
@@ -735,7 +663,7 @@
 
 .platform-page-section3-header h2 span {
   display: block;
-  color: #5d74d4;
+  color: var(--color-periwinkle);
   font-weight: 200;
   font-family: "TeX Gyre Pagella", serif;
   margin-top: 5px;
@@ -789,7 +717,7 @@
 
 .platform-page-section3-icon {
   font-size: 28px;
-  color: #6f82ff;
+  color: var(--color-periwinkle);
 }
 
 .platform-page-section3-item {

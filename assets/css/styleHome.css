@@ -27,12 +27,13 @@ label {
   font-family: "Manrope", sans-serif !important;
 }
 
-
 /* --- On-scroll reveal animations --- */
 .home-page-gs-reveal {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
   visibility: hidden;
 }
 
@@ -42,13 +43,16 @@ label {
   visibility: visible;
 }
 
-.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal-stagger > * {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
 }
 
-.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger
+  > * {
   opacity: 1;
   transform: translateY(0);
 }
@@ -84,11 +88,13 @@ label {
 .home-page-bgOverlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,
-      rgba(36, 58, 110, 0.9) 0%,
-      rgba(36, 58, 110, 0.75) 25%,
-      rgba(36, 58, 110, 0.4) 50%,
-      rgba(36, 58, 110, 0) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(36, 58, 110, 0.9) 0%,
+    rgba(36, 58, 110, 0.75) 25%,
+    rgba(36, 58, 110, 0.4) 50%,
+    rgba(36, 58, 110, 0) 100%
+  );
   z-index: 1;
 }
 
@@ -110,18 +116,16 @@ label {
 }
 
 .home-page-heroContent span {
-  color: var(--primary-color);
-  font-family: 'Tex gyre pagella', 'serif' !important;
+  color: #B3F7FF;
+  font-family: "Tex gyre pagella", "serif" !important;
 }
 
 .home-page-heroContent p {
-  font-size: 18px;  
+  font-size: 18px;
   line-height: 1.8;
   letter-spacing: 0;
   margin-top: 25px;
 }
-
-
 
 .home-page-tagDot {
   width: 8px;
@@ -137,7 +141,6 @@ label {
   gap: 15px;
   margin-top: 30px;
 }
-
 
 /* ================= VIDEO MODAL ================= */
 
@@ -179,7 +182,6 @@ label {
   border-radius: 16px;
 }
 
-
 .home-page-close-modal {
   position: absolute;
   top: -15px;
@@ -201,10 +203,9 @@ label {
   z-index: 10000;
 }
 
-
 .home-page-close-modal:hover {
   transform: scale(1.1);
-  border-color: #35d6ff;
+  border-color: #B3F7FF;
 }
 
 /* ==================
@@ -222,22 +223,21 @@ section 2 css start============
   text-align: center;
 }
 
-
 .home-page-section2-title {
   font-size: 55px;
 
   line-height: 1.15;
   font-weight: 300;
   text-align: center;
-  color: #091c43;
-
+color: var(--text-dark);
   max-width: 1200px;
   margin: 0 auto 30px;
 }
 
 .home-page-section2-title span {
   display: block;
-  color: #5d74d4;
+  /* color: #5d74d4; */
+  color: var(--color-periwinkle);
   font-style: italic;
   font-weight: 300;
   font-family: "TeX Gyre Pagella", serif;
@@ -280,13 +280,13 @@ section 2 css start============
 }
 
 .home-page-cardOne-blue {
-  border: 1px solid #7590ff;
+  border: 1px solid var(--color-periwinkle);
   background: rgba(117, 145, 255, 0.091);
 }
 
 .home-page-cardOne-blue h3,
 .home-page-cardOne-blue h4 {
-  color: #5272ee;
+  color: var(--color-periwinkle);
 }
 
 .home-page-cardOne-blue h4 {
@@ -295,13 +295,13 @@ section 2 css start============
 }
 
 .home-page-cardSecond-purple {
-  border: 1px solid #b48ad8;
+  border: 1px solid var(--color-lavender);
   background: rgba(165, 136, 192, 0.097);
 }
 
 .home-page-cardSecond-purple h3,
 .home-page-cardSecond-purple h4 {
-  color: #9059c0;
+  color: var(--color-lavender);
 }
 
 .home-page-cardSecond-purple h4 {
@@ -310,13 +310,13 @@ section 2 css start============
 }
 
 .home-page-cardThird-green {
-  border: 1px solid #53d0a5;
+  border: 1px solid var(--color-green);
   background: rgba(79, 185, 148, 0.082);
 }
 
 .home-page-cardThird-green h3,
 .home-page-cardThird-green h4 {
-  color: #18a473;
+  color: var(--color-green);
 }
 
 .home-page-cardThird-green h4 {
@@ -325,7 +325,7 @@ section 2 css start============
 }
 
 .home-page-cardFourth-cyan {
-  border: 1px solid #54c8ff;
+  border: 1px solid var( --color-dark-aqua);
   background: rgba(84, 201, 255, 0.069);
 }
 
@@ -342,11 +342,13 @@ section 2 css start============
 .home-page-section2-bottom {
   margin-top: 50px;
   /* background: #081f4d; */
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   color: white;
   padding: 30px 15px;
   border-radius: 24px;
@@ -354,7 +356,6 @@ section 2 css start============
   text-align: center;
   font-weight: 200;
   font-family: "TeX Gyre Pagella", serif;
-
 }
 
 /* ======================================== section 2 end=========================== */
@@ -362,11 +363,13 @@ section 2 css start============
 
 .home-page-homeSection3 {
   padding: 100px;
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   overflow: hidden;
 }
 
@@ -390,8 +393,8 @@ section 2 css start============
 
 .home-page-homeSection3Heading span {
   display: block;
-  color: #baf4ff;
-  font-family: 'TeX Gyre Pagella', serif !important;
+  color: var(--color-aqua);
+  font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .home-page-homeSection3Text {
@@ -421,7 +424,7 @@ section 2 css start============
 
 .home-page-homeSection3Bullet p {
   margin: 0;
-  color: rgba(255, 255, 255, .9);
+  color: rgba(255, 255, 255, 0.9);
   font-size: 18px;
   line-height: 1.5;
 }
@@ -438,23 +441,23 @@ section 2 css start============
 /* COLORS */
 
 .home-page-dotMint {
-  background: #8EF5E8;
-  box-shadow: 0 0 10px rgba(142, 245, 232, .8);
+  background: var(--color-aqua);
+  box-shadow: 0 0 10px rgba(142, 245, 232, 0.8);
 }
 
 .home-page-dotBlue {
-  background: #6E8BFF;
-  box-shadow: 0 0 10px rgba(110, 139, 255, .8);
+  background: var(--color-periwinkle);
+  box-shadow: 0 0 10px rgba(110, 139, 255, 0.8);
 }
 
 .home-page-dotPurple {
-  background: #C69BFF;
-  box-shadow: 0 0 10px rgba(198, 155, 255, .8);
+  background: var(--color-lavender);
+  box-shadow: 0 0 10px rgba(198, 155, 255, 0.8);
 }
 
 .home-page-dotCyan {
-  background: #A7F5FF;
-  box-shadow: 0 0 10px rgba(167, 245, 255, .8);
+  background: var(--color-green);
+  box-shadow: 0 0 10px rgba(167, 245, 255, 0.8);
 }
 
 .home-page-homeSection3Btn {
@@ -462,7 +465,7 @@ section 2 css start============
   margin-top: 15px;
   padding: 15px 35px;
   border-radius: 50px;
-  border: 1px solid #42ff9e;
+  border: 1px solid var(--color-green);
   background: transparent;
   color: white;
   font-size: 14px;
@@ -476,7 +479,7 @@ section 2 css start============
 /* Hover */
 
 .home-page-homeSection3Btn:hover {
-  color: #42ff9e;
+  color: var(--color-green);
 
   background: rgba(66, 255, 158, 0.08);
 
@@ -499,8 +502,8 @@ section 2 css start============
   pointer-events: none;
 
   text-shadow:
-    0 0 8px #6bcfff,
-    0 0 18px #42ff9e;
+    0 0 8px var(--color-aqua),
+    0 0 18px var(--color-green);
 
   transition: all 0.8s cubic-bezier(0.17, 0.67, 0.31, 1.35);
 }
@@ -725,7 +728,7 @@ section 2 css start============
 .home-page-node1 {
   left: -8px;
   top: 18px;
-  background: #62ffb0;
+  background: var(--color-green);
   box-shadow:
     0 0 10px #62ffb0,
     0 0 20px #62ffb0,
@@ -735,9 +738,9 @@ section 2 css start============
 .home-page-node2 {
   right: 28px;
   top: 12px;
-  background: #fd7cd4;
+  background: var( --color-peach);
   box-shadow:
-    0 0 10px #fd7cd4,
+    0 0 10px var( --color-peach),
     0 0 20px #fd7cd4,
     0 0 40px rgba(253, 124, 212, 0.8);
 }
@@ -745,9 +748,9 @@ section 2 css start============
 .home-page-node3 {
   left: -12px;
   bottom: 10px;
-  background: #ff85d8;
+  background: var(--color-pink);
   box-shadow:
-    0 0 10px #ff85d8,
+    0 0 10px var(--color-pink),
     0 0 20px #ff85d8,
     0 0 40px rgba(255, 133, 216, 0.8);
 }
@@ -755,7 +758,7 @@ section 2 css start============
 .home-page-node4 {
   right: 30px;
   bottom: 10px;
-  background: #b8ffff;
+  background: var(--color-aqua);
   box-shadow:
     0 0 10px #b8ffff,
     0 0 20px #b8ffff,
@@ -779,11 +782,13 @@ section 2 css start============
 
   overflow: hidden;
 
-  border: 2px solid #4f84ff;
+  border: 2px solid var(--color-periwinkle);
 
-  background: radial-gradient(circle,
-      rgba(50, 100, 255, 0.25),
-      rgba(0, 0, 0, 0.9));
+  background: radial-gradient(
+    circle,
+    rgba(50, 100, 255, 0.25),
+    rgba(0, 0, 0, 0.9)
+  );
 
   box-shadow: 0 0 50px rgba(79, 132, 255, 0.4);
 }
@@ -876,7 +881,6 @@ section 2 css start============
 }
 
 @keyframes pulseParticle {
-
   0%,
   100% {
     transform: scale(1);
@@ -907,12 +911,12 @@ section 2 css start============
   font-size: 55px;
   line-height: 1.1;
   font-weight: 300;
-  color: #091c43;
+  color: var(--text-dark);
 }
 
 .home-page-section4-header h2 span {
   display: block;
-  color: #5d74d4;
+  color: var(--color-periwinkle);
   font-weight: 200;
   font-family: "TeX Gyre Pagella", serif !important;
 
@@ -937,123 +941,6 @@ section 2 css start============
   margin-top: 50px;
   align-items: stretch;
 }
-
-/* .section4_card {
-  position: relative;
-  min-height: 300px;
-  background: #ffffff;
-  border-radius: 28px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  box-shadow:
-    0 4px 20px rgba(6, 29, 70, 0.07),
-    0 1px 4px rgba(6, 29, 70, 0.04);
-  transition:
-    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
-    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-  overflow: hidden;
-} */
-
-/* .section4_card:hover::before {
-  left: 150%;
-  transition: left 0.65s cubic-bezier(0.25, 1, 0.5, 1);
-} */
-
-/* .section4_card:hover {
-  transform: translateY(-8px) scale(1.01);
-  box-shadow:
-    0 20px 40px rgba(6, 29, 70, 0.12),
-    0 4px 12px rgba(6, 29, 70, 0.05);
-} */
-
-/* .card-icon {
-  width: 70px;
-  height: 70px;
-
-  margin-bottom: 24px;
-
-  transition: 0.35s;
-} */
-
-/* .section4_card h3 {
-  font-size: 18px;
-  font-weight: 700;
-  margin-bottom: 10px;
-  font-family: "Manrope", sans-serif;
-} */
-
-.home-page-section4_card p {
-  flex-grow: 1;
-}
-
-/* ==========================
-   PRODUCT CARD COLORS
-========================== */
-
-/* .home-page-prodGreen {
-  border: 1px solid #57c49a;
-  border-top-width: 6px;
-}
-
-.home-page-prodGreen h3 {
-  color: #57c49a;
-}
-
-.home-page-prodPurple {
-  border: 1px solid #a47bc8;
-  border-top-width: 6px;
-}
-
-.home-page-prodPurple h3 {
-  color: #a47bc8;
-}
-
-.home-page-prodBlue {
-  border: 1px solid #6686ff;
-  border-top-width: 6px;
-}
-
-.home-page-prodBlue h3 {
-  color: #6686ff;
-}
-
-.home-page-prodCyan {
-  border: 1px solid #56cfff;
-  border-top-width: 6px;
-}
-
-.home-page-prodCyan h3 {
-  color: #56cfff;
-}
-
-.home-page-prodGreen:hover {
-  box-shadow:
-    0 0 15px rgba(139, 235, 198, 0.4),
-    0 0 35px rgba(171, 224, 204, 0.25),
-    0 0 60px rgba(171, 224, 204, 0.15);
-}
-
-.home-page-prodPurple:hover {
-  box-shadow:
-    0 0 15px rgba(204, 166, 238, 0.4),
-    0 0 35px rgba(204, 166, 238, 0.25),
-    0 0 60px rgba(204, 166, 238, 0.15);
-}
-
-.home-page-prodBlue:hover {
-  box-shadow:
-    0 0 15px rgba(102, 134, 255, 0.45),
-    0 0 35px rgba(102, 134, 255, 0.25),
-    0 0 60px rgba(102, 134, 255, 0.15);
-}
-
-.home-page-prodCyan:hover {
-  box-shadow:
-    0 0 15px rgba(86, 207, 255, 0.45),
-    0 0 35px rgba(86, 207, 255, 0.25),
-    0 0 60px rgba(86, 207, 255, 0.15);
-} */
 
 /* ==========================
    BOTTOM BANNER
@@ -1115,7 +1002,7 @@ section 2 css start============
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #6c63ff;
+  background: var(--color-periwinkle);
   margin: 0 12px;
 }
 
@@ -1132,6 +1019,7 @@ section 2 css start============
   cursor: pointer;
   overflow: hidden;
   z-index: 1;
+  text-decoration: none;
 }
 
 /* Rotating glow ring */
@@ -1143,12 +1031,14 @@ section 2 css start============
 
   border-radius: inherit;
   filter: blur(2px);
-  background: conic-gradient(from 0deg,
-      transparent,
-      #4ed9c7,
-      #7f97ff,
-      #4ed9c7,
-      transparent);
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    #4ed9c7,
+    #7f97ff,
+    #4ed9c7,
+    transparent
+  );
 
   animation: rotateBorder 3s linear infinite;
 
@@ -1203,7 +1093,7 @@ section 2 css start============
   max-width: 1100px;
   line-height: 1.05;
   font-weight: 100;
-  color: #5d74d4;
+  color: var(--color-periwinkle);
   margin-top: 15px;
 }
 
@@ -1246,14 +1136,14 @@ section 2 css start============
   font-weight: 600;
   margin: 0;
   transition:
-    color .35s ease,
-    transform .35s ease;
+    color 0.35s ease,
+    transform 0.35s ease;
 }
 
 .home-page-section5-icon {
   font-size: 28px;
-  color: #6f82ff;
-  transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1);
+  color: var(--color-periwinkle);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* CONTENT */
@@ -1281,7 +1171,7 @@ section 2 css start============
 
 /* ACTIVE STATE */
 .home-page-section5-item.active .home-page-section5-title h3 {
-  color: #6f82ff;
+  color: var(--color-periwinkle);
 }
 
 /* .section5-item.active .section5-icon {
@@ -1301,11 +1191,9 @@ section 2 css start============
 }
 
 .home-page-section5-dark {
-  color: #0d224c;
+  color: var(--text-dark);
   font-family: "TeX Gyre Pagella", serif !important;
 }
-
-
 
 .home-page-section5-card {
   background: #fff;
@@ -1366,11 +1254,11 @@ section 2 css start============
 }
 
 .home-page-section5-green {
-  background: #13c391;
+  background: var(--color-green);
 }
 
 .home-page-section5-blue {
-  background: #6b7eff;
+  background:var(--color-periwinkle);
 }
 
 .home-page-section5-pink {
@@ -1381,7 +1269,7 @@ section 2 css start============
   margin-bottom: 22px;
 }
 
-.home-page-section5-green+.home-page-section5-count {
+.home-page-section5-green + .home-page-section5-count {
   color: #13c391;
 }
 
@@ -1404,7 +1292,7 @@ section 2 css start============
 }
 
 .home-page-section5-footer a {
-  color: #6f82ff;
+  color: var(--color-periwinkle);
   text-decoration: none;
   font-weight: 600;
 }
@@ -1424,7 +1312,7 @@ section 2 css start============
 }
 
 .home-page-section6-header span {
-  color: #00d8b3;
+  color: var(--color-green);
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -1477,7 +1365,7 @@ section 2 css start============
 .home-page-section6-card:nth-child(1) .home-page-section6-quote::before {
   content: "❝";
   display: block;
-  color: #6c63ff;
+  color: var(--color-periwinkle);
   font-size: 36px;
   line-height: 1;
   margin-bottom: 12px;
@@ -1497,7 +1385,7 @@ section 2 css start============
 .home-page-section6-card:nth-child(3) .home-page-section6-quote::before {
   content: "❝";
   display: block;
-  color: #bb85ff;
+  color: var(--color-lavender);
   font-size: 36px;
   line-height: 1;
   margin-bottom: 12px;
@@ -1527,7 +1415,7 @@ section 2 css start============
 
 .home-page-avatar-blue {
   background: rgba(108, 99, 255, 0.15);
-  border: 1px solid #6c63ff;
+  border: 1px solid var(--color-periwinkle);
 }
 
 .home-page-avatar-cyan {
@@ -1537,7 +1425,7 @@ section 2 css start============
 
 .home-page-avatar-purple {
   background: rgba(187, 133, 255, 0.15);
-  border: 1px solid #bb85ff;
+  border: 1px solid var(--color-lavender);
 }
 
 .home-page-section6-profile h4 {
@@ -1547,10 +1435,16 @@ section 2 css start============
   margin-bottom: 2px;
 }
 
-.home-page-section6-profile span {
-  color: #6f82ff;
-  font-size: 14px;
-  font-weight: 500;
+.home-page-section6-card:nth-child(1) .home-page-section6-profile span {
+  color: var(--color-periwinkle);
+}
+
+.home-page-section6-card:nth-child(2) .home-page-section6-profile span {
+  color: #00d1ff;
+}
+
+.home-page-section6-card:nth-child(3) .home-page-section6-profile span {
+  color: var(--color-lavender);
 }
 
 .home-page-section6-profile p {
@@ -1572,7 +1466,9 @@ section 2 css start============
   flex-direction: column;
   overflow: hidden;
   box-shadow: 0 4px 20px rgba(6, 29, 70, 0.07);
-  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  transition:
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .home-page-card:hover {
@@ -1623,20 +1519,18 @@ section 2 css start============
     line-height: 1.7;
   }
 
-  
-
   .home-page-hero-buttons {
     flex-direction: column;
     gap: 12px;
   }
 
   .card h3 {
-  font-size: 26px;
-}
+    font-size: 26px;
+  }
 
-.home-page-explore-btn{
-  font-size: 14px;
-}
+  .home-page-explore-btn {
+    font-size: 14px;
+  }
   /* modal */
   /* .close-modal {
         top: 15px;
@@ -1804,7 +1698,6 @@ section 2 css start============
   }
 
   .home-page-section5-heading {
-    font-size: 29px !important;
     line-height: 1.1;
     margin-top: 10px;
   }
@@ -1883,9 +1776,9 @@ section 2 css start============
     padding-left: 40px;
     max-width: 85%;
   }
-.home-page-hero-tag{
-  font-size: 16px !important;
-}
+  .home-page-hero-tag {
+    font-size: 16px !important;
+  }
   .home-page-heroContent h1 {
     font-size: 40px;
   }
@@ -1895,11 +1788,11 @@ section 2 css start============
     flex-wrap: wrap;
   }
 
-  .home-page-heroContent p{
+  .home-page-heroContent p {
     font-size: 20px;
   }
 
-  .home-page-hero-tag{
+  .home-page-hero-tag {
     font-size: 17px;
   }
   /* SECTION 2 */
@@ -1911,13 +1804,12 @@ section 2 css start============
   .home-page-section2-title {
     font-size: 40px;
   }
-.home-page-platform-content {
-  display: block;
-}
-.home-page-banner-content span{
-  font-size:  20px;
-
-}
+  .home-page-platform-content {
+    display: block;
+  }
+  .home-page-banner-content span {
+    font-size: 20px;
+  }
   .home-page-section2-bottom {
     font-size: 21px;
     padding: 20px 10px;
@@ -1926,9 +1818,9 @@ section 2 css start============
   .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
- .home-page-section2-title{
-  font-size: 41px !important;
-}
+  .home-page-section2-title {
+    font-size: 41px !important;
+  }
   /* SECTION 3 */
 
   .home-page-homeSection3 {
@@ -2150,14 +2042,12 @@ section 2 css start============
   }
 }
 
-
-
-@media screen and (max-width: 900px){
-  .home-page-homeSection3Container{
+@media screen and (max-width: 900px) {
+  .home-page-homeSection3Container {
     grid-template-columns: auto;
   }
 
-  .home-page-section6-grid{
+  .home-page-section6-grid {
     flex-wrap: wrap;
   }
 }
