@@ -1070,7 +1070,43 @@
 }
 
 
+/* peach */
 
+.resource-theme-peach-award {
+    background-color: #fffafb;
+    border-color: rgba(254, 216, 218, 0.2);
+    border-top-color: var(--color-peach);
+}
+
+.resource-theme-peach-award::after {
+    background: radial-gradient(
+        circle,
+        var(--color-peach) 0%,
+        transparent 70%
+    );
+}
+
+.resource-theme-peach-award .resource-glow-icon-wrapper {
+    background-color: #fae1e2;
+    color: #d9777f;
+}
+
+.resource-theme-peach-award .resource-glow-year {
+    background-color: #fff1f2;
+    color: #c76b73;
+}
+
+.resource-theme-peach-award h3 {
+    color: #9a4f57;
+}
+
+.resource-theme-peach-award p {
+    color: #b06a72;
+}
+
+.resource-theme-peach-award:hover {
+    box-shadow: 0 20px 40px rgba(235, 165, 168, 0.2);
+}
 /* navyyy */
 
 .resource-theme-navy-award {
@@ -1108,8 +1144,6 @@
 .resource-theme-navy-award:hover {
     box-shadow: 0 20px 40px rgba(11, 31, 59, 0.15);
 }
-
-
 /* lavender */
 .resource-theme-lavender-award {
     background-color: #faf7ff;
