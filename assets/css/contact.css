@@ -5,7 +5,7 @@
     --contact-accent: #0a2140;
     --contact-accent-light: rgba(10, 33, 64, 0.08);
     --contact-accent-glow: rgba(10, 33, 64, 0.18);
-    --contact-cyan: #068cc1;
+    --contact-cyan: #688efb;
     --contact-text-primary: #0a2140;
     --contact-text-muted: #5a6a7e;
     --contact-border: rgba(10, 33, 64, 0.1);
@@ -31,9 +31,9 @@
 /* ---- Hero Section ---- */
 .contact-hero-section {
     padding: 160px 0 100px;
-    background:
+    /* background:
         radial-gradient(ellipse at 80% 0%, rgba(6, 140, 193, 0.08) 0%, transparent 60%),
-        #f4f7f9;
+        #f4f7f9; */
     position: relative;
     flex: 1;
 }
@@ -63,7 +63,7 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: var(--contact-cyan);
+    color: #688efb;
     margin-bottom: 28px;
     text-transform: uppercase;
     font-family: "Manrope", sans-serif;
@@ -227,79 +227,6 @@
     min-height: 120px;
 }
 
-/* ---- Custom Form Controls Added For Selection Menus ---- */
-.select-wrapper {
-    position: relative;
-    width: 100%;
-}
-
-.select-wrapper select {
-    width: 100%;
-    background: var(--contact-input-bg);
-    border: 1px solid rgba(10, 33, 64, 0.14);
-    border-radius: 10px;
-    padding: 12px 16px;
-    color: var(--contact-text-primary);
-    font-family: "Manrope", sans-serif;
-    font-size: 15px;
-    outline: none;
-    cursor: pointer;
-    appearance: none;
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    transition: all 0.25s ease;
-}
-
-.select-wrapper select:focus {
-    border-color: var(--contact-cyan);
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(6, 140, 193, 0.12);
-}
-
-/* Dropdown arrow vector indicator */
-.select-wrapper::after {
-    content: '';
-    position: absolute;
-    right: 16px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 10px;
-    height: 6px;
-    background-color: var(--contact-text-muted);
-    clip-path: polygon(100% 0, 0 0, 50% 100%);
-    pointer-events: none;
-}
-
-/* ---- Inline Checkbox Structures ---- */
-.form-checkbox-container {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-top: 4px;
-}
-
-.form-checkbox-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.form-checkbox-row input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--contact-cyan);
-    cursor: pointer;
-}
-
-.form-checkbox-row label {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--contact-text-primary);
-    font-family: "Manrope", sans-serif;
-    cursor: pointer;
-    user-select: none;
-}
-
 /* ---- Submit Button ---- */
 .contact-submit-btn {
     margin-top: 8px;
@@ -337,63 +264,14 @@
 }
 
 /* ---- Responsive ---- */
-@media (min-width: 801px) and (max-width: 1204px) {
-    .contact-layout{
-        flex-direction: column;
-    }
-    .contact-container {
-        max-width: 95%;
-        padding: 0 4%;
-    }
-
+@media (max-width: 1024px) {
     .contact-layout {
-        gap: 40px;
+        flex-direction: column;
+        gap: 50px;
     }
 
     .contact-title {
-        font-size: 40px;
-    }
-
-    .contact-form-card {
-        padding: 36px;
-    }
-}
-
-/* Small Tablets / Large Mobile Devices (501px to 800px) */
-@media (min-width: 501px) and (max-width: 800px) {
-    .contact-hero-section {
-        padding-top: 130px;
-        padding-bottom: 80px;
-    }
-
-    .contact-layout {
-        flex-direction: column;
-        gap: 45px;
-    }
-
-    .contact-title {
-        font-size: 34px;
-        text-align: center;
-    }
-
-    .contact-info-text {
-        text-align: center;
-        margin-bottom: 30px;
-    }
-
-    .contact-content-side {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .contact-form-side {
-        width: 100%;
-    }
-
-    .contact-form-card {
-        padding: 32px;
+        font-size: 38px;
     }
 
     .contact-visual-decor {
@@ -401,72 +279,21 @@
     }
 }
 
-/* Extra Small Mobile Devices (0px to 500px) */
-@media screen and (min-width:0) and (max-width: 500px) {
-    .contact-form-side{
-        width: 100% !important;
-    }
+@media (max-width: 600px) {
     .contact-hero-section {
         padding-top: 110px;
-        padding-bottom: 50px;
-    }
-
-    .contact-layout {
-        flex-direction: column;
-        gap: 35px;
-    }
-
-    .contact-content-side {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .contact-tag {
-        margin-bottom: 18px;
+        padding-bottom: 60px;
     }
 
     .contact-title {
-        font-size: 28px;
-        text-align: center;
-        line-height: 1.2;
-    }
-
-    .contact-info-text {
-        text-align: center;
-        font-size: 15px;
-        margin-bottom: 20px;
-    }
-
-    .contact-form-side {
-        width: 100%;
-    }
-
-    .contact-form-card {
-        padding: 20px;
-        border-radius: 16px;
+        font-size: 30px;
     }
 
     .form-row {
         flex-direction: column;
-        gap: 14px;
-    }
-    
-    .contact-form {
-        gap: 16px;
     }
 
-    .form-checkbox-container {
-        gap: 14px;
-    }
-
-    .contact-submit-btn {
-        width: 100%;
-        padding: 14px 20px;
-    }
-
-    .contact-visual-decor {
-        display: none;
+    .contact-form-card {
+        padding: 24px;
     }
 }
