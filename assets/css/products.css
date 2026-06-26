@@ -1997,3 +1997,8 @@ textarea {
     padding: 10px;
     border-radius: 10px;
 }
+
+
+.product-page-section2_panel_label{
+    display: none;
+}

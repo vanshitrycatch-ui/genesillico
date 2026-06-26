@@ -5,7 +5,7 @@
     --contact-accent: #0a2140;
     --contact-accent-light: rgba(10, 33, 64, 0.08);
     --contact-accent-glow: rgba(10, 33, 64, 0.18);
-    --contact-cyan: #068cc1;
+    --contact-cyan: #688efb;
     --contact-text-primary: #0a2140;
     --contact-text-muted: #5a6a7e;
     --contact-border: rgba(10, 33, 64, 0.1);
@@ -31,9 +31,9 @@
 /* ---- Hero Section ---- */
 .contact-hero-section {
     padding: 160px 0 100px;
-    background:
+    /* background:
         radial-gradient(ellipse at 80% 0%, rgba(6, 140, 193, 0.08) 0%, transparent 60%),
-        #f4f7f9;
+        #f4f7f9; */
     position: relative;
     flex: 1;
 }
@@ -63,7 +63,7 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: var(--contact-cyan);
+    color: #688efb;
     margin-bottom: 28px;
     text-transform: uppercase;
     font-family: "Manrope", sans-serif;
