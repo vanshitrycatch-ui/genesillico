@@ -296,4 +296,7 @@
     .contact-form-card {
         padding: 24px;
     }
+    .contact-form-side{
+        width: 100%;
+    }
 }
