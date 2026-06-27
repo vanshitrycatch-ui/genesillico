@@ -43,7 +43,7 @@ label {
   visibility: visible;
 }
 
-.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal-stagger > * {
   opacity: 0;
   transform: translateY(20px);
   transition:
@@ -51,7 +51,8 @@ label {
     transform 0.6s ease-out;
 }
 
-.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger>* {
+.home-page-gs-reveal.home-page-gs-reveal-active.home-page-gs-reveal-stagger
+  > * {
   opacity: 1;
   transform: translateY(0);
 }
@@ -87,11 +88,13 @@ label {
 .home-page-bgOverlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,
-      rgba(36, 58, 110, 0.9) 0%,
-      rgba(36, 58, 110, 0.75) 25%,
-      rgba(36, 58, 110, 0.4) 50%,
-      rgba(36, 58, 110, 0) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(36, 58, 110, 0.9) 0%,
+    rgba(36, 58, 110, 0.75) 25%,
+    rgba(36, 58, 110, 0.4) 50%,
+    rgba(36, 58, 110, 0) 100%
+  );
   z-index: 1;
 }
 
@@ -226,7 +229,7 @@ section 2 css start============
   line-height: 1.15;
   font-weight: 300;
   text-align: center;
-  color: var(--text-dark);
+color: var(--text-dark);
   max-width: 1200px;
   margin: 0 auto 30px;
 }
@@ -322,7 +325,7 @@ section 2 css start============
 }
 
 .home-page-cardFourth-cyan {
-  border: 1px solid var(--color-dark-aqua);
+  border: 1px solid var( --color-dark-aqua);
   background: rgba(84, 201, 255, 0.069);
 }
 
@@ -339,11 +342,13 @@ section 2 css start============
 .home-page-section2-bottom {
   margin-top: 50px;
   /* background: #081f4d; */
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   color: white;
   padding: 30px 15px;
   border-radius: 24px;
@@ -358,11 +363,13 @@ section 2 css start============
 
 .home-page-homeSection3 {
   padding: 100px;
-  background: linear-gradient(90deg,
-      #081d4f 0%,
-      #1f3774 45%,
-      #5365b7 80%,
-      #b29be8 100%);
+  background: linear-gradient(
+    90deg,
+    #081d4f 0%,
+    #1f3774 45%,
+    #5365b7 80%,
+    #b29be8 100%
+  );
   overflow: hidden;
 }
 
@@ -731,9 +738,9 @@ section 2 css start============
 .home-page-node2 {
   right: 28px;
   top: 12px;
-  background: var(--color-peach);
+  background: var( --color-peach);
   box-shadow:
-    0 0 10px var(--color-peach),
+    0 0 10px var( --color-peach),
     0 0 20px #fd7cd4,
     0 0 40px rgba(253, 124, 212, 0.8);
 }
@@ -777,9 +784,11 @@ section 2 css start============
 
   border: 2px solid var(--color-periwinkle);
 
-  background: radial-gradient(circle,
-      rgba(50, 100, 255, 0.25),
-      rgba(0, 0, 0, 0.9));
+  background: radial-gradient(
+    circle,
+    rgba(50, 100, 255, 0.25),
+    rgba(0, 0, 0, 0.9)
+  );
 
   box-shadow: 0 0 50px rgba(79, 132, 255, 0.4);
 }
@@ -872,7 +881,6 @@ section 2 css start============
 }
 
 @keyframes pulseParticle {
-
   0%,
   100% {
     transform: scale(1);
@@ -1023,12 +1031,14 @@ section 2 css start============
 
   border-radius: inherit;
   filter: blur(2px);
-  background: conic-gradient(from 0deg,
-      transparent,
-      #4ed9c7,
-      #7f97ff,
-      #4ed9c7,
-      transparent);
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    #4ed9c7,
+    #7f97ff,
+    #4ed9c7,
+    transparent
+  );
 
   animation: rotateBorder 3s linear infinite;
 
@@ -1248,7 +1258,7 @@ section 2 css start============
 }
 
 .home-page-section5-blue {
-  background: var(--color-periwinkle);
+  background:var(--color-periwinkle);
 }
 
 .home-page-section5-pink {
@@ -1259,7 +1269,7 @@ section 2 css start============
   margin-bottom: 22px;
 }
 
-.home-page-section5-green+.home-page-section5-count {
+.home-page-section5-green + .home-page-section5-count {
   color: #13c391;
 }
 
@@ -1288,190 +1298,6 @@ section 2 css start============
 }
 
 /* =================================================setion 5 css end ========================================*/
-
-
-/* ====================blog start================================= */
-
-/* SECTION */
-.blog-wrapper {
-  width: 100%;
-  margin: auto;
-  background-color: #f3f4f5;
-  padding: 100px;
-}
-
-
-
-.blog-section {
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
-  gap: 28px;
-}
-
-/* CARD */
-
-.blog-card {
-  text-decoration: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  background: #fff;
-
-  border: 1px solid #e8edf7;
-
-  border-radius: 20px;
-
-  padding: 35px;
-
-  transition: .35s;
-
-  position: relative;
-
-  overflow: hidden;
-}
-
-
-/* Top Accent */
-
-.blog-card::before {
-
-  content: "";
-
-  position: absolute;
-
-  top: 0;
-  left: 0;
-
-  width: 100%;
-  height: 5px;
-
-  background: linear-gradient(90deg,
-      var(--color-dark-aqua),
-      var(--color-periwinkle),
-      var(--color-dark-lavender));
-}
-
-.blog-meta {
-  /* display:flex; */
-  /* flex-direction: column; */
-  align-items: center;
-  /* justify-content: center; */
-  gap: 10px;
-  margin-bottom: 18px;
-  flex-wrap: wrap;
-}
-
-.blog-date {
-  color: #6b7280;
-  font-size: .9rem;
-  font-weight: 500;
-}
-
-/* Hover */
-
-.blog-card:hover {
-
-  transform: translateY(-8px);
-
-  border-color: var(--color-periwinkle);
-
-  box-shadow:
-    0 20px 45px rgba(104, 142, 251, .12);
-}
-
-.blog-content {
-  width: 82%;
-}
-
-/* Category */
-
-.blog-category {
-
-  display: inline-block;
-
-  padding: 7px 16px;
-
-  background: rgba(179, 247, 255, .45);
-
-  color: var(--text-dark);
-
-  border-radius: 40px;
-
-  font-size: .85rem;
-
-  font-weight: 600;
-
-  margin-bottom: 18px;
-}
-
-/* Heading */
-
-.blog-content h3 {
-
-  color: var(--text-dark);
-
-  font-size: 1.6rem;
-
-  line-height: 1.35;
-
-  margin-bottom: 14px;
-}
-
-/* Text */
-
-.blog-content p {
-
-  color: #60708b;
-
-  line-height: 1.7;
-
-  font-size: 1rem;
-}
-
-/* Arrow */
-
-.blog-arrow {
-
-  width: 58px;
-  height: 58px;
-
-  border-radius: 50%;
-
-  background: #f4f7fc;
-
-  border: 1px solid #dbe5f5;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  color: var(--color-periwinkle);
-
-  font-size: 30px;
-
-  transition: .35s;
-}
-
-.blog-card:hover .blog-arrow {
-
-  background: var(--color-periwinkle);
-
-  color: #fff;
-
-  transform: translateX(6px);
-}
-
-/* Responsive */
-
-@media(max-width:768px) {
-
- 
-
-}
-
-/* ====================blog end =================================*/
 
 /* =================================================setion 6 css start ========================================*/
 
@@ -1705,7 +1531,6 @@ section 2 css start============
   .home-page-explore-btn {
     font-size: 14px;
   }
-
   /* modal */
   /* .close-modal {
         top: 15px;
@@ -1895,81 +1720,7 @@ section 2 css start============
     padding: 20px;
   }
 
-  /* blog */
-
-  /* ================= BLOG SECTION ================= */
-
-  .blog-wrapper {
-    padding: 60px 20px;
-  }
-
-  .blog-section {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .blog-card {
-    padding: 24px;
-    border-radius: 18px;
-  }
-
-  .blog-content {
-    width: 100%;
-  }
-
-  .blog-meta {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 14px;
-    flex-wrap: wrap;
-  }
-
-  .blog-category {
-    font-size: 12px;
-    padding: 6px 12px;
-    margin-bottom: 0;
-  }
-
-  .blog-date {
-    font-size: 12px;
-  }
-
-  .blog-content h3 {
-    font-size: 1.1rem;
-    line-height: 1.35;
-    margin-bottom: 12px;
-  }
-
-  .blog-content p {
-    font-size: 14px;
-    line-height: 1.7;
-  }
-
-  .blog-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
-  }
-
-  .blog-arrow {
-    width: 50px;
-    height: 50px;
-    font-size: 24px;
-    align-self: flex-end;
-  }
-
-  /* Section Heading */
-
-  .home-page-section6-header {
-    margin-bottom: 30px;
-  }
-
-  .home-page-section6-header span {
-    font-size: 12px;
-    letter-spacing: 1px;
-  }
-
+  /* SECTION 6 */
 
   /* SECTION 6 */
 
@@ -2025,11 +1776,9 @@ section 2 css start============
     padding-left: 40px;
     max-width: 85%;
   }
-
   .home-page-hero-tag {
     font-size: 16px !important;
   }
-
   .home-page-heroContent h1 {
     font-size: 40px;
   }
@@ -2046,7 +1795,6 @@ section 2 css start============
   .home-page-hero-tag {
     font-size: 17px;
   }
-
   /* SECTION 2 */
 
   .home-page-homeSection2 {
@@ -2056,15 +1804,12 @@ section 2 css start============
   .home-page-section2-title {
     font-size: 40px;
   }
-
   .home-page-platform-content {
     display: block;
   }
-
   .home-page-banner-content span {
     font-size: 20px;
   }
-
   .home-page-section2-bottom {
     font-size: 21px;
     padding: 20px 10px;
@@ -2073,11 +1818,9 @@ section 2 css start============
   .home-page-statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
-
   .home-page-section2-title {
     font-size: 41px !important;
   }
-
   /* SECTION 3 */
 
   .home-page-homeSection3 {
@@ -2188,27 +1931,7 @@ section 2 css start============
     }
   }
 
-  /* blog */
-  .blog-wrapper{
-    padding: 80px 40px;
-  }
-   .blog-card {
-
-    flex-direction: column;
-
-    align-items: flex-start;
-
-    gap: 25px;
-  }
-
-  .blog-content {
-
-    width: 100%;
-  }
-
-  .blog-arrow {
-    align-self: flex-end;
-  }
+  /* SECTION 6 */
 
   /* SECTION 6 */
 
