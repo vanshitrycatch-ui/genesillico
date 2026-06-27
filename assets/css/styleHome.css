@@ -406,60 +406,6 @@ section 2 css start============
   line-height: 1.8;
 }
 
-/* =========================
-   SECTION 3 BULLETS
-========================= */
-
-/* .home-page-homeSection3bullets {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin: 30px 0 40px;
-}
-
-.home-page-homeSection3Bullet {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.home-page-homeSection3Bullet p {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 18px;
-  line-height: 1.5;
-} */
-
-/* DOTS */
-
-/* .home-page-bulletDot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  flex-shrink: 0;
-} */
-
-/* COLORS */
-
-/* .home-page-dotMint {
-  background: var(--color-aqua);
-  box-shadow: 0 0 10px rgba(142, 245, 232, 0.8);
-}
-
-.home-page-dotBlue {
-  background: var(--color-periwinkle);
-  box-shadow: 0 0 10px rgba(110, 139, 255, 0.8);
-}
-
-.home-page-dotPurple {
-  background: var(--color-lavender);
-  box-shadow: 0 0 10px rgba(198, 155, 255, 0.8);
-}
-
-.home-page-dotCyan {
-  background: var(--color-green);
-  box-shadow: 0 0 10px rgba(167, 245, 255, 0.8);
-} */
 
 .home-page-homeSection3Btn {
   position: relative;
@@ -1785,28 +1731,9 @@ section 2 css start============
    font-size: 10px;
   }
 
-  /* SECTION 3 BULLETS */
 
-  /* .home-page-homeSection3bullets {
-    margin: 25px 0 35px;
-    align-items: flex-start;
-  }
 
-  .home-page-homeSection3Bullet {
-    gap: 10px;
-    text-align: left;
-  }
 
-  .home-page-homeSection3Bullet p {
-    font-size: 15px;
-    line-height: 1.5;
-  }
-
-  .home-page-bulletDot {
-    width: 8px;
-    height: 8px;
-    margin-top: 7px;
-  } */
 
   .home-page-homeSection3Btn {
     width: 80%;
