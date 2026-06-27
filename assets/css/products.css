@@ -507,10 +507,12 @@ textarea {
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
     .product-page-products_section1 {
+            /* min-height: 650px; */
         flex-direction: column;
-        padding: 80px 40px;
+        padding: 160px 40px;
         gap: 50px;
         text-align: center;
+        
     }
 
     .product-page-products_section1_left,
@@ -529,6 +531,7 @@ textarea {
         max-width: 700px;
         margin: auto;
         text-align: left;
+        font-size: 17px !important;
     }
 
     .products_section1 button {
@@ -538,7 +541,11 @@ textarea {
     /* Section 3 */
 
     .product-page-section3 {
-        padding: 90px 0;
+        padding: 80px 40px;
+    }
+    .product-page-section3_description{
+        text-align: left;
+        font-size: 18px !important;
     }
 
     .product-page-section3_container {
@@ -551,6 +558,8 @@ textarea {
 
     .product-page-section3_title {
         font-size: 48px;
+        text-align: left;
+    
     }
 
     .product-page-section3_cards {
@@ -612,6 +621,7 @@ textarea {
 
     .product-page-products_section1_left h1 {
         font-size: 34px;
+        text-align: left;
         line-height: 1.15;
         letter-spacing: 0;
     }
@@ -619,6 +629,8 @@ textarea {
     .product-page-product_sec1_p {
         font-size: 15px;
         max-width: 100%;
+        text-align: left;
+
     }
 
     .products_section1 button {
@@ -641,10 +653,13 @@ textarea {
 
     .product-page-section3_title {
         font-size: 32px;
+        text-align: left;
     }
 
     .product-page-section3_description {
         font-size: 15px;
+        text-align: left;
+
     }
 
     .product-page-section3_cards {
@@ -870,7 +885,8 @@ textarea {
 .product-page-section4_card_title {
     font-size: 20px;
     margin-bottom: 7px;
-    font-family: "TeX Gyre Pagella", serif;
+     font-family: "Manrope", sans-serif !important;
+    
 }
 
 .product-page-section4_card_text {
@@ -878,7 +894,7 @@ textarea {
     line-height: 1.5;
     color: #586171;
     flex-grow: 1;
-    font-family: "TeX Gyre Pagella", serif;
+   font-family: "Manrope", sans-serif !important;
 
 }
 
@@ -958,7 +974,7 @@ textarea {
     }
 
     .product-page-section4_title {
-        font-size: 38px;
+        font-size: 29px !important;
         line-height: 1.1;
         margin-bottom: 20px;
     }
@@ -989,8 +1005,9 @@ textarea {
     }
 
     .product-page-section4_card_title {
-        font-size: 26px;
+        font-size: 22px;
         margin-bottom: 12px;
+        
     }
 
     .product-page-section4_card_text {
@@ -1728,7 +1745,7 @@ textarea {
 /* ── Tablet & Small Laptops (1024px and below) ── */
 @media screen and (max-width: 1024px) {
     .product-page-section2 {
-        padding: 80px 60px;
+        padding: 80px 40px;
     }
 
     .product-page-section3_container{
@@ -1790,8 +1807,12 @@ textarea {
 
 /* ── Tablet (800px and below) ── */
 @media screen and (max-width: 800px) {
-    .product-page-section2_container {
+    /* .product-page-section2_container {
         padding: 0 40px;
+    } */
+
+    .product-page-section2_inner{
+        padding: 10px 0 20px;
     }
 
     .product-page-section2_title {
@@ -1799,8 +1820,15 @@ textarea {
     }
 
     .product-page-section2_panel_title {
-        font-size: 32px;
+        font-size: 31px;
     }
+    .product-page-section2_panel_description{
+        text-align: left;
+        font-size: 16px !important;
+    }
+    /* .product-page-section2_panel video{
+        padding: 25px;
+    } */
 }
 
 /* ── Mobile (500px and below) ── */
@@ -1819,10 +1847,14 @@ textarea {
 
     .product-page-section2_feature {
         padding: 22px 10px;
+        column-gap: 2px;
     }
 
     .product-page-section2_panel_title {
         font-size: 26px;
+        text-align: left;
+        padding: 10px;
+        margin-bottom: 5px;
     }
 
     .product-page-section2_tabs {
@@ -1865,6 +1897,9 @@ textarea {
     }
     .product-page-section2_panel_description{
         font-size: 15px;
+        text-align: left;
+        padding: 10px;
+        margin-bottom: 10px;
     }
 }
 

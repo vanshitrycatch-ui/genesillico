@@ -158,17 +158,16 @@ p {
 }
 
 .card h3 {
-  font-size: 24px;
+  font-size: 23px;
   font-weight: 700;
   margin-bottom: 10px;
-  /* font-family: "TeX Gyre Pagella", serif; */
-  font-family: "Manrope", sans-serif;
+  font-family: "Manrope", sans-serif !important;
 
 }
 
 
 .card p {
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.5;
   color: #1f2228;
   font-family: "Manrope", sans-serif;
@@ -345,23 +344,6 @@ p {
   }
 }
 
-@media screen and (max-width: 500px) {
-  h1,
-  h2 {
-    font-size: 32px !important;
-  }
-  h3{
-    font-size: 26px;
-  }
-  .home-page-access-btn {
-    width: 100%;
-    padding: 16px;
-  }
-  .home-page-hero-tag {
-    font-size: 11px;
-    padding: 8px 14px;
-  }
-}
 
 .home-page-access-btn {
   position: relative;
@@ -472,7 +454,7 @@ p {
 
 .home-page-homeSection3Btn {
   position: relative;
-  margin-top: 15px;
+  margin-top: 30px;
   padding: 15px 35px;
   border-radius: 50px;
   border: 1px solid #42ff9e;
@@ -538,3 +520,22 @@ p {
     width: 80%;
     padding: 10px;
   } */
+
+  @media screen and (max-width: 500px) {
+  h1,
+  h2 {
+    font-size: 32px !important;
+  }
+  h3{
+    font-size: 26px;
+  }
+  .home-page-access-btn {
+    width: 100%;
+    padding: 16px;
+  }
+  .home-page-hero-tag {
+    font-size: 11px;
+    padding: 8px 14px;
+
+  }
+}

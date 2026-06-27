@@ -124,7 +124,7 @@ label {
   font-size: 18px;
   line-height: 1.8;
   letter-spacing: 0;
-  margin-top: 25px;
+  margin-top: 5px;
 }
 
 .home-page-tagDot {
@@ -140,6 +140,14 @@ label {
   display: flex;
   gap: 15px;
   margin-top: 30px;
+}
+.home-page-hero-h2{
+  font-size: 21px !important;
+    color: white;
+    font-family: "Manrope", sans-serif !important;
+    margin-top: 25px;
+    font-weight: 500;
+    letter-spacing: 1px;
 }
 
 /* ================= VIDEO MODAL ================= */
@@ -271,7 +279,7 @@ color: var(--text-dark);
   font-size: 14px;
   margin-bottom: 20px;
   font-weight: 300;
-  font-family: "Manrope", sans-serif;
+  font-family: "Manrope", sans-serif !important; 
 }
 
 .home-page-stat-card p {
@@ -398,7 +406,7 @@ color: var(--text-dark);
 }
 
 .home-page-homeSection3Text {
-  margin-top: 30px;
+  margin-top: 20px;
   max-width: 600px;
   color: rgba(255, 255, 255, 0.688);
   font-size: 18px;
@@ -409,7 +417,7 @@ color: var(--text-dark);
    SECTION 3 BULLETS
 ========================= */
 
-.home-page-homeSection3bullets {
+/* .home-page-homeSection3bullets {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -427,20 +435,20 @@ color: var(--text-dark);
   color: rgba(255, 255, 255, 0.9);
   font-size: 18px;
   line-height: 1.5;
-}
+} */
 
 /* DOTS */
 
-.home-page-bulletDot {
+/* .home-page-bulletDot {
   width: 10px;
   height: 10px;
   border-radius: 50%;
   flex-shrink: 0;
-}
+} */
 
 /* COLORS */
 
-.home-page-dotMint {
+/* .home-page-dotMint {
   background: var(--color-aqua);
   box-shadow: 0 0 10px rgba(142, 245, 232, 0.8);
 }
@@ -458,7 +466,7 @@ color: var(--text-dark);
 .home-page-dotCyan {
   background: var(--color-green);
   box-shadow: 0 0 10px rgba(167, 245, 255, 0.8);
-}
+} */
 
 .home-page-homeSection3Btn {
   position: relative;
@@ -975,7 +983,9 @@ color: var(--text-dark);
 .home-page-banner-content p {
   color: #d4d9e8;
 }
-
+.home-page-banner-content sup{
+    font-size: 14px;
+}
 .home-page-platform-content {
   display: flex;
   align-items: center;
@@ -1089,6 +1099,10 @@ color: var(--text-dark);
   margin-bottom: 60px;
 }
 
+.home-page-tag{
+  color: var(--color-green);
+  font-size: 16px;
+}
 .home-page-section5-heading {
   max-width: 1100px;
   line-height: 1.05;
@@ -1133,7 +1147,8 @@ color: var(--text-dark);
 .home-page-section5-title h3 {
   font-size: 18px;
   color: #0d224c;
-  font-weight: 600;
+  font-weight: 700;
+   font-family: "Manrope", sans-serif !important;
   margin: 0;
   transition:
     color 0.35s ease,
@@ -1163,9 +1178,9 @@ color: var(--text-dark);
 
 .home-page-section5-panel p {
   padding: 0 0 18px;
-  font-size: 16 px;
+  font-size: 16px;
   line-height: 1.8;
-  color: #51617f;
+  color: #404d67;
   max-width: 90%;
 }
 
@@ -1559,6 +1574,10 @@ color: var(--text-dark);
   .home-page-stat-card h3 {
     font-size: 38px;
   }
+  .home-page-stat-card h4{
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
 
   .home-page-section2-bottom {
     font-size: 18px;
@@ -1587,10 +1606,13 @@ color: var(--text-dark);
   .home-page-homeSection3Text {
     font-size: 16px;
   }
+  .home-page-banner-content sup{
+   font-size: 10px;
+  }
 
   /* SECTION 3 BULLETS */
 
-  .home-page-homeSection3bullets {
+  /* .home-page-homeSection3bullets {
     margin: 25px 0 35px;
     align-items: flex-start;
   }
@@ -1609,7 +1631,7 @@ color: var(--text-dark);
     width: 8px;
     height: 8px;
     margin-top: 7px;
-  }
+  } */
 
   .home-page-homeSection3Btn {
     width: 80%;
@@ -1845,7 +1867,7 @@ color: var(--text-dark);
     margin: 20px 35px;
     max-width: 600px;
     color: rgba(255, 255, 255, 0.688);
-    font-size: 19px;
+    font-size: 17px !important;
   }
 
   /* SECTION 3 BULLETS */
