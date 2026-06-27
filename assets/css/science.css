@@ -2964,7 +2964,7 @@ body {
 /* 📱 BREAKPOINT 1: Compact/Vertical Mobile Interfaces (0px to 500px) */
 @media (max-width: 500px) {
   .science-page-sec-5-section {
-    padding: 3.5rem 1.25rem;
+    padding: 60px 20px;
   }
 
   .science-page-sec-5-grid-container {
@@ -3354,7 +3354,7 @@ body {
 /* 📱 BREAKPOINT 1: Compact Mobile Interfaces (0px to 500px) */
 @media (max-width: 500px) {
   .science-page-sec-6-section {
-    padding: 3.5rem 1rem;
+    padding: 60px 20px;
   }
 
   .science-page-sec-6-header {

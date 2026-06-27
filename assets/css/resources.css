@@ -481,31 +481,34 @@
     color: #047857;
 }
 
-
-/* Card 5 — black (Frontiers) */
-.resource-theme-black-profile {
-    --pub-accent: #0B1F3B;
-    --pub-shadow: rgba(5, 150, 105, 0.10);
-    --pub-border-hover: #0b1f3b86;
+/* Card  5 — Pink */
+.resource-theme-pink-profile {
+    --pub-accent: var(--color-pink);
+    --pub-shadow: rgba(240, 192, 250, 0.18);
+    --pub-border-hover: rgba(240, 192, 250, 0.6);
 }
 
-.resource-theme-black-profile .resource-feature-icon,
-.resource-theme-black-profile h3 {
-    color: #0B1F3B;
+.resource-theme-pink-profile .resource-feature-icon,
+.resource-theme-pink-profile h3 {
+    color: #a14eb9;
 }
 
-.resource-theme-black-profile::before {
-    background: linear-gradient(90deg, #0b1f3b83, #0B1F3B);
+.resource-theme-pink-profile::before {
+    background: linear-gradient(
+        90deg,
+        rgba(240, 192, 250, 0.45),
+        var(--color-pink)
+    );
 }
 
-.resource-theme-black-profile .resource-pill-tag {
-    background-color: #0b1f3b22;
-    color: #0B1F3B;
+.resource-theme-pink-profile .resource-pill-tag {
+    background-color: rgba(240, 192, 250, 0.18);
+    color: #a14eb9;
 }
 
-.resource-theme-black-profile .resource-pill-tag.resource-full-tint {
-    background-color: #d1fae5;
-    color: #0B1F3B;
+.resource-theme-pink-profile .resource-pill-tag.resource-full-tint {
+    background-color: var(--color-pink);
+    color: #7c2d8b;
 }
 
 /* ==========================================================================
@@ -996,46 +999,11 @@
    COLOR CHROMATIC PROFILES (Migrated to native border-top maps)
    ========================================================================== */
 
-/* Gold Variant */
-.resource-theme-gold-award {
-    background-color: #fffbeb;
-    border-color: rgba(251, 191, 36, 0.15);
-    border-top-color: #f59e0b;
-    /* Native border clip mapping */
-}
-
-.resource-theme-gold-award::after {
-    background: radial-gradient(circle, #fbbf24 0%, transparent 70%);
-}
-
-.resource-theme-gold-award .resource-glow-icon-wrapper {
-    background-color: #fef3c7;
-    color: #d97706;
-}
-
-.resource-theme-gold-award .resource-glow-year {
-    background-color: #fef3c7;
-    color: #b45309;
-}
-
-.resource-theme-gold-award h3 {
-    color: #78350f;
-}
-
-.resource-theme-gold-award p {
-    color: #92400e;
-}
-
-.resource-theme-gold-award:hover {
-    box-shadow: 0 20px 40px rgba(217, 119, 6, 0.12);
-}
-
-
 /* pink */
 
 .resource-theme-pink-award {
     background-color: #fff8ff;
-    border-color: rgba(240, 192, 250, 0.15);
+    border-color: rgba(240, 192, 250, 0.943);
     border-top-color: var(--color-pink);
 }
 
@@ -1250,7 +1218,7 @@
 /* Purple Variant */
 .resource-theme-purple-award {
     background-color: #faf5ff;
-    border-color: rgba(192, 132, 252, 0.15);
+    border-color: rgba(192, 132, 252, 0.487);
     border-top-color: #7c3aed;
 }
 
@@ -1944,7 +1912,7 @@
     padding: 5rem 40px;
 }
 .resource-hero-section{
-    padding: 150px 20px;
+    padding: 160px 40px;
 }
 .resource-text-center{
     text-align: left;
@@ -1957,7 +1925,7 @@
     padding: 60px 20px;
 }
 .resource-hero-section{
-    padding: 150px 20px;
+    padding: 160px 20px;
 }
 .resource-container{
     padding: 0;

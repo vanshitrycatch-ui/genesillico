@@ -1586,7 +1586,7 @@
   }
 
   .platform-page-hero-cards-section {
-    padding: 20px !important;
+    padding: 80px 40px;
   }
 
   .platform-page-hero-cards {
@@ -1680,11 +1680,11 @@
   .platform-page-section3,
   .platform-page-trust-stack,
   .platform-page-section5 {
-    padding: 100px 50px;
+    padding: 80px 40px;
   }
 
   .platform-page-hero {
-    padding: 160px ;
+    padding: 160px 100px;
   }
 
   .platform-page-timeline-card {

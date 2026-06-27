@@ -917,7 +917,7 @@
 
     .aboutHero {
         min-height: fit-content;
-        padding: 150px 20px;
+        padding: 160px 20px;
     }
 
     .aboutHero h1 {
@@ -982,7 +982,7 @@
     }
 
     .about_section4_grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: auto auto;
         gap: 20px;
     }
 
@@ -1006,13 +1006,16 @@
 ===================================================== */
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
-    .aboutHero,
+    
     .about_section2,
     .about_section3,
     .about_section4 {
         padding: 80px 40px;
     }
+    .aboutHero{
+        padding: 160px 40px;
 
+    }
     .aboutHero h1 {
         font-size: 54px;
     }
