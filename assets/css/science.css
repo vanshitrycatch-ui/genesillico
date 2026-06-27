@@ -308,7 +308,7 @@ body {
   .science-page-section-1-hero-visual {
     flex-direction: column;
     gap: 80px;
-    padding: 60px 20px;
+    /* padding: 60px 20px; */
   }
 
   .science-page-section-1-hub-container {
@@ -378,6 +378,9 @@ body {
   .science-page-section-1-twin-core {
     width: 210px;
     height: 210px;
+  }
+  .science-page-section-1-wrapper{
+    text-align: left;
   }
 }
 
@@ -557,9 +560,9 @@ body {
   font-weight: 700;
 }
 
-@media (max-width: 800px) {
+@media screen and (min-width:501px) and (max-width: 800px) {
   .science-page-video-section-wrapper {
-    padding: 60px 5%;
+    padding: 80px 40px;
   }
 
   .science-page-video-player-container {
@@ -1001,21 +1004,20 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
   }
 
   .science-page-section-1-hero-title {
     font-size: 2.4rem;
     max-width: 100%;
+    text-align: left;
   }
 
   .science-page-section-1-hero-description {
     max-width: 540px;
   }
 
-  .science-page-section-1-cta-group {
-    justify-content: center;
-  }
+
 
   .science-page-section-1-hero-visual {
     flex-direction: column;
@@ -1053,7 +1055,7 @@ body {
   .science-page-section-1-hero {
     flex-direction: column;
     justify-content: center;
-    text-align: center;
+    /* text-align: center; */
     /* padding: calc(var(--header-height) + 2rem) 1.5rem 4rem 1.5rem; */
     padding: 150px 20px;
     gap: 3.5rem;
@@ -1064,7 +1066,7 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
   }
 
   .science-page-section-1-hero-title {
@@ -1218,7 +1220,9 @@ body {
 .science-page-section-2-subtitle {
   font-size: 15px;
   line-height: 1.6;
-  color: var(--color-aqua);
+  margin-top: 20px;
+  color: #6b7a96;
+  
   /* max-width: 620px; */
 }
 
@@ -1537,11 +1541,11 @@ body {
 }
 
 /* --- 3. Stage B: Standard Tablets / Large Mobiles (501px to 800px) --- */
-@media (max-width: 800px) and (min-width: 501px) {
+@media  screen and (min-width: 501px) and (max-width: 800px){
   .science-page-section-2-wrapper {
     height: auto;
     overflow: visible;
-    padding: 5rem 5% 3rem 5%;
+    padding: 80px 40px;
   }
 
   .science-page-section-2-container {
@@ -1565,7 +1569,7 @@ body {
     /* Vertical block style layout alignment matching user blueprint */
     align-items: flex-start;
     padding: 20px;
-    max-width: 300px;
+    max-width: 400px;
     margin: auto;
   }
 
@@ -1601,10 +1605,13 @@ body {
 
 /* --- 4. Stage C: Handheld Smart Devices (0px to 500px) --- */
 @media (max-width: 500px) {
+  .science-page-video-section-wrapper {
+  padding: 60px 20px;
+  }
   .science-page-section-2-wrapper {
     height: auto;
     overflow: visible;
-    padding: 4rem 5% 3rem 5%;
+    padding: 60px 20px;
   }
 
   .science-page-section-2-title {
@@ -1637,7 +1644,7 @@ body {
     gap: 1rem;
     padding: 10px;
     width: 100%;
-    max-width: 270px;
+    max-width: 300px;
     margin: auto;
   }
 
@@ -2085,7 +2092,7 @@ body {
   }
 
   .science-page-section-3-wrapper {
-    padding: 60px 5%;
+    padding: 80px 40px;
   }
 
   .science-page-section-3-header {
@@ -2149,7 +2156,7 @@ body {
   }
 
   .science-page-section-3-wrapper {
-    padding: 50px 20px;
+    padding: 60px 20px;
   }
 
   .science-page-sec-4-deck-container {
@@ -2342,7 +2349,7 @@ body {
 }
 
 /* Tablet Range: 501px to 800px */
-@media (max-width: 800px) {
+@media screen and (min-width:501px) and (max-width: 800px) {
   .science-page-sec-4-card {
     max-width: 500px !important;
     padding: 2.5rem !important;
@@ -2497,7 +2504,7 @@ body {
 /* 📑 BREAKPOINT 2: Small Tablets / Landscape Mobile (501px to 800px) */
 @media (min-width: 501px) and (max-width: 800px) {
   .science-page-sec-4-container {
-    padding: 4rem 2rem;
+    padding:80px 40px;
     gap: 3rem;
   }
 
@@ -2518,7 +2525,7 @@ body {
     grid-template-columns: 1fr;
     text-align: center;
     gap: 5rem;
-    padding: 3rem 1rem;
+    padding: 60px 20px;
   }
 
   .science-page-sec-4-header {
@@ -2683,7 +2690,7 @@ body {
 /* 💻 BREAKPOINT 3: Large Displays to Standard Tablets (801px to 1204px) */
 @media (min-width: 801px) and (max-width: 1204px) {
   .science-page-sec-5-section {
-    padding: 4.5rem 2.5rem;
+    padding: 60px 20px;
   }
 
   .science-page-sec-5-grid-container {
@@ -2923,7 +2930,7 @@ body {
 /* 📑 BREAKPOINT 2: Medium/Small Tablets & Landscape Mobile (501px to 800px) */
 @media (min-width: 501px) and (max-width: 800px) {
   .science-page-sec-5-section {
-    padding: 4rem 2rem;
+    padding: 80px 40px;
   }
 
   .science-page-sec-5-grid-container {
@@ -3311,12 +3318,10 @@ body {
 /* 📑 BREAKPOINT 2: Small Tablets / Large Mobile (501px to 800px) */
 @media (min-width: 501px) and (max-width: 800px) {
   .science-page-sec-6-section {
-    padding: 4rem 2rem;
+    padding: 80px 40px;
   }
 
-  .science-page-sec-6-header {
-    text-align: center;
-  }
+  
 
   .science-page-sec-6-subheader {
     margin: 1rem auto 0 auto;
@@ -3782,7 +3787,7 @@ body {
 /* 📑 BREAKPOINT 2: Small Tablets / Landscape Mobile (501px to 800px) */
 @media (min-width: 501px) and (max-width: 800px) {
   .science-page-sec-7-section {
-    padding: 100px 40px;
+    padding: 80px 40px;
   }
 
   .science-page-sec-7-container {
@@ -3852,7 +3857,7 @@ body {
 /* 📱 BREAKPOINT 1: Compact/Vertical Mobile Interfaces (0px to 500px) */
 @media (max-width: 500px) {
   .science-page-sec-7-section {
-    padding: 4rem 1.25rem;
+    padding: 60px 20px;
   }
 
   .science-page-sec-7-container {

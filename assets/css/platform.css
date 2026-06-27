@@ -1440,7 +1440,7 @@
 
   .platform-page-section3-agent {
     width: 120px;
-    height: 55px;
+    height: 62px;
     font-size: 10px;
     padding: 8px;
   }
@@ -1566,6 +1566,12 @@
   .platform-page-hero-cards-section {
     padding: 60px 20px !important;
   }
+  .platform-page-trust-stack-header p{
+    font-size: 15px;
+  }
+  .platform-page-timeline-card{
+    padding: 16px 40px;
+  }
 }
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
@@ -1678,7 +1684,7 @@
   }
 
   .platform-page-hero {
-    padding: 130px 50px 100px;
+    padding: 160px ;
   }
 
   .platform-page-timeline-card {
