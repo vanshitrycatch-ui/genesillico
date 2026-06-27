@@ -135,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const tiltX = -(y - rect.height / 2) / 12;
             const tiltY = (x - rect.width / 2) / 12;
 
-            card.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.015)`;
+            // card.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.015)`;
         });
 
         // --- Active Laser Accelerator System ---
@@ -420,7 +420,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const rotateX = ((centerY - y) / centerY) * 3;
             const rotateY = ((x - centerX) / centerX) * 3;
 
-            card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+            // card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
         });
 
         card.addEventListener('mouseleave', () => {
