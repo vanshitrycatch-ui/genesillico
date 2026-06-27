@@ -1495,7 +1495,7 @@ textarea {
     grid-template-rows: auto auto;
     column-gap: 20px;
     row-gap: 4px;
-    padding: 22px 28px;
+    padding: 0 0 10px 0;
     border-bottom: 1px solid #eef2f6;
 
     margin-bottom: 16px;
