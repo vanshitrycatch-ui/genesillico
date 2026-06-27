@@ -17,39 +17,33 @@
 </head>
 
 <body>
-   <header class="gs_header">
+ <header class="gs_header">
       <div class="gs_nav_container">
         <a href="index.html" class="gs_logo">
           <img src="assets/images/logo.webp" alt="" />
         </a>
-        <a href="https://www.genesilico.ai/join-the-beta" target="_blank" rel="noopener noreferrer"
-          class="home-page-access-btn">
-          REGISTER FOR CANCERAI ACCESS
-        </a>
-        <!-- <button class="home-page-access-btn home-page-openVideoModal">
-            SEE THE DIGITAL TWIN IN ACTION
-          </button> -->
-      </div>
-    </div>
-  </section>
 
-  <!-- hero section end  -->
+        <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox" />
 
-  <!-- section 2nd start -->
+        <nav class="gs_nav_menu">
+          <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
+          <ul class="gs_nav_list">
+            <li><a href="index.html" class="gs_nav_link">HOME</a></li>
+            <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
+            <li><a href="platform.html" class="gs_nav_link">PLATFORM</a></li>
+            <li><a href="science.html" class="gs_nav_link">SCIENCE</a></li>
+            <li><a href="about.html" class="gs_nav_link">ABOUT</a></li>
+            <li><a href="resources.html" class="gs_nav_link">RESOURCES</a></li>
+          </ul>
+        </nav>
 
-  <section class="home-page-homeSection2">
-    <h2 class="home-page-section2-title home-page-gs-reveal">
-      Tests give data. Guidelines give rules.
-      <span>Neither tells you what works for this patient.</span>
-    </h2>
+        <label for="gs_menu_toggle" class="gs_hamburger_btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-    <div class="home-page-statsGrid home-page-gs-reveal">
-      <div class="home-page-stat-card home-page-cardOne-blue">
-        <h3 class="home-page-statCounter" data-target="30" data-suffix="%">
-          0%
-        </h3>
-        <h4>FIRST THERAPY FAILURE</h4>
-        <p>Nearly 1 in 3 patients endure an ineffective first therapy.</p>
+        <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
       </div>
     </header>
   <!-- hero section start -->
@@ -372,9 +366,9 @@
           </ul>
         </div>
       </div>
-    </div>
 
-      <a href="./platform.html" class="home-page-explore-btn">EXPLORE THE PLATFORM</a>
+
+    <a href="./platform.html" class="home-page-explore-btn">EXPLORE THE PLATFORM</a>
     </div>
   </section>
   <!-- section 4 end -->
@@ -820,23 +814,23 @@
         Your browser does not support the video tag.
       </video>
     </div>
-  </footer>
+    </footer>
 
-  <!-- Video Modal -->
-  <div class="home-page-video-modal" id="home-page-videoModal">
-    <div class="home-page-video-modal-content">
-      <span class="home-page-close-modal">&times;</span>
+    <!-- Video Modal -->
+    <div class="home-page-video-modal" id="home-page-videoModal">
+      <div class="home-page-video-modal-content">
+        <span class="home-page-close-modal">&times;</span>
 
-      <video id="home-page-modalVideo" controls>
-        <source src="assets/video/GS-2026-VIDEO-Tumor Drug Resistance v1.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+        <video id="home-page-modalVideo" controls>
+          <source src="assets/video/GS-2026-VIDEO-Tumor Drug Resistance v1.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
     </div>
-  </div>
-  <!-- MODAL END -->
-  <script src="./assets/Js/products.js"></script>
-  <script src="./assets/Js/home.js"></script>
-  <script src="./assets/Js/modal.js"></script>
+    <!-- MODAL END -->
+    <script src="./assets/Js/products.js"></script>
+    <script src="./assets/Js/home.js"></script>
+    <script src="./assets/Js/modal.js"></script>
 </body>
 
 </html>

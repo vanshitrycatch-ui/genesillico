@@ -1944,17 +1944,26 @@
     padding: 5rem 40px;
 }
 .resource-hero-section{
-    padding: 100px 40px;
+    padding: 150px 20px;
+}
+.resource-text-center{
+    text-align: left;
 }
 }
 
 
 @media screen and (max-width: 500px)  {
     .resource-feature-grid-section, .resource-timeline-section, .resource-awards-glow-section, .resource-staggered-insights-section{
-    padding: 5rem 10px;
+    padding: 60px 20px;
 }
 .resource-hero-section{
-    padding: 100px 10px;
+    padding: 150px 20px;
+}
+.resource-container{
+    padding: 0;
+}
+.resource-text-center{
+    text-align: left;
 }
 
 }
