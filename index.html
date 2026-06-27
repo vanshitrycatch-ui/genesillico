@@ -8,47 +8,50 @@
   <meta name="description"
     content="GeneSilico simulates cancer therapy before a single dose using digital twin technology, helping oncologists rank therapies and predict resistance." />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-
   <link rel="stylesheet" href="assets/css/styleHome.css" />
   <link rel="stylesheet" href="assets/css/ctaHome.css" />
   <link rel="stylesheet" href="assets/css/header.css" />
   <link rel="stylesheet" href="assets/css/footer.css" />
   <link rel="stylesheet" href="assets/css/products.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="stylesheet" href="assets/css/resources.css">
 </head>
 
 <body>
-  <header class="gs_header">
-    <div class="gs_nav_container">
-      <a href="index.html" class="gs_logo">
-        <img src="assets/images/logo.png" alt="" />
-      </a>
-
-      <input type="checkbox" id="gs_menu_toggle" class="gs_menu_checkbox" />
-
-      <nav class="gs_nav_menu">
-        <label for="gs_menu_toggle" class="gs_menu_close">✕</label>
-        <ul class="gs_nav_list">
-          <li><a href="index.html" class="gs_nav_link">HOME</a></li>
-          <li><a href="products.html" class="gs_nav_link">PRODUCTS</a></li>
-          <li><a href="platform.html" class="gs_nav_link">PLATFORM</a></li>
-          <li><a href="science.html" class="gs_nav_link">SCIENCE</a></li>
-          <li><a href="about.html" class="gs_nav_link">ABOUT</a></li>
-          <li><a href="resources.html" class="gs_nav_link">RESOURCES</a></li>
-        </ul>
-      </nav>
-
-      <label for="gs_menu_toggle" class="gs_hamburger_btn">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <label for="gs_menu_toggle" class="gs_menu_overlay"></label>
+   <header class="gs_header">
+      <div class="gs_nav_container">
+        <a href="index.html" class="gs_logo">
+          <img src="assets/images/logo.webp" alt="" />
+        </a>
+        <a href="https://www.genesilico.ai/join-the-beta" target="_blank" rel="noopener noreferrer"
+          class="home-page-access-btn">
+          REGISTER FOR CANCERAI ACCESS
+        </a>
+        <!-- <button class="home-page-access-btn home-page-openVideoModal">
+            SEE THE DIGITAL TWIN IN ACTION
+          </button> -->
+      </div>
     </div>
-  </header>
+  </section>
+
+  <!-- hero section end  -->
+
+  <!-- section 2nd start -->
+
+  <section class="home-page-homeSection2">
+    <h2 class="home-page-section2-title home-page-gs-reveal">
+      Tests give data. Guidelines give rules.
+      <span>Neither tells you what works for this patient.</span>
+    </h2>
+
+    <div class="home-page-statsGrid home-page-gs-reveal">
+      <div class="home-page-stat-card home-page-cardOne-blue">
+        <h3 class="home-page-statCounter" data-target="30" data-suffix="%">
+          0%
+        </h3>
+        <h4>FIRST THERAPY FAILURE</h4>
+        <p>Nearly 1 in 3 patients endure an ineffective first therapy.</p>
+      </div>
+    </header>
   <!-- hero section start -->
 
   <section class="home-page-hero">
@@ -77,16 +80,14 @@
       </p>
 
       <div class="home-page-hero-buttons">
-        <a href="mailto:info@genesilico.ai" class="home-page-access-btn">
-          REQUEST A DEMO
-        </a>
-        <a href="https://www.genesilico.ai/join-the-beta" target="_blank" rel="noopener noreferrer"
-          class="home-page-access-btn">
+        <button class="home-page-access-btn">REQUEST A DEMO</button>
+
+        <button class="home-page-access-btn">
           REGISTER FOR CANCERAI ACCESS
-        </a>
-        <!-- <button class="home-page-access-btn home-page-openVideoModal">
-            SEE THE DIGITAL TWIN IN ACTION
-          </button> -->
+        </button>
+        <button class="home-page-access-btn home-page-openVideoModal">
+          SEE THE DIGITAL TWIN IN ACTION
+        </button>
       </div>
     </div>
   </section>
@@ -151,13 +152,14 @@
       <div class="home-page-homeSection3Content home-page-gs-reveal">
         <h2 class="home-page-homeSection3Heading">
           Simulate before you treat.
-          <span>Decide with clarity.</span>
+          <span>Decide with certainty.</span>
         </h2>
 
         <p class="home-page-homeSection3Text">
           The GeneSilico Digital Twin is a continuously updated,
-          patient-specific model of the tumor. Every treatment option is
-          simulated before a decision is made.
+          patient-specific model of the tumor. Every option is simulated
+          before a decision is made and recalibrates the moment new data
+          arrives.
         </p>
 
         <!-- <div class="home-page-homeSection3bullets">
@@ -272,7 +274,7 @@
           <!-- CENTER -->
 
           <div class="home-page-homeSection3Circle">
-            <img src="assets/images/digitalTwin.png" alt="Digital Twin" class="home-page-homeSection3Body" />
+            <img src="assets/images/digitalTwin.webp" alt="Digital Twin" class="home-page-homeSection3Body" />
 
             <span class="home-page-homeSection3Particle home-page-p1"></span>
             <span class="home-page-homeSection3Particle home-page-p2"></span>
@@ -298,7 +300,8 @@
       </h2>
 
       <p>
-        Four integrated products built for every touchpoint in the cancer care journey.
+        Four integrated products built for every touchpoint in the cancer care
+        journey from the oncologist's console to the patient's hand.
       </p>
     </div>
 
@@ -356,7 +359,7 @@
       <div class="home-page-banner-content">
         <span>POWERED BY</span>
 
-        <h3>The gSage<sup>TM</sup> Platform</h3>
+        <h3>The gSage CancerAI Platform</h3>
 
         <div class="home-page-platform-content">
           <span> One secure, governed platform: </span>
@@ -369,6 +372,7 @@
           </ul>
         </div>
       </div>
+    </div>
 
       <a href="./platform.html" class="home-page-explore-btn">EXPLORE THE PLATFORM</a>
     </div>
@@ -385,8 +389,7 @@
 
       <h2 class="home-page-section5-heading">
         <span class="home-page-section5-dark">gSage</span>
-        helps anticipate challenges and
-        navigate decisions
+        helps anticipate challenges, navigate decisions, and stay prepared.
       </h2>
     </div>
     <div class="home-page-section5-content home-page-gs-reveal">
@@ -451,14 +454,14 @@
 
           <div class="home-page-section5-item">
             <button class="home-page-section5-title">
-              <h3>Identifying Additional Steps</h3>
+              <h3>Navigating Complexity</h3>
               <span class="home-page-section5-icon">+</span>
             </button>
 
             <div class="home-page-section5-panel">
               <p>
-                GAP tags surface what to order before it’s needed, UG-
-                T1A1 before sacituzumab, HbA1c before alpelisib, ranked.
+                The evidence that matters for this patient, synthesized in
+                seconds.
               </p>
             </div>
           </div>
@@ -610,9 +613,7 @@
   <!-- <section class="home-page-section6">
   
     <div class="home-page-section6-grid home-page-gs-reveal">
-      Card 1
-
-
+      <!-- Card 1 -->
       <div class="home-page-section6-card">
         <p class="home-page-section6-quote">
           For the first time, I walked into tumor board with every data source
@@ -633,7 +634,7 @@
         </div>
       </div>
 
-      Card 2
+      <!-- Card 2 -->
 
       <div class="home-page-section6-card">
         <p class="home-page-section6-quote">
@@ -655,7 +656,7 @@
         </div>
       </div>
 
-      Card 3
+      <!-- Card 3 -->
 
       <div class="home-page-section6-card">
         <p class="home-page-section6-quote">
@@ -678,7 +679,7 @@
         </div>
       </div>
     </div>
-  </section> -->
+  </section>
   <!-- ============================= section 6 end ================================ -->
   <section class="home-page-cta">
     <div class="home-page-cta-container home-page-gs-reveal">
@@ -714,7 +715,7 @@
     <div class="gs_footer_container">
       <div class="gs_footer_top">
         <div class="gs_footer_brand">
-          <img src="assets/images/logo.png" alt="" />
+          <img src="assets/images/logo.webp" alt="" />
           <p class="gs_footer_tagline">
             Cancer Therapy Simulation Before a Single Dose.
           </p>
@@ -795,6 +796,29 @@
           <a href="#">DPA</a>
         </div>
       </div>
+
+      <div class="gs_footer_bottom">
+        <p class="copyright_text">© 2026 GeneSilico. All rights Reserved.</p>
+        <div class="legal_links">
+          <a href="#">Terms</a>
+          <span class="separator">·</span>
+          <a href="#">Privacy</a>
+          <span class="separator">·</span>
+          <a href="#">DPA</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="home-page-video-modal" id="home-page-videoModal">
+    <div class="home-page-video-modal-content">
+      <span class="home-page-close-modal">&times;</span>
+
+      <video id="home-page-modalVideo" controls>
+        <source src="assets/video/GS-2026-VIDEO-Tumor Drug Resistance v1.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
     </div>
   </footer>
 
@@ -813,7 +837,6 @@
   <script src="./assets/Js/products.js"></script>
   <script src="./assets/Js/home.js"></script>
   <script src="./assets/Js/modal.js"></script>
-  <script src="./assets/Js/resources.js"></script>
 </body>
 
 </html>
