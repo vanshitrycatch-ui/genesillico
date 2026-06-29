@@ -1421,7 +1421,6 @@ textarea {
 /* Panel label */
 .product-page-section2_panel_label {
     display: inline-block;
-
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.2px;
@@ -2036,6 +2035,6 @@ textarea {
 }
 
 
-.product-page-section2_panel_label{
+/* .product-page-section2_panel_label{
     display: none;
-}
+} */
