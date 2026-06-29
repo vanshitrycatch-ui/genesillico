@@ -1211,7 +1211,7 @@ textarea {
    The heading ABOVE this is already scrolled past before sticking begins.
 ────────────────────────────────────────────────────────────────────────── */
 .product-page-section2_inner {
-    padding: 50px 0 20px;
+    padding: 20px 0 20px;
     background: #fff;
 }
 
@@ -1240,12 +1240,12 @@ textarea {
 }
 
 .product-page-section2_title_accent {
-    color:var(--color-green);
+    color:var(--color-periwinkle);
 }
 
 .product-page-section2_description {
-    color: #5f6978;
-    font-size: 15px;
+    color: #515a68;
+    font-size: 16px;
     line-height: 1.8;
     font-family: "Manrope", sans-serif;
 }

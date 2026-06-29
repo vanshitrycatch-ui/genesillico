@@ -113,7 +113,7 @@ label {
 }
 
 .home-page-heroContent span {
-  color: #B3F7FF;
+  color: var(--color-aqua);
   font-family: "Tex gyre pagella", "serif" !important;
 }
 
