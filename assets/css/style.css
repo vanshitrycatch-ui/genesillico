@@ -92,6 +92,28 @@ p {
   --background-soft: #FED8DA;
   --text-dark: #0B1F3B;
 
+  --surface: rgba(255, 255, 255, 0.05);
+    --surface-hov: rgba(255, 255, 255, 0.09);
+    --border: rgba(255, 255, 255, 0.1);
+
+  --light-bg: #f4f7ff;
+    --light-mid: #eef1fb;
+    --dark-text: #0B1F3B;
+    --mid-text: #4a5580;
+
+       --teal: #06b6d4;
+    --violet: #8b5cf6;
+        --pink: #ec4899;
+    --green: #10b981;
+     --muted: #8892b0;
+
+     --r-sm: 12px;
+    --r-md: 16px;
+    --r-lg: 24px;
+    --r-xl: 32px;
+
+    
+
    --color-aqua: #B3F7FF;
    --color-dark-aqua:#4dc8d6;
   --color-periwinkle: #688EFB;
@@ -154,7 +176,7 @@ p {
 }
 
 .card h3 {
-  font-size: 23px;
+  font-size: 20px;
   font-weight: 700;
   margin-bottom: 10px;
   font-family: "Manrope", sans-serif !important;

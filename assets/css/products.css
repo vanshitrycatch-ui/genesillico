@@ -108,7 +108,7 @@ textarea {
 
     color: #fff;
     font-size: 55px;
-     margin-top: 25px;
+    margin-top: 25px;
     /* font-size: var(--h-main); */
 
     font-weight: 100;
@@ -122,9 +122,9 @@ textarea {
 
 .product-page-product_sec1_sub-heading {
     display: block;
-  color: var(--color-aqua);
-     
-  font-family: 'Tex gyre pagella', 'serif' !important;
+    color: var(--color-aqua);
+
+    font-family: 'Tex gyre pagella', 'serif' !important;
 
 }
 
@@ -181,7 +181,7 @@ textarea {
 
 .product-page-section3_title {
     color: #fff;
-   
+
     font-weight: 300;
     line-height: 1.1;
     margin-bottom: 30px;
@@ -507,12 +507,12 @@ textarea {
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
     .product-page-products_section1 {
-            /* min-height: 650px; */
+        /* min-height: 650px; */
         flex-direction: column;
         padding: 160px 40px;
         gap: 50px;
         text-align: center;
-        
+
     }
 
     .product-page-products_section1_left,
@@ -543,7 +543,8 @@ textarea {
     .product-page-section3 {
         padding: 80px 40px;
     }
-    .product-page-section3_description{
+
+    .product-page-section3_description {
         text-align: left;
         font-size: 18px !important;
     }
@@ -559,7 +560,7 @@ textarea {
     .product-page-section3_title {
         font-size: 48px;
         text-align: left;
-    
+
     }
 
     .product-page-section3_cards {
@@ -886,8 +887,8 @@ textarea {
     font-size: 18px;
     margin-bottom: 7px;
     font-weight: 700;
-     font-family: "Manrope", sans-serif !important;
-    
+    font-family: "Manrope", sans-serif !important;
+
 }
 
 .product-page-section4_card_text {
@@ -895,7 +896,7 @@ textarea {
     line-height: 1.5;
     color: #586171;
     flex-grow: 1;
-   font-family: "Manrope", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
 }
 
@@ -1008,7 +1009,7 @@ textarea {
     .product-page-section4_card_title {
         font-size: 22px;
         margin-bottom: 12px;
-        
+
     }
 
     .product-page-section4_card_text {
@@ -1024,7 +1025,8 @@ textarea {
         font-size: 11px;
         padding: 5px 10px;
     }
-    .product-page-section3_card_title{
+
+    .product-page-section3_card_title {
         font-size: 26px;
     }
 }
@@ -1234,14 +1236,14 @@ textarea {
 }
 
 .product-page-section2_title {
-    font-size: var(--h-main);
+    font-size: 46px;
     line-height: 1.05;
     color: var(--text-dark);
-    margin-bottom: 25px;
+
 }
 
 .product-page-section2_title_accent {
-    color:var(--color-periwinkle);
+    color: var(--color-periwinkle);
 }
 
 .product-page-section2_description {
@@ -1311,7 +1313,7 @@ textarea {
 }
 
 .product-page-section2_tab_ngs .product-page-section2_tab_dot {
-    background:var( --color-dark-aqua);
+    background: var(--color-dark-aqua);
 }
 
 /* Active states — filled pill */
@@ -1329,7 +1331,7 @@ textarea {
 
 .product-page-section2_tab_digitaltwin.product-page-section2_tab_active {
     background: var(--color-periwinkle);
-    border-color:var(--color-periwinkle);
+    border-color: var(--color-periwinkle);
     color: #fff;
 }
 
@@ -1397,9 +1399,9 @@ textarea {
     padding-bottom: 10px;
     /* Reduced further to eliminate bottom space */
     will-change: transform;
-     border-radius: 24px;
-        border: 1.5px solid #d4dce8 !important;
-        padding: 20px;
+    border-radius: 24px;
+    border: 1.5px solid #d4dce8 !important;
+    padding: 20px;
 }
 
 @keyframes panelFadeIn {
@@ -1430,8 +1432,8 @@ textarea {
     font-family: "Manrope", sans-serif;
 }
 
-.product-page-green{
-    color:var(--color-green);
+.product-page-green {
+    color: var(--color-green);
 }
 
 .product-page-purple {
@@ -1748,13 +1750,14 @@ textarea {
         padding: 80px 40px;
     }
 
-    .product-page-section3_container{
+    .product-page-section3_container {
         padding: 0;
     }
 
-    .product-page-section2_left{
+    .product-page-section2_left {
         border: 0px !important;
     }
+
     /* Structural Stack: Disable sticky behaviour and allow content to flow naturally */
     .product-page-section2_panels {
         height: auto !important;
@@ -1811,7 +1814,7 @@ textarea {
         padding: 0 40px;
     } */
 
-    .product-page-section2_inner{
+    .product-page-section2_inner {
         padding: 10px 0 20px;
     }
 
@@ -1822,10 +1825,12 @@ textarea {
     .product-page-section2_panel_title {
         font-size: 31px;
     }
-    .product-page-section2_panel_description{
+
+    .product-page-section2_panel_description {
         text-align: left;
         font-size: 16px !important;
     }
+
     /* .product-page-section2_panel video{
         padding: 25px;
     } */
@@ -1884,18 +1889,20 @@ textarea {
         padding: 10px;
         font-size: 12px;
     }
-    .product-page-section2_inner{
+
+    .product-page-section2_inner {
         padding: 0 0 20px;
     }
 
-    .product-page-section3{
+    .product-page-section3 {
         padding: 70px 20px;
     }
 
-    .product-page-products_section1{
+    .product-page-products_section1 {
         padding: 150px 20px !important;
     }
-    .product-page-section2_panel_description{
+
+    .product-page-section2_panel_description {
         font-size: 15px;
         text-align: left;
         padding: 10px;
@@ -1973,14 +1980,12 @@ textarea {
     content: "";
     position: absolute;
     inset: -50%;
-    background: conic-gradient(
-        from 0deg,
-        #f4fafc,
-        var(--video-border),
-        #d4dce8,
-        var(--video-border),
-        #e2e8f0
-    );
+    background: conic-gradient(from 0deg,
+            #f4fafc,
+            var(--video-border),
+            #d4dce8,
+            var(--video-border),
+            #e2e8f0);
     animation: rotateBorder 6s linear infinite;
 }
 
@@ -2016,19 +2021,19 @@ textarea {
     overflow: hidden;
 } */
 
-.product-page-section2_right video.no-border{
+.product-page-section2_right video.no-border {
     border: 0;
 }
 
 
-.product-page-section2-new{
+.product-page-section2-new {
     border: 0;
     column-gap: 10px;
     margin: 0;
     padding: 5px;
 }
 
-.product-page-section2-block{
+.product-page-section2-block {
     /* border: 1px solid #eef2f6; */
     border: 1px solid #d4dce8;
     padding: 10px;
