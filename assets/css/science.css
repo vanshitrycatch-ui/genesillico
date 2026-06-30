@@ -1771,6 +1771,19 @@
 
 /* ─── RESPONSIVE: 501–800 ─── */
 @media (min-width: 501px) and (max-width: 800px) {
+
+.sci-page-section2-grid{
+        grid-template-columns: repeat(2, 1fr) !important;
+}
+
+.sci-page-section2{
+        padding: 80px 40px !important;
+
+}
+.science-page-peer-top-row{
+        grid-template-columns: 1fr ;
+}
+
     .science-page-nav-links {
         display: none;
     }
@@ -1861,6 +1874,9 @@
 /* ─── RESPONSIVE: 0–500 ─── */
 @media (max-width: 500px) {
 
+    .science-page-report-grid{
+        grid-template-columns: repeat(1, 1fr) !important;
+    }
     .sci-page-section2-grid {
         grid-template-columns: repeat(1, 1fr) !important;
     }
@@ -1868,7 +1884,9 @@
     .sci-page-section2 {
         padding: 60px 20px !important;
     }
-
+    .science-page-report-section{
+        padding: 60px 20px !important;
+    }
 
 
     .science-page-hero,
@@ -1881,8 +1899,9 @@
     .science-page-pathway,
     .science-page-peer,
     .science-page-cta {
-        padding: 50px 20px;
+        padding: 60px 20px;
     }
+
 
     .science-page-hero {
         padding: 120px 20px 50px 20px;
@@ -2544,17 +2563,23 @@
 
 }
 
-@media(max-width:768px) {
+@media screen and (min-width:501px ) and (max-width:800px) {
+    .science-page-ranking , .science-page-patient , .science-page-scoring , .science-page-loop , .science-page-flow{
+        padding: 80px 40px !important;
+    }
 
     .science-page-report-section {
 
-        padding: 70px 22px;
+        padding: 80px 40px;
 
+    }
+    .science-page-hero{
+        padding: 160px 100px;
     }
 
     .science-page-report-grid {
 
-        grid-template-columns: 1fr;
+        grid-template-columns:2, 1fr;
 
     }
 
