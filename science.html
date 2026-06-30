@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeneSilico · The Science Behind the Cancer Digital Twin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/science.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/ctaHome.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/styleHome.css">
+
+
+
+</head>
+
+<body>
+
+  <!-- ─── S1: HERO ─── -->
+  <section class="science-page-hero">
+    <div class="science-page-hero-inner">
+      <div class="science-page-hero-content science-page-fade-up">
+        
+        <h1>The <span class="science-page-highlight-teal">science</span> behind the<br>Cancer Digital Twin</h1>
+        <p class="science-page-hero-desc">A working model of this patient’s cancer, built before the first dose.
+          GeneSilico turns
+          every available input (molecular, pathological, radiological, and clinical) into one computational picture,
+          then reasons over it to surface therapies matched to their own biology and the evidence.</p>
+        <!-- <div class="science-page-hero-btns">
+          <a href="#" class="science-page-btn science-page-btn-primary">Request a Demo</a>
+          <a href="#" class="science-page-btn science-page-btn-outline">See how it works</a>
+        </div> -->
+      </div>
+      <div class="science-page-hero-diagram science-page-fade-up" style="transition-delay:0.15s">
+        <div class="science-page-tumor-wrap">
+          <div class="science-page-dashed-ring"></div>
+          <img class="science-page-tumor-svg" src="assets/images/art-web-science-hero.webp" alt="">
+          <div class="science-page-diagram-labels">
+            <div class="science-page-d-label science-page-top-left">
+              Drivers &amp; Alterations
+              <div class="science-page-d-connector"><span class="science-page-line"></span><span
+                  class="science-page-dot"></span></div>
+              <span>What is driving<br>this tumor?</span>
+            </div>
+            <div class="science-page-d-label science-page-top-right">
+              <div class="science-page-d-connector"><span class="science-page-dot"></span><span
+                  class="science-page-line"></span></div>
+              Resistance Programs
+              <span>How can the tumor<br>escape therapy?</span>
+            </div>
+            <div class="science-page-d-label science-page-mid-left">
+              Pathway Activity
+              <div class="science-page-d-connector"><span class="science-page-line"></span><span
+                  class="science-page-dot"></span></div>
+              <span>Which pathways<br>are functionally<br>active?</span>
+            </div>
+            <div class="science-page-d-label science-page-mid-right">
+              <div class="science-page-d-connector"><span class="science-page-dot"></span><span
+                  class="science-page-line"></span></div>
+              Disease Context
+              <span>Subtype, stage, prior<br>therapies, clinical<br>constraints</span>
+            </div>
+            <div class="science-page-d-label science-page-bot-left">
+              Tumor Microenvironment
+              <div class="science-page-d-connector"><span class="science-page-line"></span><span
+                  class="science-page-dot"></span></div>
+              <span>How the immune &amp; stromal<br>context influences<br>response?</span>
+            </div>
+            <div class="science-page-d-label science-page-bot-right">
+              <div class="science-page-d-connector"><span class="science-page-dot"></span><span
+                  class="science-page-line"></span></div>
+              Therapeutic Vulnerabilities
+              <span>What can be targeted<br>directly or indirectly?</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S2: MODALITIES ─── -->
+  <section class="sci-page-section2">
+    <div class="home-page-section4-header home-page-gs-reveal">
+      <h2>
+        We model each patient from
+        <span>the data they actually have.</span>
+      </h2>
+
+      <p>
+        The twin is multi-modal first and multi-omics where present, built from the data a
+        patient actually has. It models not just what the tumor is, but how it responds, resists,
+        and evolves.
+      </p>
+    </div>
+
+    <div class="sci-page-section2-grid home-page-gs-reveal">
+      <!-- 1 -->
+      <div class="home-page-section4_card card home-page-blueCard blueCard card">
+        <img src="assets/icons/genomics-sci.svg" alt="Digital Twin" class="sci-page-card-icon" />
+
+        <h3>Genomics</h3>
+
+        <p>
+          Somatic variants, copy number, and
+          structural changes from sequencing
+          or panels.
+        </p>
+      </div>
+
+      <!-- 2 -->
+      <div class="home-page-section4_card card home-page-cyanCard cyanCard card">
+        <img src="assets/icons/transcitomics-sci.svg" alt="Deep Precision NGS" class="sci-page-card-icon" />
+
+        <h3>Transcriptomics</h3>
+
+        <p>
+          Pathway activity and tumor-mi-
+          croenvironment data from RNA
+
+          expression.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="home-page-section4_card card home-page-purpleCard purpleCard card">
+        <img src="assets/icons/pathology-sci.svg" alt="MyCasebook" class="sci-page-card-icon" />
+
+        <h3>Pathology</h3>
+
+        <p>
+          IHC, histology, and report findings
+          read into structured biomarkers.
+        </p>
+      </div>
+
+      <!-- Card 4-->
+      <div class="home-page-section4_card card home-page-pinkCard pinkCard card">
+        <img src="assets/icons/radiology-sci.svg" alt="MyCasebook" class="sci-page-card-icon" />
+
+        <h3>Radiology</h3>
+
+        <p>
+          Imaging-derived disease extent
+          and metastatic sites.
+        </p>
+      </div>
+
+
+      <!-- Card 5 -->
+      <div class="home-page-section4_card card home-page-greenCard greenCard card">
+        <img src="assets/icons/clkinical-record-sci.svg" alt="Casebook" class="sci-page-card-icon" />
+
+        <h3>Clinicalrecord</h3>
+
+        <p>
+          Diagnosis, staging, prior lines,
+          comorbidities, and performance
+          status.
+        </p>
+      </div>
+    </div>
+    <div class="science-page-bottom-banner">
+
+      <div class="science-page-bottom-banner-content">
+
+        <h3>
+          We focus on the integration, not the inventory.
+        </h3>
+
+
+        <p>
+          Each modality is harmonized and reconciled into one coherent context.
+          As more data arrives, the context is rebuilt.
+        </p>
+
+      </div>
+
+    </div>
+    </div>
+  </section>
+
+  <!-- ─── S3: FLOW DIAGRAM ─── -->
+  <section class="science-page-flow">
+    <div class="science-page-flow-inner">
+      <div class="science-page-section-eyebrow">Signal Processing</div>
+      <h2 class="science-page-fade-up">Many signals in.<br>One reasoned answer out.</h2>
+      <p class="science-page-flow-desc science-page-fade-up">Every modality a patient has is integrated into a single
+        in-silico model to be read,
+        questioned, and acted on.</p>
+      <div class="science-page-flow-diagram science-page-fade-up">
+        <!-- Input col -->
+        <div class="science-page-flow-col">
+          <div class="science-page-flow-col-title">Patient Data In</div>
+          <div class="science-page-flow-in-item">Genomics <span class="science-page-flow-sub">· variants, CNV</span>
+          </div>
+          <div class="science-page-flow-in-item">Transcriptomics <span class="science-page-flow-sub">· RNA</span></div>
+          <div class="science-page-flow-in-item">Pathology <span class="science-page-flow-sub">· IHC, histology</span>
+          </div>
+          <div class="science-page-flow-in-item">Radiology <span class="science-page-flow-sub">· imaging</span></div>
+          <div class="science-page-flow-in-item">Clinical record <span class="science-page-flow-sub">· history</span>
+          </div>
+          <div class="science-page-flow-in-item">Prior therapy <span class="science-page-flow-sub">· response</span>
+          </div>
+        </div>
+        <!-- Converging Arrow -->
+        <div class="science-page-flow-arrow">
+          <svg class="science-page-flow-svg-con" viewBox="0 0 60 260" preserveAspectRatio="none"
+            style="width: 100%; height: 240px; overflow: visible;">
+            <path d="M 0,16 Q 30,16 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+            <path d="M 0,56 Q 30,56 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+            <path d="M 0,96 Q 30,96 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+            <path d="M 0,136 Q 30,136 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+            <path d="M 0,176 Q 30,176 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+            <path d="M 0,216 Q 30,216 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
+          </svg>
+        </div>
+        <!-- Examine col -->
+        <div class="science-page-flow-col">
+          <div class="science-page-flow-col-title">What We Examine</div>
+          <div class="science-page-flow-examine-container">
+            <div class="science-page-flow-ex-item">Drivers &amp; alterations</div>
+            <div class="science-page-flow-ex-item">Pathway activity</div>
+            <div class="science-page-flow-ex-item">Tumor microenvironment</div>
+            <div class="science-page-flow-ex-item">Resistance programs</div>
+            <div class="science-page-flow-ex-item">Disease context</div>
+            <div class="science-page-flow-ex-item science-page-purple-pill">Therapeutic vulnerabilities</div>
+          </div>
+        </div>
+        <!-- Split/Gradient Arrow -->
+        <div class="science-page-flow-arrow">
+          <svg class="science-page-flow-svg-con" viewBox="0 0 60 260" preserveAspectRatio="none"
+            style="width: 100%; height: 240px; overflow: visible;">
+            <defs>
+              <linearGradient id="purpleBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#8b5cf6" />
+                <stop offset="100%" stop-color="#3b82f6" />
+              </linearGradient>
+            </defs>
+            <circle cx="0" cy="120" r="4" fill="#8b5cf6" />
+            <line x1="0" y1="120" x2="60" y2="120" stroke="url(#purpleBlue)" stroke-width="2" />
+            <polygon points="54,116 60,120 54,124" fill="#3b82f6" />
+          </svg>
+        </div>
+        <!-- Output col -->
+        <div class="science-page-flow-col">
+          <div class="science-page-flow-col-title">What the Clinician Receives</div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Ranked therapies</strong> <span>and what was ruled out</span></div>
+          </div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Decision pathway</strong> <span>if / then next steps</span></div>
+          </div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Patient timeline</strong> <span>full disease chronology</span></div>
+          </div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Cross-modal findings</strong> <span>that agree / conflict</span></div>
+          </div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Every claim cited</strong> <span>with confidence and gaps</span></div>
+          </div>
+          <div class="science-page-flow-out-item">
+            <div class="science-page-dot"></div>
+            <div><strong>Diagnostic gaps</strong> <span>what to resolve next</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="science-page-flow-footnote science-page-fade-up">Inputs and outputs shown; internal processing is
+        proprietary. Built only on
+        publicly available, openly-licensed knowledge.</p>
+    </div>
+  </section>
+
+  <!-- ─── S4: CLOSED LOOP ─── -->
+  <section class="science-page-loop">
+    <div class="science-page-loop-inner">
+      <div class="science-page-section-eyebrow" style="color:#1971c2">Continuous Recalibration</div>
+      <h2 class="science-page-fade-up">A closed loop that recalibrates <span class="science-page-highlight-blue">as the
+          patient’s data
+          changes.</span></h2>
+
+      <div class="science-page-loop-diagram-container science-page-fade-up">
+        <div class="science-page-loop-line"></div>
+
+        <div class="science-page-loop-steps">
+          <div class="science-page-loop-step">
+            <div class="science-page-step-num">01</div>
+            <h3>Patient context</h3>
+            <p>All available patient data harmonized and structured for the Digital Twin.</p>
+          </div>
+          <div class="science-page-loop-step">
+            <div class="science-page-step-num">02</div>
+            <h3>Digital Twin</h3>
+            <p>Representing the tumor’s biology and the patient’s constraints.</p>
+          </div>
+          <div class="science-page-loop-step">
+            <div class="science-page-step-num">03</div>
+            <h3>Discovery + Scoring</h3>
+            <p>Plausible therapies proposed, re-searched, and scored.</p>
+          </div>
+          <div class="science-page-loop-step">
+            <div class="science-page-step-num">04</div>
+            <h3>Rankings Delivered</h3>
+            <p>An evidence-graded list delivered to the oncologist for decision support.</p>
+          </div>
+        </div>
+
+        <div class="science-page-loop-feedback-wrapper">
+          <div class="science-page-loop-feedback">
+            <strong>New Results Re-Enter the Loop</strong>
+            <p>The twin is rebuilt as new evidence and outcomes arrive.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S5: SCORING ─── -->
+  <section class="science-page-scoring">
+    <div class="science-page-scoring-inner">
+      <div class="science-page-scoring-left science-page-fade-up">
+        <div class="science-page-section-eyebrow">Evidence-Based Scoring</div>
+        <h2>Personalized tumor biology weighed against real-world evidence.</h2>
+        <p>Each candidate therapy is scored on a single, consistent scale that blends what the patient's own biology
+          suggests with what published evidence and guidelines support.</p>
+      </div>
+      <div class="science-page-score-display science-page-fade-up" style="transition-delay:0.1s">
+        <div class="science-page-score-header">
+          <div class="science-page-score-number">0–100</div>
+          <div class="science-page-score-label">One scale. Four inputs, combined into a single score.</div>
+        </div>
+        <div class="science-page-score-divider"></div>
+        <div class="science-page-score-inputs">
+          <div class="science-page-score-input">
+            <div class="science-page-score-dot"></div>
+            <p>The <strong>patient's</strong> molecular and tumor biology</p>
+          </div>
+          <div class="science-page-score-input">
+            <div class="science-page-score-dot"></div>
+            <p>Strength of published, real-world <strong>evidence</strong></p>
+          </div>
+          <div class="science-page-score-input">
+            <div class="science-page-score-dot"></div>
+            <p>Alignment with clinical <strong>guidelines</strong></p>
+          </div>
+          <div class="science-page-score-input">
+            <div class="science-page-score-dot"></div>
+            <p><strong>Safety</strong> against history and comorbidities</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S6: PATIENT TIMELINE ─── -->
+  <section class="science-page-patient">
+    <div class="science-page-patient-inner">
+      <div class="science-page-section-eyebrow" style="color:#1971c2">Case Study</div>
+      <h2 class="science-page-fade-up"><span class="science-page-highlight-blue">One patient's journey:</span> Meet Jane
+        Doe.</h2>
+      <p class="science-page-patient-intro science-page-fade-up">A 54-year-old with HR+/HER2− breast cancer. Before
+        reasoning about what comes
+        next, her twin rebuilds the full disease chronology from every report on file.</p>
+      <div class="science-page-timeline science-page-fade-up">
+        <div class="science-page-tl-item">
+          <div class="science-page-tl-dot"></div>
+          <div class="science-page-tl-date">MARCH 2022</div>
+          <div class="science-page-tl-title">Diagnosis</div>
+          <div class="science-page-tl-body">Invasive ductal carcinoma, cT2N1M0, grade 2. ER 90%, PR 60%, HER2 1+, Ki-67
+            22%.</div>
+        </div>
+        <div class="science-page-tl-item">
+          <div class="science-page-tl-dot"></div>
+          <div class="science-page-tl-date">MAY 2022</div>
+          <div class="science-page-tl-title">Surgery + pathology</div>
+          <div class="science-page-tl-body">Lumpectomy with sentinel node biopsy; 2 of 3 nodes positive, margins clear.
+          </div>
+        </div>
+        <div class="science-page-tl-item">
+          <div class="science-page-tl-dot"></div>
+          <div class="science-page-tl-date">2022–2023</div>
+          <div class="science-page-tl-title">Adjuvant therapy</div>
+          <div class="science-page-tl-body">Adjuvant chemotherapy, then an aromatase inhibitor with a CDK4/6 inhibitor.
+          </div>
+        </div>
+        <div class="science-page-tl-item">
+          <div class="science-page-tl-dot"></div>
+          <div class="science-page-tl-date">FEB 2025</div>
+          <div class="science-page-tl-title">Metastatic relapse</div>
+          <div class="science-page-tl-body">Imaging shows hepatic and osseous metastases on AI + CDK4/6i. Biopsy and NGS
+            ordered.
+          </div>
+        </div>
+        <div class="science-page-tl-item">
+          <div class="science-page-tl-dot"></div>
+          <div class="science-page-tl-date">MARCH 2022</div>
+          <div class="science-page-tl-title">Digital Twin built</div>
+          <div class="science-page-tl-body">NGS returns PIK3CA H1047R, ESR1 wild-type. Twin assembled across molecular,
+            pathology and
+            clinical signals.</div>
+        </div>
+      </div>
+      <div class="science-page-timeline-dots-decorative">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S7: RANKING ─── -->
+  <section class="science-page-ranking">
+    <div class="science-page-ranking-inner">
+      <div class="science-page-section-eyebrow">Therapy Rankings</div>
+      <h2 class="science-page-fade-up">What her oncologist receives</h2>
+      <p class="science-page-ranking-desc science-page-fade-up">Her twin ranks every therapy on the same scale, shows
+        the reasons
+        behind each, and carries the evidence so the rationale can be checked line by line.</p>
+      <div class="science-page-report-card science-page-fade-up">
+        <div class="science-page-report-header">
+          <div class="science-page-report-header-group">
+            <div class="science-page-report-header-label">Patient</div>
+            <div class="science-page-report-header-val">Jane Doe · 54 · HR+/HER2− breast · metastatic</div>
+          </div>
+          <div class="science-page-report-header-group">
+            <div class="science-page-report-header-label">Key Biology</div>
+            <div class="science-page-report-header-val">PIK3CA H1047R · ESR1 wild-type · prior AI + CD-</div>
+          </div>
+          <div class="science-page-report-header-group">
+            <div class="science-page-report-header-label">K4/6i</div>
+            <div class="science-page-report-header-val">CONTEXT</div>
+          </div>
+        </div>
+        <div class="science-page-therapy-row">
+          <div class="science-page-rank-block">
+            <div class="science-page-rank-label">Rank</div>
+            <div class="science-page-rank-num">01</div>
+          </div>
+          <div>
+            <div class="science-page-therapy-name">Alpelisib + fulvestrant</div>
+            <div class="science-page-therapy-reason">PIK3CA-activating mutation directly matches the target; supported
+              on-label after
+              endocrine progression.</div>
+            <div class="science-page-therapy-tags">
+              <span class="science-page-tag science-page-tag-teal">Biomarker match</span>
+              <span class="science-page-tag science-page-tag-violet">Curated evidence</span>
+              <span class="science-page-tag science-page-tag-green">Safety checked</span>
+            </div>
+          </div>
+          <div class="science-page-score-block">
+            <div class="science-page-score-lbl">Score</div>
+            <div class="science-page-score-val">86</div>
+          </div>
+        </div>
+        <div class="science-page-therapy-row">
+          <div class="science-page-rank-block">
+            <div class="science-page-rank-label">Rank</div>
+            <div class="science-page-rank-num">02</div>
+          </div>
+          <div>
+            <div class="science-page-therapy-name">Everolimus + exemestane</div>
+            <div class="science-page-therapy-reason">PI3K/mTOR-axis activity supports mTOR inhibition; guideline option
+              after
+              CDK4/6i.</div>
+            <div class="science-page-therapy-tags">
+              <span class="science-page-tag science-page-tag-teal">Tumor biology</span>
+              <span class="science-page-tag science-page-tag-violet">Guideline option</span>
+            </div>
+          </div>
+          <div class="science-page-score-block">
+            <div class="science-page-score-lbl">Score</div>
+            <div class="science-page-score-val">71</div>
+          </div>
+        </div>
+        <div class="science-page-therapy-row">
+          <div class="science-page-rank-block">
+            <div class="science-page-rank-label">Rank</div>
+            <div class="science-page-rank-num">03</div>
+          </div>
+          <div>
+            <div class="science-page-therapy-name">Capivasertib + fulvestrant</div>
+            <div class="science-page-therapy-reason">AKT-pathway alteration present; emerging evidence in this setting,
+              flagged for
+              confirmation.</div>
+            <div class="science-page-therapy-tags">
+              <span class="science-page-tag science-page-tag-teal">Biomarker match</span>
+              <span class="science-page-tag science-page-tag-violet">Literature</span>
+              <span class="science-page-tag science-page-tag-pink">Evidence gap flagged</span>
+            </div>
+          </div>
+          <div class="science-page-score-block">
+            <div class="science-page-score-lbl">Score</div>
+            <div class="science-page-score-val">68</div>
+          </div>
+        </div>
+      </div>
+      <p class="science-page-disclaimer science-page-fade-up">Illustrative example. Scores, levels, and rankings shown
+        are for demonstration only
+        and do not represent a clinical recommendation.</p>
+      <div class="science-page-timeline-dots-decorative science-page-fade-up">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S8: PATHWAY ─── -->
+  <section class="science-page-pathway">
+    <div class="science-page-pathway-inner">
+      <div class="science-page-section-eyebrow" style="color:#1971c2">Decision Logic</div>
+      <h2 class="science-page-fade-up">A pathway, <span class="science-page-highlight-blue">not just a label.</span>
+      </h2>
+      <p class="science-page-pathway-desc science-page-fade-up">For Jane, the report does not stop at “PIK3CA mutated.”
+        It lays out
+        the actionable flow: gate on the result, branch, act, and plan the next move.</p>
+      <div class="science-page-pathway-diagram science-page-fade-up">
+        <!-- Curved dotted lines backdrop -->
+        <svg class="science-page-pw-svg-background" viewBox="0 0 700 500"
+          style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:1; overflow:visible;">
+          <path d="M 60,185 C 20,220 20,420 160,455" stroke="#10b981" stroke-width="3" stroke-dasharray="1 8"
+            stroke-linecap="round" fill="none" />
+          <path d="M 640,185 C 680,220 680,420 540,455" stroke="#10b981" stroke-width="3" stroke-dasharray="1 8"
+            stroke-linecap="round" fill="none" />
+        </svg>
+
+        <div class="science-page-pw-node science-page-pw-gate">
+          <div class="science-page-pw-node-label">Gate</div>
+          <h4>Confirm PIK3CA activating mutation</h4>
+          <p>tumor or ctDNA</p>
+        </div>
+        <div class="science-page-pw-connector">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16M6 16l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div
+          style="width:100%;display:flex;gap:1.5rem;align-items:center;justify-content:center;margin-bottom:0.5rem;position:relative;z-index:2;">
+          <span class="science-page-pw-branch-label">Confirmed</span>
+          <div style="width:120px;height:1px;background:#dde3f5;"></div>
+          <span class="science-page-pw-branch-label">Not Confirmed</span>
+        </div>
+        <div class="science-page-pw-branch">
+          <div class="science-page-pw-branch-node science-page-pw-act-left">
+            <div class="science-page-pw-node-label">Act</div>
+            <h4>PI3K-targeted therapy + endocrine backbone</h4>
+            <p>biomarker-matched, on-label after progression</p>
+          </div>
+          <div class="science-page-pw-branch-node science-page-pw-act-right">
+            <div class="science-page-pw-node-label">Act</div>
+            <h4>Guideline endocrine-based alternative</h4>
+            <p>next-line option per current guidelines</p>
+          </div>
+        </div>
+        <div class="science-page-pw-connector">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16M6 16l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div style="margin-bottom:0.5rem"><span class="science-page-pw-branch-label">On Progression</span></div>
+        <div class="science-page-pw-node science-page-pw-next" style="max-width:380px">
+          <div class="science-page-pw-node-label">Next</div>
+          <h4>Re-biopsy; reassess for ESR1 and resistance</h4>
+          <p>plan the following line before it is needed</p>
+        </div>
+        <div class="science-page-pw-connector">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16M6 16l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div style="margin-bottom:0.5rem"><span class="science-page-pw-branch-label">Throughout</span></div>
+        <div class="science-page-pw-node science-page-pw-watch" style="max-width:380px">
+          <div class="science-page-pw-node-label">Watch</div>
+          <h4>Monitor tolerance against comorbidities</h4>
+          <p>safety tracked as the line proceeds</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── S9: REPORT FEATURES ─── -->
+  <section class="science-page-report-section">
+
+    <div class="science-page-report-container">
+      <!-- Heading -->
+      <div class="science-page-report-heading">
+
+        <h2>
+          More than a <span>marker list.</span>
+        </h2>
+
+        <p>
+          Conventional reports hand back biomarkers and stop.
+          The Digital Twin Report shows its reasoning, and lets you check it.
+        </p>
+
+      </div>
+
+      <!-- Cards -->
+
+      <div class="science-page-report-grid">
+
+        <!-- Card 1 -->
+        <div class="science-page-report-card science-page-border-lavender">
+
+          <div class="science-page-report-icon">
+            <img src="assets/images/icon-decision.svg" alt="">
+          </div>
+
+          <h3>Decision pathway</h3>
+
+          <p>
+            An explicit if/then flow: not just what to do,
+            but what next, and when.
+          </p>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="science-page-report-card science-page-border-periwinkle">
+
+          <div class="science-page-report-icon">
+            <img src="assets/icons/patient-timeline-sci.svg" alt="">
+          </div>
+
+          <h3>Patient timeline</h3>
+
+          <p>
+            The full disease chronology,
+            reconstructed and placed in context.
+          </p>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="science-page-report-card science-page-border-aqua">
+
+          <div class="science-page-report-icon">
+            <img src="assets/icons/rued-out-sci.svg" alt="">
+          </div>
+
+          <h3>What was ruled out</h3>
+
+          <p>
+            Every therapy considered is shown,
+            ranked or demoted, each with the reason why.
+          </p>
+
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="science-page-report-card science-page-border-periwinkle">
+
+          <div class="science-page-report-icon">
+            <img src="assets/icons/cross-modal-sci.svg" alt="">
+          </div>
+
+          <h3>Cross-modal synthesis</h3>
+
+          <p>
+            Where DNA, RNA, pathology and
+            clinical data agree or conflict,
+            surfaced explicitly.
+          </p>
+
+        </div>
+
+        <!-- Card 5 -->
+
+        <div class="science-page-report-card science-page-border-aqua">
+
+          <div class="science-page-report-icon">
+            <img src="assets/icons/every-claim-sci.svg" alt="">
+          </div>
+
+          <h3>Every claim cited</h3>
+
+          <p>
+            Each recommendation carries its evidence
+            and a confidence level, so the rationale
+            can be checked line by line.
+          </p>
+
+        </div>
+
+        <!-- Card 6 -->
+
+        <div class="science-page-report-card science-page-border-lavender">
+
+          <div class="science-page-report-icon">
+            <img src="assets/icons/resistance-anticipation-sci.svg" alt="">
+          </div>
+
+          <h3>Resistance anticipation &amp; gaps</h3>
+
+          <p>
+            Emerging resistance is surfaced,
+            and what's missing is named as
+            a diagnostic gap with the test
+            that would close it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ─── S10: PEER REVIEWED ─── -->
+  <section class="science-page-peer">
+    <div class="science-page-peer-inner">
+      <div class="science-page-peer-top-row science-page-fade-up">
+        <div class="science-page-peer-left">
+          <div class="science-page-section-eyebrow" style="color:#1971c2">Peer-Reviewed Science</div>
+          <h2>Peer-reviewed, <span class="science-page-highlight-blue">and honest about the edges.</span></h2>
+          <p>The reasoning approach — a constrained, evidence-first agent — outperformed agents equipped with 200+ tools
+            across five cancer types in a peer-reviewed study.</p>
+        </div>
+        <div class="science-page-peer-points">
+          <div class="science-page-peer-point">
+            <div class="science-page-peer-point-dot" style="background:#8b5cf6"></div>
+            <p><strong>Decision support for a qualified oncologist</strong>, not autonomous decision-making.</p>
+          </div>
+          <div class="science-page-peer-point">
+            <div class="science-page-peer-point-dot" style="background:#3b82f6"></div>
+            <p>Built only on <strong>publicly available, openly-licensed knowledge sources</strong>.</p>
+          </div>
+          <div class="science-page-peer-point">
+            <div class="science-page-peer-point-dot" style="background:#06b6d4"></div>
+            <p><strong>Coverage depends on the data a patient has</strong>; gaps are flagged, never hidden.</p>
+          </div>
+        </div>
+      </div>
+      <div class="science-page-paper-card science-page-fade-up" style="transition-delay:0.12s">
+        <div class="science-page-paper-journal">NPJ Systems Biology and Applications · Nature Portfolio · 2026</div>
+        <div class="science-page-paper-title">Optimizing genomics-aware clinical agents in precision oncology</div>
+        <div class="science-page-paper-desc">Peer-reviewed. Load-bearing reference for the constrained-agent method. The
+          study
+          demonstrates that a focused, evidence-first approach outperforms broader agentic systems across multiple
+          cancer types.</div>
+        <div style="margin-top:1.5rem">
+          <a href="#" class="science-page-btn science-page-btn-dark"
+            style="font-size:0.78rem;padding:0.78rem 1.5rem">Read the paper →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="assets/Js/home.js"></script>
+  <script src="assets/Js/science.js"></script>
+
+</body>
+
+</html>
