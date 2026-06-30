@@ -5,7 +5,7 @@
     font-weight: 700;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--teal);
+    color: var(--color-aqua);
     margin-bottom: 0.75rem;
 }
 
@@ -801,11 +801,11 @@
 /* ─── SECTION 5: SCORING ─── */
 .science-page-scoring {
     background: linear-gradient(180deg, #0a0f2e 0%, #0d1540 100%);
-    padding: 100px var(--pad-x);
+    padding: 100px;
 }
 
 .science-page-scoring-inner {
-    max-width: var(--max-w);
+    max-width: 1200px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -814,23 +814,22 @@
 }
 
 .science-page-scoring-left h2 {
-    font-family: var(--ff-display);
-    font-size: clamp(2rem, 3.5vw, 3rem);
     font-weight: 400;
     line-height: 1.15;
+    color: #fff;
     margin-bottom: 1rem;
 }
 
 .science-page-scoring-left p {
     font-size: 1rem;
-    color: var(--muted);
+    color: #8892b0;
     line-height: 1.7;
 }
 
 .science-page-score-display {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
     overflow: hidden;
 }
 
@@ -843,7 +842,7 @@
     font-size: 3.5rem;
     font-weight: 800;
     line-height: 1;
-    background: linear-gradient(135deg, var(--teal), var(--violet));
+    background: linear-gradient(135deg, #06b6d4, #8b5cf6);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -851,7 +850,7 @@
 
 .science-page-score-label {
     font-size: 0.78rem;
-    color: var(--muted);
+    color: #8892b0;
     margin-top: 0.25rem;
 }
 
@@ -899,8 +898,7 @@
 }
 
 .science-page-score-input p {
-    font-size: 0.75rem;
-    color: var(--muted);
+    color: #8892b0;
     line-height: 1.55;
 }
 
@@ -910,27 +908,25 @@
 
 /* ─── SECTION 6: PATIENT TIMELINE ─── */
 .science-page-patient {
-    background: var(--light-bg);
-    padding: 100px var(--pad-x);
+    background: #f4f7ff;
+    padding: 100px;
     color: var(--dark-text);
 }
 
 .science-page-patient-inner {
-    max-width: var(--max-w);
+    max-width: 1200px;
     margin: 0 auto;
 }
 
 .science-page-patient h2 {
-    font-family: var(--ff-display);
-    font-size: clamp(2.2rem, 4vw, 3.2rem);
     font-weight: 400;
+    color: var(--text-dark);
     line-height: 1.15;
     margin-bottom: 0.75rem;
 }
 
 .science-page-patient h2 span.science-page-highlight-blue {
     color: #4c6ef5;
-    font-family: var(--ff-display);
 }
 
 .science-page-patient-intro {
