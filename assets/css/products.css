@@ -825,12 +825,12 @@ textarea {
 
 /* Purple Theme Mapping */
 .product-page-section4_card_purple {
-    border: 2px solid var(--color-lavender);
+    border: 2px solid var(--color-dark-lavender);
     border-top-width: 6px;
 }
 
 .product-page-section4_card_purple .product-page-section4_card_title {
-    color: var(--color-lavender);
+    color: var(--color-dark-lavender);
 }
 
 .product-page-section4_card_purple .product-page-section4_tag {
@@ -840,9 +840,9 @@ textarea {
 }
 
 .product-page-section4_card_purple:hover .product-page-section4_tag {
-    background: var(--color-lavender);
+    background: var(--color-dark-lavender);
     color: #ffffff;
-    border-color: var(--color-lavender);
+    border-color: var(--color-dark-lavender);
 }
 
 /* Green Theme Mapping */
@@ -883,14 +883,15 @@ textarea {
 }
 
 .product-page-section4_card_title {
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 7px;
+    font-weight: 700;
      font-family: "Manrope", sans-serif !important;
     
 }
 
 .product-page-section4_card_text {
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.5;
     color: #586171;
     flex-grow: 1;

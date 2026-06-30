@@ -1114,29 +1114,40 @@
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
 }
+.platform-page-card-05::before {
+  background: linear-gradient(90deg, #69e6e6, #53b6c3);
+  border-left: 7px solid var(--color-dark-aqua);
+  border-right: 7px solid var(--color-dark-aqua);
+}
 
 .platform-page-card-04::before {
   background: linear-gradient(90deg, #d9ffff, #8ef2ff);
-  border-left: 6px solid #8ef2ff;
-  border-right: 6px solid #8ef2ff;
+  border-left: 7px solid var(--color-aqua);
+  border-right: 7px solid var(--color-aqua);
 }
 
 .platform-page-card-03::before {
-  background: linear-gradient(90deg, #62d9ff, #38b5ff);
-  border-left: 6px solid #38b5ff;
-  border-right: 6px solid #38b5ff;
+  background: linear-gradient(90deg, #6f91ff, #6770ff);
+  border-left: 7px solid var(--color-periwinkle);
+  border-right: 7px solid var(--color-periwinkle);
 }
 
-.platform-page-card-02::before {
+/* .platform-page-card-02::before {
   background: linear-gradient(90deg, #6f91ff, #6770ff);
-  border-left: 6px solid #6770ff;
-  border-right: 6px solid #6770ff;
+  border-left: 6px solid var(--color-periwinkle);
+  border-right: 6px solid var(--color-periwinkle);
+} */
+
+.platform-page-card-02::before {
+    background: linear-gradient(90deg, #f8dcff, #e7a8f8);
+    border-left: 7px solid var(--color-pink);
+    border-right: 7px solid var(--color-pink);
 }
 
 .platform-page-card-01::before {
   background: linear-gradient(90deg, #d7a5ff, #b780ff);
-  border-left: 6px solid #b780ff;
-  border-right: 6px solid #b780ff;
+  border-left: 7px solid var(--color-lavender);
+  border-right: 7px solid var(--color-lavender);
 }
 
 .platform-page-card-success::before {
@@ -1154,20 +1165,24 @@
   line-height: 1;
 }
 
+.platform-page-card-05 .platform-page-number {
+  color: var(--color-dark-aqua);
+}
+
 .platform-page-card-04 .platform-page-number {
   color: var(--color-aqua);
 }
 
 .platform-page-card-03 .platform-page-number {
-  color: var(--color-dark-aqua);
+  color: var(--color-periwinkle);
 }
 
 .platform-page-card-02 .platform-page-number {
-  color: #7090ff;
+  color: var(--color-pink);
 }
 
 .platform-page-card-01 .platform-page-number {
-  color: #c89dff;
+  color: var(--color-lavender);
 }
 
 .platform-page-content h3 {
@@ -1873,19 +1888,22 @@
 }
 
 .blue1-heading {
-  color: #8ef2ff !important;
+  color: var(--color-dark-aqua) !important;
 }
 
+.aqua-heading {
+  color: var(--color-aqua) !important;
+}
 .blue2-heading {
-  color: #38b5ff !important;
+  color: var(--color-periwinkle) !important;
 }
 
 .purple-heading {
-  color: #6770ff !important;
+  color: var(--color-pink) !important;
 }
 
 .pink-heading {
-  color: #b780ff !important;
+  color: var(--color-lavender) !important;
 }
 
 .platform-page-number {
