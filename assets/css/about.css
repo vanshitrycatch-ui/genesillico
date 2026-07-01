@@ -11,7 +11,7 @@
     display: flex;
     align-items: center;
     padding: 100px;
-    background-color: #071d46;
+    background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
     padding-top: 160px;
 }
 
@@ -196,7 +196,7 @@
         linear-gradient(#fff 0 0);
 
     -webkit-mask-composite: xor;
-    mask-composite: exclude;    
+    mask-composite: exclude;
     pointer-events: none;
 }
 
@@ -218,7 +218,8 @@
     font-weight: 700;
     line-height: 1;
 
-    height: 50px;          /* only fix the number area */
+    height: 50px;
+    /* only fix the number area */
     margin-bottom: 18px;
 }
 
@@ -230,6 +231,7 @@
     max-width: 240px;
     margin: 0 auto;
 }
+
 /*=========================================
     NUMBER COLORS
 =========================================*/
@@ -326,7 +328,7 @@
     background: linear-gradient(180deg,
             rgba(188, 255, 238, .22),
             rgba(255, 255, 255, .70));
-} 
+}
 
 
 /*=====================================================
@@ -774,7 +776,7 @@
 }
 
 .about-pg-generation-content p {
-    color: rgba(255,255,255,.82);
+    color: rgba(255, 255, 255, .82);
     font-size: 20px;
     line-height: 1.7;
     max-width: 370px;
@@ -785,7 +787,7 @@
 .about-pg-generation-cards {
     width: 67%;
     display: flex;
-    background: rgba(14,34,70,.45);
+    background: rgba(14, 34, 70, .45);
     border-radius: 20px;
     overflow: visible;
     backdrop-filter: blur(12px);
@@ -814,7 +816,7 @@
 
     height: calc(100% - 44px);
 
-    background: rgba(255,255,255,.08);
+    background: rgba(255, 255, 255, .08);
 
 }
 
@@ -827,11 +829,12 @@
     line-height: 1;
 }
 
-.n1{
+.n1 {
     color: var(--color-lavender);
- 
+
 }
-.n2{
+
+.n2 {
     color: var(--color-periwinkle);
 }
 
@@ -870,6 +873,7 @@
     margin-bottom: 10px;
     font-size: 17px;
 }
+
 /* ACTIVE card 3.0 */
 .about-pg-generation-active {
 
@@ -879,7 +883,7 @@
     border-radius: 20px;
     transform: scale(1);
     box-shadow:
-        0 30px 70px rgba(0,0,0,.35);
+        0 30px 70px rgba(0, 0, 0, .35);
     z-index: 5;
 }
 
@@ -899,15 +903,16 @@
 .about-pg-generation-active hr {
     border: none;
     height: 1px;
-    background: rgba(184,247,255,.45);
+    background: rgba(184, 247, 255, .45);
     margin: 13px 0;
 }
 
 .about-pg-generation-active p {
-    color: rgba(214,240,255,.92);
+    color: rgba(214, 240, 255, .92);
     font-size: 16px;
     line-height: 1.7;
 }
+
 /* badge */
 .about-pg-generation-badge {
     position: absolute;
@@ -1365,7 +1370,7 @@
 }
 
 .about_section4_title {
-   font-size: 55px;
+    font-size: 55px;
     line-height: 1.05;
     font-weight: 300;
     color: #091c43;
@@ -1375,7 +1380,7 @@
 }
 
 .about_section4_title_italic {
-   display: block;
+    display: block;
     color: var(--color-periwinkle);
     font-weight: 500;
 }
@@ -1518,9 +1523,11 @@
 .color_purple {
     --advisor-color: #9e74e7;
 }
-.color_aqua{
-    --advisor-color:#4dc8d6;
+
+.color_aqua {
+    --advisor-color: #4dc8d6;
 }
+
 .color_black {
     --advisor-color: #0B1F3B;
 }
@@ -1768,11 +1775,12 @@
     .about-pg-generation-number {
         font-size: 55px;
     }
-    .about-pg-generation-label{
+
+    .about-pg-generation-label {
         font-size: 11px;
     }
 
-    .about-pg-generation-active h3{
+    .about-pg-generation-active h3 {
         margin-bottom: 5px;
     }
 
@@ -1799,7 +1807,7 @@
         padding: 5px 14px;
     }
 
-    .about-pg-trust-stat-card p{
+    .about-pg-trust-stat-card p {
         font-size: 15px;
     }
 }
@@ -1811,16 +1819,18 @@
 ===================================================== */
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
-    
+
     .about_section2,
     .about_section3,
     .about_section4 {
         padding: 80px 40px;
     }
-    .aboutHero{
+
+    .aboutHero {
         padding: 160px 40px;
 
     }
+
     .aboutHero h1 {
         font-size: 54px;
     }
@@ -1866,7 +1876,7 @@
         height: 180px;
     }
 
-     .about-pg-generation-section {
+    .about-pg-generation-section {
         padding: 80px 40px;
     }
 
@@ -1959,7 +1969,7 @@
         min-height: 285px;
     }
 
-     .about-pg-generation-container {
+    .about-pg-generation-container {
         gap: 40px;
         align-items: center;
     }
@@ -2018,10 +2028,10 @@
 }
 
 
-.about_section4_avatar{
+.about_section4_avatar {
     display: none;
 }
 
-.about_section4_card{
+.about_section4_card {
     min-height: fit-content !important;
 }
