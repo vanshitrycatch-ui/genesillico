@@ -41,13 +41,14 @@
 
 /* ─── SECTION 1: HERO ─── */
 .science-page-hero {
-    min-height: 100vh;
-    background: linear-gradient(135deg, #050c2e 0%, #0e1b4f 50%, #0a1840 100%);
+    /* min-height: 100vh; */
+    background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
     display: flex;
     align-items: center;
-    padding: 100px;
+    padding: 160px 100px 100px;
     position: relative;
     overflow: hidden;
+    min-height: 630px;
 }
 
 .science-page-hero::before {
@@ -106,6 +107,17 @@
     opacity: 0.85;
     margin-bottom: 2rem;
     max-width: 480px;
+}
+
+.science-page-right-hero {
+    width: 100%;
+}
+
+.science-page-right-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
 /* Tumor diagram */
@@ -1771,18 +1783,22 @@
 
 /* ─── RESPONSIVE: 501–800 ─── */
 @media (min-width: 501px) and (max-width: 800px) {
+    .science-page-hero {
+        padding: 160px 40px;
+    }
 
-.sci-page-section2-grid{
+    .sci-page-section2-grid {
         grid-template-columns: repeat(2, 1fr) !important;
-}
+    }
 
-.sci-page-section2{
+    .sci-page-section2 {
         padding: 80px 40px !important;
 
-}
-.science-page-peer-top-row{
-        grid-template-columns: 1fr ;
-}
+    }
+
+    .science-page-peer-top-row {
+        grid-template-columns: 1fr;
+    }
 
     .science-page-nav-links {
         display: none;
@@ -1873,10 +1889,14 @@
 
 /* ─── RESPONSIVE: 0–500 ─── */
 @media (max-width: 500px) {
+    .home-page-section4-header p {
+        font-size: 15px !important;
+    }
 
-    .science-page-report-grid{
+    .science-page-report-grid {
         grid-template-columns: repeat(1, 1fr) !important;
     }
+
     .sci-page-section2-grid {
         grid-template-columns: repeat(1, 1fr) !important;
     }
@@ -1884,7 +1904,8 @@
     .sci-page-section2 {
         padding: 60px 20px !important;
     }
-    .science-page-report-section{
+
+    .science-page-report-section {
         padding: 60px 20px !important;
     }
 
@@ -2563,8 +2584,13 @@
 
 }
 
-@media screen and (min-width:501px ) and (max-width:800px) {
-    .science-page-ranking , .science-page-patient , .science-page-scoring , .science-page-loop , .science-page-flow{
+@media screen and (min-width:501px) and (max-width:800px) {
+
+    .science-page-ranking,
+    .science-page-patient,
+    .science-page-scoring,
+    .science-page-loop,
+    .science-page-flow {
         padding: 80px 40px !important;
     }
 
@@ -2573,13 +2599,14 @@
         padding: 80px 40px;
 
     }
-    .science-page-hero{
-        padding: 160px 100px;
+
+    .science-page-hero {
+        padding: 160px 100px 100px;
     }
 
     .science-page-report-grid {
 
-        grid-template-columns:2, 1fr;
+        grid-template-columns: 2, 1fr;
 
     }
 
