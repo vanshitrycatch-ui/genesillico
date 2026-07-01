@@ -203,3 +203,32 @@ document.addEventListener("DOMContentLoaded", platformPageInit);
   }
 
 }());
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const hoverCards = document.querySelectorAll(".hover-reveal");
+
+  hoverCards.forEach(card => {
+    // Desktop Pointer Enter / Leave Actions
+    card.addEventListener("mouseenter", () => {
+      card.classList.add("expanded");
+    });
+
+    card.addEventListener("mouseleave", () => {
+      card.classList.remove("expanded");
+    });
+
+    // Mobile Tap Support
+    card.addEventListener("click", (e) => {
+      const isCurrentlyExpanded = card.classList.contains("expanded");
+
+      // Clear out any other active opened cards on mobile viewports
+      hoverCards.forEach(c => c.classList.remove("expanded"));
+
+      if (!isCurrentlyExpanded) {
+        card.classList.add("expanded");
+      }
+    });
+  });
+});

@@ -500,6 +500,563 @@
   background: #f3f4f5;
 }
 
+/* ==================== SECTION 2 END =========================*/
+
+/* =====================================================
+   THE gSAGE PLATFORM DASHBOARD SECTION (section-2 diagram)
+===================================================== */
+
+.platform-container {
+  background: #071d46;
+  padding: 100px;
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+}
+
+.platform-container .main-header {
+  margin-bottom: 36px;
+}
+
+.platform-container .main-header h1 {
+  font-size: 42px;
+  font-weight: 300;
+  color: #ffffff;
+  margin-bottom: 8px;
+  line-height: 1.15;
+}
+
+.platform-container .main-header h1 span {
+  color: #54bff6;
+  font-family: "TeX Gyre Pagella", serif;
+}
+
+.platform-container .main-header p {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 15px;
+}
+
+/* ---- TOP NAV WRAPPER ---- */
+.top-nav-wrapper {
+  position: relative;
+  margin-bottom: 0;
+}
+
+/* ---- TOP NAV PILLS ---- */
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+  position: relative;
+}
+
+.nav-pill {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: "Manrope", sans-serif;
+  width: 298px;
+}
+
+.nav-pill:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.nav-pill.active {
+  background: rgba(84, 191, 246, 0.15);
+  border-color: #54bff6;
+  color: #54bff6;
+  font-weight: 600;
+}
+
+/* The arrow triangle that appears below the active pill */
+.nav-active-arrow {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0 0;
+  /* Use JS or a fixed offset — for the static "Providers" active state, align to 2nd pill roughly */
+}
+
+.nav-active-arrow::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 14px solid #54bff6;
+}
+
+/* ---- DASHBOARD GRID ---- */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 20px;
+  align-items: start;
+}
+
+/* ---- LAYERS COLUMN (main) ---- */
+.layers-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ---- LAYER BLOCK ---- */
+.layer-block {
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 18px 20px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(6px);
+}
+
+.border-green-container {
+  border-color: rgba(0, 212, 168, 0.35);
+  background: rgba(0, 212, 168, 0.04);
+}
+
+/* ---- LAYER HEADER ---- */
+.layer-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  opacity: 0.85;
+}
+
+.text-green {
+  color: var(--color-green);
+}
+
+.text-aqua {
+  color: var(--color-aqua);
+}
+
+.text-purple {
+  color: var(--color-lavender);
+}
+
+.text-blue {
+  color: var(--color-periwinkle);
+}
+
+.layer-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ---- LAYER ROW (cards row) ---- */
+.layer-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+/* ---- BLOCK CARD ---- */
+.block-card {
+  background: rgba(5, 28, 70, 0.7);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 18px 16px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease, min-height 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.block-card:hover {
+  transform: translateY(-3px);
+  background: rgba(5, 28, 90, 0.85);
+  min-height: 120px;
+}
+
+.border-green:hover {
+  border-color: rgba(0, 212, 168, 0.5);
+}
+
+.border-blue:hover {
+  border-color: rgba(84, 191, 246, 0.5);
+}
+
+.border-purple:hover {
+  border-color: rgba(156, 107, 255, 0.5);
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-family: "Manrope", sans-serif;
+  transition: margin-bottom 0.3s ease;
+}
+
+.block-card:hover .card-title {
+  margin-bottom: 8px;
+}
+
+/* Description: hidden by default, fades in on hover */
+.block-card .description {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.3s ease 0.05s;
+}
+
+.block-card:hover .description {
+  max-height: 100px;
+  opacity: 1;
+}
+
+/* ---- BADGES ---- */
+.badge {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.badge-green {
+
+  background: rgba(0, 212, 168, 0.18);
+  color: var(--color-green);
+  border: 1px solid rgba(0, 212, 168, 0.35);
+}
+
+.badge-purple {
+  background: rgba(156, 107, 255, 0.18);
+  color: var(--color-lavender);
+  border: 1px solid rgba(156, 107, 255, 0.35);
+}
+
+.badge-blue {
+  background: rgba(84, 191, 246, 0.18);
+  color: var(--color-aqua);
+  border: 1px solid rgba(84, 191, 246, 0.35);
+}
+
+/* ---- LAYER CONNECTOR / ARROWS ---- */
+.layer-connector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.big-arrow-up {
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+}
+
+.bg-green {
+  border-bottom: 20px solid var(--color-green);
+}
+
+.bg-blue {
+  border-bottom: 20px solid var(--color-aqua);
+}
+
+.bg-purple {
+  border-bottom: 20px solid var(--color-lavender);
+}
+
+/* ---- PROCESS ROW (arrows between cards) ---- */
+.process-row {
+  position: relative;
+  gap: 40px;
+  /* wider gap gives the inter-card arrows room to breathe */
+}
+
+.process-card {
+  position: relative;
+  overflow: visible;
+  /* allow the right arrow to extend outside the card */
+}
+
+.process-arrow {
+  position: absolute;
+  right: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 10px solid rgba(156, 107, 255, 0.55);
+  z-index: 2;
+}
+
+.process-card .process-arrow {
+  position: absolute;
+  right: -20px;
+  /* centered in the 40px gap */
+  top: 50%;
+  transform: translate(50%, -50%);
+  width: 0;
+  height: 0;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-left: 18px solid var(--color-lavender);
+  z-index: 5;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.process-card:last-child .process-arrow {
+  display: none;
+}
+
+/* ---- SIDEBAR (cross-cutting governance) ---- */
+.sidebar-column {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+}
+
+.governance-box {
+  border: 1.5px solid rgba(84, 191, 246, 0.3);
+  border-radius: 16px;
+  padding: 20px 18px;
+  background: rgba(5, 28, 70, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.governance-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #54bff6;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.governance-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.governance-list li {
+  font-size: 12.5px;
+  color: var(--color-lavender);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.45;
+}
+
+.governance-list li span {
+  color: #54bff6;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ---- INPUTS BAR ---- */
+.inputs-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1.5px solid rgba(156, 107, 255, 0.3);
+  border-radius: 14px;
+  padding: 14px 20px;
+  background: rgba(5, 10, 40, 0.5);
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.inputs-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--color-lavender);
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.inputs-content {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+}
+
+/* =====================================================
+   PLATFORM DASHBOARD — MEDIA QUERIES
+===================================================== */
+
+@media screen and (max-width: 500px) {
+  .platform-container {
+    padding: 60px 20px;
+  }
+
+  .platform-container .main-header h1 {
+    font-size: 28px;
+  }
+
+  .top-nav {
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .nav-pill {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .sidebar-column {
+    position: static;
+    order: -1;
+  }
+
+  .layer-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .process-arrow {
+    display: none;
+  }
+
+  .inputs-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media screen and (min-width: 501px) and (max-width: 800px) {
+  .top-nav {
+    justify-content: center;
+  }
+
+  .platform-container {
+    padding: 50px 28px 36px;
+  }
+
+  .platform-container .main-header h1 {
+    font-size: 32px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .sidebar-column {
+    position: static;
+    order: -1;
+  }
+
+  .governance-box {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .governance-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .layer-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .process-arrow {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 801px) and (max-width: 1024px) {
+  .platform-container {
+    padding: 50px 36px 36px;
+  }
+
+  .platform-container .main-header h1 {
+    font-size: 36px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr 190px;
+  }
+
+  .layer-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .block-card {
+    padding: 14px 12px;
+  }
+
+  .card-title {
+    font-size: 13px;
+  }
+
+  .block-card .description {
+    font-size: 11px;
+  }
+
+  .governance-box {
+    padding: 16px 14px;
+  }
+
+  .governance-title {
+    font-size: 10px;
+  }
+
+  .governance-list li {
+    font-size: 11.5px;
+  }
+
+  .process-arrow {
+    right: -14px;
+  }
+}
+
+/* ==================== SECTION 2 RE-START ======================*/
+
 .platform-page-section2-header {
   max-width: 1000px;
 }
@@ -662,7 +1219,7 @@
 }
 
 .platform-page-section3-header p {
- margin: 20px 0px 20px 0px;
+  margin: 20px 0px 20px 0px;
   font-size: 16px;
   line-height: 1.7;
   color: #222;
@@ -1321,16 +1878,7 @@
   max-width: 760px;
 }
 
-.platform-page-section6 {
-  background: #f7f7f7;
-  padding: 80px 100px;
-}
-
-.platform-page-section6-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  text-align: center;
-}
+/* Section 6 styles moved to bottom — see SECTION 6 RIGHT-SIDE ARROW block */
 
 .platform-page-section6-quote {
   margin: 0;
@@ -1357,7 +1905,12 @@
 
 /* ======================= Section 6 end============= */
 
-/* media  */
+/* =====================================================
+   PLATFORM PAGE MEDIA QUERIES
+   Breakpoints: 0–500 | 501–800 | 801–1024
+===================================================== */
+
+/* ─── 0 – 500 px ─── */
 @media screen and (max-width: 500px) {
 
   .platform-page-section2,
@@ -1581,10 +2134,12 @@
   .platform-page-hero-cards-section {
     padding: 60px 20px !important;
   }
-  .platform-page-trust-stack-header p{
+
+  .platform-page-trust-stack-header p {
     font-size: 15px;
   }
-  .platform-page-timeline-card{
+
+  .platform-page-timeline-card {
     padding: 16px 40px;
   }
 }
@@ -1689,128 +2244,113 @@
   }
 }
 
-@media screen and (min-width: 501px) and (max-width: 1200px) {
-
-  .platform-page-section2,
-  .platform-page-section3,
-  .platform-page-trust-stack,
-  .platform-page-section5 {
-    padding: 80px 40px;
-  }
+/* ─── 801 – 1024 px ─── */
+@media screen and (min-width: 801px) and (max-width: 1024px) {
 
   .platform-page-hero {
-    padding: 160px 100px;
+    padding: 140px 60px 80px;
+  }
+
+  .platform-page-hero h1 {
+    font-size: 44px;
+  }
+
+  .platform-page-hero p {
+    font-size: 16px;
+  }
+
+  .platform-page-hero-cards-section {
+    padding: 80px 50px;
+  }
+
+  .platform-page-hero-cards {
+    flex-direction: column;
+    gap: 24px;
+    height: auto;
+  }
+
+  .platform-page-hero-card {
+    min-height: auto;
+    height: auto;
+    padding: 28px;
+  }
+
+  .platform-page-section2 {
+    padding: 80px 50px;
+  }
+
+  .platform-page-section2-header h2 {
+    font-size: 42px;
+  }
+
+  .platform-page-section2-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+  }
+
+  .platform-page-section2-card {
+    min-height: 300px;
+    padding: 26px 22px;
+  }
+
+  .platform-page-card-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 18px;
+  }
+
+  .platform-page-section3 {
+    padding: 80px 50px;
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .platform-page-section3-left,
+  .platform-page-section3-right {
+    width: 100%;
+  }
+
+  .platform-page-section3-header h2 {
+    font-size: 42px;
+  }
+
+  .platform-page-section3-orbit {
+    width: 580px;
+    height: 580px;
+    margin: 0 auto;
+  }
+
+  .platform-page-trust-stack {
+    padding: 80px 50px;
+  }
+
+  .platform-page-trust-stack-header h2 {
+    font-size: 42px;
   }
 
   .platform-page-timeline-card {
     width: 100%;
   }
 
-  .platform-page-hero-cards-section {
-    padding: 100px 50px;
+  .platform-page-section5 {
+    padding: 80px 50px;
   }
 
   .platform-page-section5-heading {
-    font-size: 43px !important;
+    font-size: 42px;
   }
 
-  .platform-page-hero-cards {
-    flex-direction: column;
-    gap: 32px;
-    height: auto;
-    align-items: center;
+  .platform-page-section5-content h3 {
+    font-size: 20px;
   }
 
-  .platform-page-hero-card {
-    min-height: auto;
-    height: auto;
-    padding: 32px;
-    max-width: 400px;
-  }
-
-  .platform-page-hero h1 {
-    font-size: 48px;
-  }
-
-  .platform-page-section2-header h2 {
-    font-size: 46px;
-  }
-
-  .platform-page-section2-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-
-  .platform-page-section2-card {
-    min-height: auto;
-    padding: 24px 20px;
-  }
-
-  .platform-page-card-icon {
-    width: 60px;
-    height: 60px;
-  }
-
-  .platform-page-section3 {
-    flex-direction: column;
-    align-items: center;
-    gap: 40px;
-  }
-
-  .platform-page-section3-left {
-    width: 100%;
-  }
-
-  .platform-page-section3-header h2 {
-    font-size: 48px;
-  }
-
-  .platform-page-section3-human {
-    width: 170px;
-  }
-
-  .platform-page-section3-agent-top {
-    top: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-  }
-
-  .platform-page-section3-agent-top-right {
-    top: 100px;
-    right: -20px;
-  }
-
-  .platform-page-section3-agent-bottom-right {
-    bottom: 100px;
-    right: -20px;
-  }
-
-  .platform-page-section3-agent-bottom {
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-  }
-
-  .platform-page-section3-agent-bottom-left {
-    bottom: 100px;
-    left: 0px;
-  }
-
-  .platform-page-section3-agent-top-left {
-    top: 100px;
-    left: 0px;
-  }
-
-  .platform-page-trust-stack-header h2 {
-    font-size: 48px;
-  }
-
-  .platform-page-section5-heading {
-    font-size: 46px;
+  .platform-page-section6 {
+    padding: 70px 50px;
   }
 
   .platform-page-section6-quote {
-    font-size: 38px;
+    font-size: 36px;
   }
 }
 
@@ -1908,4 +2448,272 @@
 
 .platform-page-number {
   font-family: "TeX Gyre Pagella", serif;
+}
+
+
+
+
+
+
+/* new section 2 start */
+
+/* =====================================================
+   SECTION 2 — CARD REDESIGN WITH HOVER-REVEAL
+   Cards show icon + title + tagline by default.
+   On hover: colored overlay slides up revealing bullets.
+===================================================== */
+
+/* Base card overrides for section 2 */
+.platform-page-section2-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  min-height: 320px;
+  padding: 32px 28px;
+  background: #ffffff;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 6px 24px rgba(6, 29, 70, 0.07);
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+    border-color 0.3s ease;
+}
+
+/* Top colored accent bar */
+.platform-page-section2-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 24px 24px 0 0;
+  transition: height 0.4s ease;
+}
+
+.platform-page-card-green::before {
+  background: linear-gradient(90deg, var(--color-green), #42e69a);
+}
+
+.platform-page-card-blue::before {
+  background: linear-gradient(90deg, var(--color-periwinkle), var(--color-dark-aqua));
+}
+
+.platform-page-card-purple::before {
+  background: linear-gradient(90deg, var(--color-lavender), var(--color-dark-lavender));
+}
+
+/* Hover-reveal overlay that slides up from bottom */
+.platform-page-section2-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0;
+  border-radius: 0 0 24px 24px;
+  transition: height 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  z-index: 1;
+}
+
+.platform-page-card-green::after {
+  background: linear-gradient(160deg, rgba(13, 182, 141, 0.92) 0%, rgba(5, 40, 80, 0.97) 100%);
+}
+
+.platform-page-card-blue::after {
+  background: linear-gradient(160deg, rgba(104, 142, 251, 0.92) 0%, rgba(5, 20, 70, 0.97) 100%);
+}
+
+.platform-page-card-purple::after {
+  background: linear-gradient(160deg, rgba(184, 156, 232, 0.92) 0%, rgba(20, 5, 60, 0.97) 100%);
+}
+
+/* On hover: lift card and expand overlay */
+.platform-page-section2-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(6, 29, 70, 0.14);
+}
+
+.platform-page-section2-card:hover::after {
+  height: 100%;
+}
+
+.platform-page-card-green:hover {
+  border-color: rgba(13, 182, 141, 0.4);
+}
+
+.platform-page-card-blue:hover {
+  border-color: rgba(104, 142, 251, 0.4);
+}
+
+.platform-page-card-purple:hover {
+  border-color: rgba(184, 156, 232, 0.4);
+}
+
+/* Static content (always visible) */
+.platform-page-section2-card .platform-page-card-icon {
+  z-index: 2;
+  position: relative;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+.platform-page-section2-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0d1e3d;
+  margin-bottom: 8px;
+  font-family: "Manrope", sans-serif;
+  z-index: 2;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.platform-page-section2-card .card-bold {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #5d7096;
+  z-index: 2;
+  position: relative;
+  transition: color 0.3s ease;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+/* Bullet list — hidden by default, revealed on hover */
+.platform-page-section2-card .platform-page-bullets-list {
+  position: absolute;
+  bottom: 28px;
+  left: 28px;
+  right: 28px;
+  z-index: 3;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.35s ease 0.1s, transform 0.35s ease 0.1s;
+  margin-top: 0;
+  padding: 0;
+}
+
+.platform-page-section2-card:hover .platform-page-bullets-list {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Override bullet text colors inside overlay */
+.platform-page-section2-card .platform-page-bullets-list li {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.platform-page-section2-card .platform-page-bullets-list li::before {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Card icon & title animate white on hover */
+.platform-page-section2-card:hover h3 {
+  color: #ffffff;
+}
+
+.platform-page-section2-card:hover .card-bold {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.platform-page-section2-card:hover .platform-page-card-icon {
+  transform: translateY(-4px) scale(1.05);
+  filter: brightness(1.2) drop-shadow(0 6px 16px rgba(255, 255, 255, 0.2));
+}
+
+/* new section 2 end */
+
+/* =====================================================
+   SECTION 6 — RIGHT-SIDE ARROW
+===================================================== */
+
+.platform-page-section6 {
+  background: #f7f7f7;
+  padding: 80px 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.platform-page-section6-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  text-align: left;
+}
+
+.platform-page-section6-quote-wrap {
+  flex: 1;
+}
+
+/* Right arrow button */
+.platform-page-section6-arrow {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid var(--color-periwinkle);
+  background: rgba(104, 142, 251, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  animation: arrowPulse 2.5s ease-in-out infinite;
+}
+
+.platform-page-section6-arrow svg {
+  width: 28px;
+  height: 28px;
+  color: var(--color-periwinkle);
+  transition: transform 0.3s ease;
+}
+
+.platform-page-section6-arrow:hover {
+  background: var(--color-periwinkle);
+  transform: scale(1.1);
+  box-shadow: 0 8px 32px rgba(104, 142, 251, 0.35);
+}
+
+.platform-page-section6-arrow:hover svg {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+@keyframes arrowPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(104, 142, 251, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 0 12px rgba(104, 142, 251, 0);
+  }
+}
+
+/* Responsive – stack on mobile */
+@media screen and (max-width: 800px) {
+  .platform-page-section6-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .platform-page-section6-arrow {
+    align-self: center;
+  }
+}
+
+.platform-page-icon {
+  width: 20px;
+  height: 20px;
 }

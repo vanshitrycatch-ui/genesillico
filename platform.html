@@ -78,8 +78,174 @@
     </div>
   </section>
   <!-- ====================== PLATFORM SECTION hero CARDS START====================== -->
+  <!-- section 2 start-->
 
-  <!-- <section class="platform-page-hero-cards-section">
+  <div class="platform-container">
+    <header class="main-header">
+      <h1>The gSage <span>Platform</span></h1>
+      <p>The precision-oncology platform for providers, hospitals, payers, and pharma</p>
+    </header>
+
+    <div class="top-nav-wrapper">
+      <nav class="top-nav">
+        <button class="nav-pill">Payers</button>
+        <button class="nav-pill active">Providers</button>
+        <button class="nav-pill">Hospital Administration</button>
+        <button class="nav-pill">Pharma & Research</button>
+      </nav>
+      <div class="nav-active-arrow"></div>
+    </div>
+
+    <div class="dashboard-grid">
+
+      <main class="layers-column">
+
+        <section class="layer-block border-green-container">
+          <div class="layer-header text-green">
+            <img src="assets/icons/GS-2026-ICON-Products.svg" alt="" class="platform-page-icon">
+            EXPERIENCE LAYER - PRODUCTS
+          </div>
+          <div class="layer-row">
+            <div class="block-card hover-reveal border-green">
+              <div class="card-title">Casebook</div>
+              <span class="badge badge-green">FOR PROVIDERS & HOSPITALS</span>
+              <p class="description">The AI-ready patient context, fuels CancerAI, the twin & MyCasebook.</p>
+            </div>
+            <div class="block-card hover-reveal border-green">
+              <div class="card-title">MyCasebook</div>
+              <span class="badge badge-purple">FOR PATIENTS</span>
+              <p class="description">The patient's view of their journey, results, care plan & progress.</p>
+            </div>
+            <div class="block-card hover-reveal border-green">
+              <div class="card-title">CancerAI</div>
+              <span class="badge badge-blue">AGENTIC AI INTERFACE</span>
+              <p class="description">Ask the Digital Twin, reasons over context, variants & evidence.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="layer-connector">
+          <div class="big-arrow-up bg-green"></div>
+        </div>
+
+        <section class="layer-block">
+          <div class="layer-header text-aqua">
+            <img src="assets/icons/GS-2026-ICON-Intelligence.svg" alt="" class="platform-page-icon">
+
+            INTELLIGENCE LAYER · WORKFLOWS
+          </div>
+          <div class="layer-row">
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Digital Twin</div>
+              <p class="description">Simulate the patient; model therapy response & outcome trajectories.</p>
+            </div>
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Molecular Tumor Board</div>
+              <p class="description">Auto-drafted MTB case summaries & recommendations for the board to review.</p>
+            </div>
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Next Line of Therapy</div>
+              <p class="description">Evidence-backed next-treatment options with supporting rationale.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="layer-connector">
+          <div class="big-arrow-up bg-blue"></div>
+        </div>
+
+        <section class="layer-block">
+          <div class="layer-header text-blue">
+            <img src="assets/icons/GS-2026-ICON-Engine.svg" alt="" class="platform-page-icon">
+            AI / ML ENGINE · AGENTS · INFERENCE · CONTEXT
+          </div>
+          <div class="layer-row">
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Agents & Tools</div>
+              <p class="description">Reusable agents & tools used across every workflow: biomarker, evidence retrieval,
+                matching.</p>
+            </div>
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Inference Pipelines</div>
+              <p class="description">Variant · Pathway · Drug-response · Decision Aggregator → predictions, risk,
+                toxicity.</p>
+            </div>
+            <div class="block-card hover-reveal border-blue">
+              <div class="card-title">Patient Context (ICPCM)</div>
+              <p class="description">Clinical + molecular + imaging + AI + provenance → Genesilico Patient Context.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="layer-connector">
+          <div class="big-arrow-up bg-purple"></div>
+        </div>
+
+        <section class="layer-block">
+          <div class="layer-header text-purple">
+            <svg class="layer-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+            DATA FOUNDATION · ACQUIRE <span class="arrow">→</span> STANDARDIZE <span class="arrow">→</span> STRUCTURE
+          </div>
+          <div class="layer-row process-row">
+            <div class="block-card hover-reveal border-purple process-card">
+              <div class="card-title">Acquisition & Ingestion</div>
+              <p class="description">Always-on connectors: FHIR pulls, HL7v2 feeds, files, CSVs → raw zones + artifact
+                registry.</p>
+              <div class="process-arrow"></div>
+            </div>
+            <div class="block-card hover-reveal border-purple process-card">
+              <div class="card-title">Standardize & Validate</div>
+              <p class="description">HL7v2 / CSV → FHIR conversion validated via Firely · US Core R4 + Oncology Profile.
+              </p>
+              <div class="process-arrow"></div>
+            </div>
+            <div class="block-card hover-reveal border-purple process-card">
+              <div class="card-title">Domain ETL → Canonical</div>
+              <p class="description">Clinical · Omics · Imaging ETL → Genesilico Data Model (clinical/omics/imaging
+                tables).</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <aside class="sidebar-column">
+        <div class="governance-box">
+          <div class="governance-title">CROSS-CUTTING - TRUST & GOVERNANCE</div>
+          <ul class="governance-list">
+            <li><span>•</span> HIPAA-aligned privacy & security</li>
+            <li><span>•</span> Data provenance</li>
+            <li><span>•</span> RUO → SaMD pathway</li>
+            <li><span>•</span> Audit trail & QC</li>
+            <li><span>•</span> Validated AI pipelines</li>
+            <li><span>•</span> Software-generated reports</li>
+            <li><span>•</span> Interoperability (FHIR / HL7)</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div class="layer-connector" style="margin-top: 10px;">
+      <div class="big-arrow-up bg-purple" style="opacity: 0.5;"></div>
+    </div>
+
+    <div class="inputs-bar">
+      <div class="inputs-title">
+        <img src="assets/icons/GS-2026-ICON-Inputs.svg" alt="" class="platform-page-icon">
+        INPUTS
+      </div>
+      <div class="inputs-content">
+        EHR (FHIR/HL7v2) · Pathology · Radiology/PACS · Deep Precision NGS (ctDNA/FFPE) · 3rd-party NGS tests ·
+        Molecular reports · Clinical PDFs · Wearables
+      </div>
+    </div>
+  </div>
+
+
+  <!-- section 2 end -->
+  <section class="platform-page-hero-cards-section">
     <div class="platform-page-hero-cards">
       
 
@@ -675,17 +841,27 @@
 
   <section class="platform-page-section6">
     <div class="platform-page-section6-container">
-      <blockquote class="platform-page-section6-quote">
-        <!-- <span class="platform-page-section6-quote-mark">“</span> -->
+      <div class="platform-page-section6-quote-wrap">
+        <blockquote class="platform-page-section6-quote">
+          <span class="platform-page-section6-quote-mark">“</span>
 
-        Trustworthy AI in oncology will not be the model with the most data —
-        but the one that can prove, explain and govern every decision it makes
-        for a patient.
+          Trustworthy AI in oncology will not be the model with the most data —
+          but the one that can prove, explain and govern every decision it makes
+          for a patient.
 
-        <!-- <span class="platform-page-section6-quote-mark">”</span> -->
-      </blockquote>
+          <span class="platform-page-section6-quote-mark">”</span>
+        </blockquote>
 
-      <!-- <p class="platform-page-section6-author">GeneSilico Thesis</p> -->
+        <p class="platform-page-section6-author">GeneSilico Thesis</p>
+      </div>
+
+      <!-- Right-side arrow -->
+      <a href="#" class="platform-page-section6-arrow" aria-label="Next">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </a>
     </div>
   </section>
   <!-- =======================  SECTION 6 END ==========================-->
