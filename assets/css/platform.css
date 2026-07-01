@@ -72,9 +72,10 @@
 
 .platform-page-hero {
   padding: 160px 100px 100px;
-  background-color: #071d46;
+  background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   position: relative;
   overflow: hidden;
+  min-height: 630px;
 }
 
 .platform-page-hero::before {
@@ -1671,6 +1672,7 @@
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
 }
+
 .platform-page-card-05::before {
   background: linear-gradient(90deg, #69e6e6, #53b6c3);
   border-left: 7px solid var(--color-dark-aqua);
@@ -1696,9 +1698,9 @@
 } */
 
 .platform-page-card-02::before {
-    background: linear-gradient(90deg, #f8dcff, #e7a8f8);
-    border-left: 7px solid var(--color-pink);
-    border-right: 7px solid var(--color-pink);
+  background: linear-gradient(90deg, #f8dcff, #e7a8f8);
+  border-left: 7px solid var(--color-pink);
+  border-right: 7px solid var(--color-pink);
 }
 
 .platform-page-card-01::before {
@@ -1881,6 +1883,7 @@
 /* Section 6 styles moved to bottom — see SECTION 6 RIGHT-SIDE ARROW block */
 
 .platform-page-section6-quote {
+  text-align: center;
   margin: 0;
   font-family: "TeX Gyre Pagella", serif;
   font-style: italic;
@@ -2146,13 +2149,21 @@
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
 
-  .platform-page-hero,
+  .platform-page-timeline-card {
+    width: 96%;
+  }
+
   .platform-page-section2,
   .platform-page-section3,
   .platform-page-trust-stack,
   .platform-page-section5,
   .platform-page-section6 {
     padding: 80px 40px;
+  }
+
+  .platform-page-hero {
+    padding: 160px 40px;
+
   }
 
   .platform-page-hero-cards-section {
@@ -2434,6 +2445,7 @@
 .aqua-heading {
   color: var(--color-aqua) !important;
 }
+
 .blue2-heading {
   color: var(--color-periwinkle) !important;
 }
