@@ -908,8 +908,8 @@ label {
 .home-page-banner-content span {
   font-size: 14px;
   letter-spacing: 1px;
-  font-weight: 100;
-  color: #88cef1;
+  font-weight: 500;
+  color: var(--color-aqua);
 }
 
 .home-page-banner-content h3 {
@@ -1826,7 +1826,7 @@ label {
   }
 
   .home-page-section5-header {
-    margin-bottom: 50px;
+    margin-bottom: 20px;
   }
 
   .home-page-section5-heading {
