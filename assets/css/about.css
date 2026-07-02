@@ -18,7 +18,7 @@
 
 /* Glow circles */
 
-.aboutHero::before {
+/* .aboutHero::before {
     content: "";
     position: absolute;
     width: 520px;
@@ -28,7 +28,7 @@
     top: -120px;
     right: -100px;
     pointer-events: none;
-}
+} */
 
 
 .aboutHeroContent {
@@ -52,28 +52,35 @@
     letter-spacing: 1px;
     margin-bottom: 30px;
 }
-.aboutmerge{
+
+.aboutmerge {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 60px;
     width: 100%;
 }
-.aboutleft{
+
+.aboutleft {
     flex: 1;
 }
-.aboutright{
+
+.aboutright {
     flex-shrink: 0;
     width: 220px;
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
+    top: 88px;
 }
-.aboutright img{
+
+.aboutright img {
     width: 100%;
     height: auto;
     max-width: 220px;
 }
+
 .about_dot {
     width: 8px;
     height: 8px;
@@ -83,7 +90,7 @@
 }
 
 .aboutHero h1 {
-    font-size: 54px;
+    font-size: 53px;
     line-height: 1.3;
     font-weight: 300;
     color: white;
@@ -108,7 +115,7 @@
 }
 
 .aboutHeroParagraphs {
-    margin-top: 40px;
+    margin-top: 15px;
     max-width: 850px;
 }
 
@@ -118,7 +125,11 @@
     line-height: 1.75;
     letter-spacing: 0;
     font-weight: 300;
-    margin-top: 25px;
+    margin-top: 20px;
+}
+
+.aboutHeroParagraphs p:first-child {
+    margin-top: 0;
 }
 
 .highlight-cyan {
@@ -1702,7 +1713,7 @@
     }
 
     .aboutHero {
-        padding: 120px 20px 60px 20px;
+        padding: 150px 20px;
         height: auto;
         min-height: auto;
     }
@@ -1721,6 +1732,7 @@
         width: 80px;
         margin-bottom: 10px;
         align-self: flex-start;
+        top: 0;
     }
 
     .aboutHero h1 {
@@ -1735,14 +1747,18 @@
     }
 
     .aboutHeroParagraphs {
-        margin-top: 20px;
+        margin-top: 10px;
         max-width: 100%;
     }
 
     .aboutHeroParagraphs p {
         font-size: 16px;
         line-height: 1.6;
-        margin-top: 20px;
+        margin-top: 15px;
+    }
+
+    .aboutHeroParagraphs p:first-child {
+        margin-top: 0;
     }
 
     .about_section2Content h2,
@@ -1906,7 +1922,7 @@
     }
 
     .aboutHero {
-        padding: 140px 40px 80px 40px;
+        padding: 160px 40px;
         height: auto;
         min-height: auto;
     }
@@ -1925,6 +1941,7 @@
     .aboutright {
         width: 120px;
         flex-shrink: 0;
+        top: 20px;
     }
 
     .aboutHero h1 {
@@ -1939,13 +1956,17 @@
     }
 
     .aboutHeroParagraphs {
-        margin-top: 30px;
+        margin-top: 12px;
     }
 
     .aboutHeroParagraphs p {
         font-size: 17px;
         line-height: 1.65;
-        margin-top: 22px;
+        margin-top: 18px;
+    }
+
+    .aboutHeroParagraphs p:first-child {
+        margin-top: 0;
     }
 
     .about_section2Content h2,
@@ -2075,6 +2096,7 @@
     .aboutright {
         width: 180px;
         flex-shrink: 0;
+        top: 35px;
     }
 
     .aboutHero h1 {
@@ -2088,10 +2110,18 @@
         margin-bottom: 30px;
     }
 
+    .aboutHeroParagraphs {
+        margin-top: 15px;
+    }
+
     .aboutHeroParagraphs p {
         font-size: 18px;
         line-height: 1.7;
-        margin-top: 25px;
+        margin-top: 20px;
+    }
+
+    .aboutHeroParagraphs p:first-child {
+        margin-top: 0;
     }
 
     .about_section2Content h2,
