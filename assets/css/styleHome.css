@@ -70,8 +70,9 @@ label {
 
 .home-page-hero {
   position: relative;
-  height: 700px;
+  /* height: 700px; */
   overflow: hidden;
+  padding: 160px 100px 100px;
 }
 
 #home-page-heroBgVideo {
@@ -104,7 +105,7 @@ label {
   justify-content: center;
   color: white;
   max-width: 700px;
-  padding-left: 100px;
+  /* padding-left: 100px; */
 }
 
 .home-page-heroContent h1 {

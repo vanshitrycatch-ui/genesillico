@@ -7,11 +7,11 @@
 .aboutHero {
     position: relative;
     overflow: hidden;
-    min-height: 700px;
+
     height: auto;
     display: flex;
     align-items: center;
-    padding: 160px 100px 100px 100px;
+    padding: 160px 100px 100px;
     background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
     box-sizing: border-box;
 }
