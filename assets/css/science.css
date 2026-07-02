@@ -28,6 +28,9 @@
     color: var(--color-aqua);
 }
 
+.science-page-peer-inner .science-page-highlight-blue {
+    color: var(--color-periwinkle);
+}
 
 .science-page-btn-dark {
     background: var(--navy-mid);
@@ -359,11 +362,11 @@
 }
 
 .science-page-flow-desc {
-    font-size: 1rem;
+    font-size: 18px;
     color: #ffffffd1;
     line-height: 1.7;
-    margin-bottom: 3.5rem;
-    max-width: 540px;
+    margin-bottom: 40px;
+    max-width: 680px;
 }
 
 .science-page-flow-diagram {
@@ -428,7 +431,7 @@
     border: 1.5px solid var(--color-green);
     border-radius: 30px;
     padding: 0.65rem 1.25rem;
-    font-size: 0.8rem;
+    font-size: 15px;
     font-weight: 700;
     color: #fff;
     transition: all 0.2s;
@@ -462,7 +465,7 @@
     background: var(--color-periwinkle);
     border-radius: 12px;
     padding: 0.75rem 1rem;
-    font-size: 0.8rem;
+    font-size: 15px;
     font-weight: 700;
     color: var(--white);
     text-align: center;
@@ -476,7 +479,7 @@
 }
 
 .science-page-flow-ex-item.science-page-purple-pill {
-    background: var(--color-dark-lavender);
+    background: var(--color-lavender);
 }
 
 .science-page-flow-ex-item.science-page-purple-pill:hover {
@@ -489,7 +492,7 @@
     border: 1.5px solid var(--color-aqua);
     border-radius: 30px;
     padding: 0.65rem 1.25rem;
-    font-size: 0.8rem;
+    font-size: 15px;
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -524,7 +527,7 @@
 
 .science-page-flow-footnote {
     margin-top: 2.5rem;
-    font-size: 0.72rem;
+    font-size: 18px;
     color: var(--color-aqua);
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     padding-top: 1.5rem;
@@ -532,14 +535,23 @@
 
 /* ─── SECTION 4: CLOSED LOOP ─── */
 .science-page-loop {
-    background: #f7f4ff;
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
     padding: 100px;
     color: var(--dark-text);
     overflow: hidden;
 }
 
 .science-page-loop-inner {
-    max-width: 1200px;
+
     margin: 0 auto;
 }
 
@@ -627,19 +639,27 @@
 }
 
 .science-page-loop-step:nth-child(1) .science-page-step-num {
-    color: #10b981;
+    color: var(--color-green);
+
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-loop-step:nth-child(2) .science-page-step-num {
-    color: #3b82f6;
+    color: var(--color-periwinkle);
+
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-loop-step:nth-child(3) .science-page-step-num {
-    color: #8b5cf6;
+    color: var(--color-dark-lavender);
+
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-loop-step:nth-child(4) .science-page-step-num {
-    color: #06b6d4;
+    color: var(--color-dark-aqua);
+
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-loop-step h3 {
@@ -665,7 +685,7 @@
 }
 
 .science-page-loop-feedback {
-    background: var(--white);
+    background: white;
     border: 1.5px solid rgba(59, 130, 246, 0.5);
     border-radius: var(--r-md);
     padding: 1.25rem 2.25rem;
@@ -699,7 +719,7 @@
 }
 
 .science-page-scoring-inner {
-    max-width: 1200px;
+    /* max-width: 1200px; */
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -737,14 +757,14 @@
     font-size: 3.5rem;
     font-weight: 800;
     line-height: 1;
-    background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+    background: linear-gradient(white);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
 
 .science-page-score-label {
-    font-size: 0.78rem;
+    font-size: 18px;
     color: #8892b0;
     margin-top: 0.25rem;
 }
@@ -770,30 +790,30 @@
 }
 
 .science-page-score-dot {
-    width: 28px;
-    height: 28px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     margin: 0 auto 0.85rem;
 }
 
 .science-page-score-inputs .science-page-score-input:nth-child(1) .science-page-score-dot {
-    background: #3b82f6;
+    background: var(--color-periwinkle);
 }
 
 .science-page-score-inputs .science-page-score-input:nth-child(2) .science-page-score-dot {
-    background: #06b6d4;
+    background: var(--color-aqua);
 }
 
 .science-page-score-inputs .science-page-score-input:nth-child(3) .science-page-score-dot {
-    background: #8b5cf6;
+    background: var(--color-lavender);
 }
 
 .science-page-score-inputs .science-page-score-input:nth-child(4) .science-page-score-dot {
-    background: #10b981;
+    background: var(--color-green);
 }
 
 .science-page-score-input p {
-    color: #8892b0;
+    color: #a7b0cd;
     line-height: 1.55;
     font-size: 15px;
 }
@@ -804,13 +824,22 @@
 
 /* ─── SECTION 6: PATIENT TIMELINE ─── */
 .science-page-patient {
-    background: #f4f7ff;
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
     padding: 100px;
     color: var(--dark-text);
 }
 
 .science-page-patient-inner {
-    max-width: 1200px;
+    /* max-width: 1200px; */
     margin: 0 auto;
 }
 
@@ -822,14 +851,14 @@
 }
 
 .science-page-patient h2 span.science-page-highlight-blue {
-    color: #4c6ef5;
+    color: var(--color-periwinkle);
 }
 
 .science-page-patient-intro {
-    font-size: 0.95rem;
+    font-size: 18px;
     color: var(--mid-text);
     line-height: 1.7;
-    margin-bottom: 4.5rem;
+    margin-bottom: 30px;
     max-width: 620px;
 }
 
@@ -960,16 +989,26 @@
     backdrop-filter: blur(8px);
     transition: .45s cubic-bezier(.2, .8, .2, 1);
     cursor: pointer;
+    border: 1.5px solid var(--text-dark);
 }
 
 .science-page-ranking {
-    background: radial-gradient(circle at top left, rgba(83, 208, 165, .08), transparent 40%), radial-gradient(circle at bottom right, rgba(191, 170, 255, .08), transparent 40%), #f5f7fa;
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
     padding: 100px;
     color: var(--dark-text);
 }
 
 .science-page-ranking-inner {
-    max-width: 1200px;
+
     margin: 0 auto;
 }
 
@@ -981,11 +1020,11 @@
 }
 
 .science-page-ranking-desc {
-    font-size: 1rem;
+    font-size: 18px;
     color: var(--mid-text);
     line-height: 1.7;
-    margin-bottom: 3.5rem;
-    max-width: 600px;
+    margin-bottom: 30px;
+    max-width: 700px;
 }
 
 .science-page-report-card {
@@ -1009,7 +1048,7 @@
 
 
 .science-page-report-header-label {
-    font-size: 0.6rem;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -1018,13 +1057,13 @@
 }
 
 .science-page-report-header-val {
-    font-size: 0.85rem;
+    font-size: 18px;
     font-weight: 600;
     color: var(--white);
 }
 
 .science-page-therapy-row {
-    padding: 2rem 2rem;
+    padding: 20px 40px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     display: grid;
     grid-template-columns: 80px 1fr auto;
@@ -1042,7 +1081,7 @@
 }
 
 .science-page-rank-block {
-    text-align: left;
+    text-align: center;
 }
 
 .science-page-rank-label {
@@ -1052,24 +1091,26 @@
     text-transform: uppercase;
     color: var(--color-periwinkle);
     margin-bottom: 5px;
+    text-align: center;
 }
 
 .science-page-rank-num {
-    font-size: 2.5rem;
+    font-size: 50px;
     font-weight: 800;
     line-height: 1;
-    color: var(--white);
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-therapy-name {
-    font-size: 1.15rem;
+    font-size: 24px;
     font-weight: 700;
     color: var(--white);
     margin-bottom: 0.5rem;
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-therapy-reason {
-    font-size: 0.82rem;
+    font-size: 15px;
     color: var(--muted);
     margin-bottom: 1rem;
     line-height: 1.6;
@@ -1082,9 +1123,9 @@
 }
 
 .science-page-tag {
-    font-size: 0.68rem;
+    font-size: 14px;
     font-weight: 600;
-    padding: 0.25rem 0.65rem;
+    padding: 6px 14px;
     border-radius: 40px;
     border: 1px solid;
 }
@@ -1120,7 +1161,7 @@
 }
 
 .science-page-score-block {
-    text-align: right;
+    text-align: center;
 }
 
 .science-page-score-lbl {
@@ -1128,33 +1169,43 @@
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--muted);
+    color: var(--color-lavender);
     margin-bottom: 0.2rem;
 }
 
 .science-page-score-val {
-    font-size: 2.5rem;
-    font-weight: 800;
+    font-size: 50px;
+    font-weight: 900;
     line-height: 1;
     color: var(--white);
+    font-family: "TeX Gyre Pagella", serif !important;
 }
 
 .science-page-disclaimer {
-    margin-top: 1.25rem;
-    font-size: 0.72rem;
+    margin-top: 18px;
+    font-size: 18px;
     color: var(--mid-text);
-    font-style: italic;
+
 }
 
 /* ─── SECTION 8: PATHWAY ─── */
 .science-page-pathway {
-    background: var(--light-bg);
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
     padding: 100px;
     color: var(--dark-text);
 }
 
 .science-page-pathway-inner {
-    max-width: 1200px;
+    /* max-width: 1200px; */
     margin: 0 auto;
 }
 
@@ -1165,15 +1216,15 @@
 }
 
 .science-page-pathway h2 span.science-page-highlight-blue {
-    color: #4c6ef5;
+    color: var(--color-periwinkle);
 }
 
 .science-page-pathway-desc {
-    font-size: 1rem;
+    font-size: 18px;
     color: var(--mid-text);
     line-height: 1.7;
     margin-bottom: 3.5rem;
-    max-width: 540px;
+    max-width: 720px;
 }
 
 .science-page-pathway-diagram {
@@ -1206,7 +1257,7 @@
 }
 
 .science-page-pw-node h4 {
-    font-size: 0.95rem;
+    font-size: 15px;
     font-weight: 700;
     margin-bottom: 0.2rem;
 }
@@ -1218,12 +1269,12 @@
 
 .science-page-pw-gate {
     background: white;
-    border-left: 5px solid var(--violet);
-    border-right: 5px solid var(--violet);
+    border-left: 5px solid var(--color-lavender);
+    border-right: 5px solid var(--color-lavender);
 }
 
 .science-page-pw-gate .science-page-pw-node-label {
-    color: var(--violet);
+    color: var(--color-violet);
 }
 
 .science-page-pw-gate h4 {
@@ -1329,8 +1380,8 @@
 
 .science-page-pw-watch {
     background: white;
-    border-left: 5px solid var(--green);
-    border-right: 5px solid var(--green);
+    border-left: 5px solid var(--color-green);
+    border-right: 5px solid var(--color-green);
     margin-top: 5px;
 }
 
@@ -1366,13 +1417,22 @@
 
 /* ─── SECTION 10: PEER REVIEWED ─── */
 .science-page-peer {
-    background: var(--light-bg);
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
     padding: 100px;
     color: var(--dark-text);
 }
 
 .science-page-peer-inner {
-    max-width: var(--max-w);
+    /* max-width: var(--max-w); */
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -1403,7 +1463,7 @@
 }
 
 .science-page-peer-left p {
-    font-size: 15px;
+    font-size: 18px;
     color: var(--mid-text);
     line-height: 1.75;
 }
@@ -1452,7 +1512,7 @@
     background: white;
     border: 1.5px solid #a7f3d0;
     border-radius: var(--r-md);
-    padding: 2.5rem;
+    padding: 25px;
     box-shadow: 0 8px 32px rgba(4, 120, 87, 0.04);
     width: 100%;
 }
@@ -1463,14 +1523,14 @@
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--green);
-    margin-bottom: 0.75rem;
+    margin-bottom: 6px;
 }
 
 .science-page-paper-title {
     font-size: 1.2rem;
     font-weight: 700;
     color: var(--dark-text);
-    margin-bottom: 0.75rem;
+    margin-bottom: 6px;
     line-height: 1.45;
 }
 
@@ -1529,6 +1589,14 @@
     font-size: 0.8rem;
     letter-spacing: 0.08em;
     padding: 0.85rem 2rem;
+}
+
+.home-page-section4-header p {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #222;
+    max-width: 720px;
 }
 
 /* ─── FOOTER ─── */
@@ -1625,6 +1693,7 @@
     opacity: 0;
     transform: translateY(28px);
     transition: opacity 0.6s ease, transform 0.6s ease;
+    /* max-width: 700px; */
 }
 
 .science-page-fade-up.science-page-visible {
@@ -1893,6 +1962,30 @@
 
 /* ─── RESPONSIVE: 0–500 ─── */
 @media (max-width: 500px) {
+    .science-page-disclaimer {
+        font-size: 15px;
+        text-align: right;
+    }
+
+    .science-page-ranking-desc,
+    .science-page-report-header-val,
+    .science-page-pathway-desc,
+    .science-page-report-heading p,
+    .science-page-peer-left p,
+    .science-page-paper-desc {
+        font-size: 15px !important;
+
+    }
+
+    .science-page-paper-title {
+        font-size: 18px;
+    }
+
+    .science-page-bottom-banner-content p {
+        font-size: 15px !important;
+
+    }
+
     .home-page-section4-header p {
         font-size: 15px !important;
     }
@@ -2063,7 +2156,7 @@
     .science-page-peer-left h2,
     .science-page-cta h2,
     .science-page-report-heading h2 {
-        font-size: 30px !important;
+        font-size: 32px !important;
         line-height: 1.2;
     }
 
@@ -2160,12 +2253,10 @@
         padding-left: 2rem;
         padding-bottom: 1.5rem;
         border-left: 2px solid #dde3f5;
-        margin-left: 13px;
+        margin-left: 17px;
     }
 
-    .science-page-tl-item:last-child {
-        border-left: none;
-    }
+
 
     .science-page-tl-dot {
         top: 0;
@@ -2183,7 +2274,7 @@
         grid-template-columns: 1fr;
         padding: 1.5rem 1.25rem;
         gap: 1rem;
-        border-bottom: 1px solid black;
+
     }
 
     .science-page-rank-block {
@@ -2277,7 +2368,16 @@
 
 .sci-page-section2 {
     padding: 100px;
-    background-color: #f3f4f5;
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.12) 0%,
+            rgba(16, 185, 129, 0.06) 25%,
+            transparent 65%),
+        radial-gradient(circle at bottom left,
+            rgba(104, 142, 251, 0.15) 0%,
+            rgba(104, 142, 251, 0.08) 25%,
+            transparent 65%),
+        #ffffff;
 }
 
 /*=========================================== Section 2 css start========================================== */
@@ -2449,8 +2549,8 @@
 =========================================*/
 
 .science-page-report-icon {
-    width: 35px;
-    height: 35px;
+    width: 65px;
+    height: 65px;
     margin-bottom: 28px;
     display: flex;
     align-items: center;
@@ -2473,6 +2573,7 @@
     font-weight: 600;
     margin-bottom: 14px;
     transition: color .35s ease;
+    font-family: "Manrope", sans-serif !important;
 }
 
 .science-page-report-card p {
@@ -2591,11 +2692,17 @@
 
 @media screen and (min-width:501px) and (max-width:800px) {
 
+    .science-page-report-header {
+        gap: 25px;
+    }
+
     .science-page-ranking,
     .science-page-patient,
     .science-page-scoring,
     .science-page-loop,
-    .science-page-flow {
+    .science-page-flow,
+    .science-page-pathway,
+    .science-page-peer {
         padding: 80px 40px !important;
     }
 
