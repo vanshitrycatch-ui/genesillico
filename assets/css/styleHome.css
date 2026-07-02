@@ -70,7 +70,7 @@ label {
 
 .home-page-hero {
   position: relative;
-  height: 100vh;
+  height: 700px;
   overflow: hidden;
 }
 
@@ -98,7 +98,7 @@ label {
 .home-page-heroContent {
   position: relative;
   z-index: 2;
-  height: 100vh;
+  height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -138,13 +138,14 @@ label {
   gap: 15px;
   margin-top: 30px;
 }
-.home-page-hero-h2{
+
+.home-page-hero-h2 {
   font-size: 21px !important;
-    color: white;
-    font-family: "Manrope", sans-serif !important;
-    margin-top: 25px;
-    font-weight: 500;
-    letter-spacing: 1px;
+  color: white;
+  font-family: "Manrope", sans-serif !important;
+  margin-top: 25px;
+  font-weight: 500;
+  letter-spacing: 1px;
 }
 
 /* ================= VIDEO MODAL ================= */
@@ -274,7 +275,7 @@ label {
   font-size: 14px;
   margin-bottom: 20px;
   font-weight: 300;
-  font-family: "Manrope", sans-serif !important; 
+  font-family: "Manrope", sans-serif !important;
 }
 
 .home-page-stat-card p {
@@ -920,9 +921,11 @@ label {
 .home-page-banner-content p {
   color: #d4d9e8;
 }
-.home-page-banner-content sup{
-    font-size: 14px;
+
+.home-page-banner-content sup {
+  font-size: 14px;
 }
+
 .home-page-platform-content {
   display: flex;
   align-items: center;
@@ -1034,10 +1037,11 @@ label {
   margin-bottom: 60px;
 }
 
-.home-page-tag{
+.home-page-tag {
   color: var(--color-green);
   font-size: 16px;
 }
+
 .home-page-section5-heading {
   max-width: 1100px;
   line-height: 1.05;
@@ -1083,7 +1087,7 @@ label {
   font-size: 18px;
   color: #0d224c;
   font-weight: 700;
-   font-family: "Manrope", sans-serif !important;
+  font-family: "Manrope", sans-serif !important;
   margin: 0;
   transition:
     color 0.35s ease,
@@ -1425,11 +1429,7 @@ label {
 
 /* Responsive */
 
-@media(max-width:768px) {
-
- 
-
-}
+@media(max-width:768px) {}
 
 /* ====================blog end =================================*/
 
@@ -1635,10 +1635,13 @@ label {
   /* HERO */
 
   .home-page-hero {
-    min-height: 100vh;
+    height: auto;
+    min-height: 500px;
   }
 
   .home-page-heroContent {
+    height: auto;
+    min-height: 500px;
     padding: 120px 20px 60px;
     max-width: 100%;
   }
@@ -1694,7 +1697,8 @@ label {
   .home-page-stat-card h3 {
     font-size: 38px;
   }
-  .home-page-stat-card h4{
+
+  .home-page-stat-card h4 {
     font-size: 18px;
     margin-bottom: 10px;
   }
@@ -1726,8 +1730,9 @@ label {
   .home-page-homeSection3Text {
     font-size: 16px;
   }
-  .home-page-banner-content sup{
-   font-size: 10px;
+
+  .home-page-banner-content sup {
+    font-size: 10px;
   }
 
 
@@ -1784,9 +1789,11 @@ label {
     width: 45px;
     height: 45px;
   }
-.card {
-  min-height: 250px !important;
-}
+
+  .card {
+    min-height: 250px !important;
+  }
+
   .home-page-section4-grid {
     grid-template-columns: 1fr;
   }
@@ -1844,12 +1851,15 @@ label {
     max-width: 100%;
     padding: 20px;
   }
-  .home-page-section5-footer{
+
+  .home-page-section5-footer {
     font-size: 15px;
   }
-.home-page-tag{
-  font-size: 13px;
-}
+
+  .home-page-tag {
+    font-size: 13px;
+  }
+
   /* blog */
 
   /* ================= BLOG SECTION ================= */
@@ -1974,9 +1984,14 @@ label {
 }
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
-  /* HERO */
+  .home-page-hero {
+    height: auto;
+    min-height: 600px;
+  }
 
   .home-page-heroContent {
+    height: auto;
+    min-height: 600px;
     padding-left: 40px;
     max-width: 85%;
   }
@@ -2144,10 +2159,11 @@ label {
   }
 
   /* blog */
-  .blog-wrapper{
+  .blog-wrapper {
     padding: 80px 40px;
   }
-   .blog-card {
+
+  .blog-card {
 
     flex-direction: column;
 

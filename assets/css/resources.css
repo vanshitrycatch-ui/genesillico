@@ -51,7 +51,10 @@
     padding: 160px 100px 100px;
     position: relative;
     overflow: hidden;
-    height: 630px;
+    height: 700px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
 }
 
 /* Subtle mesh grid overlay */
@@ -1923,6 +1926,8 @@
 
     .resource-hero-section {
         padding: 160px 40px;
+        height: auto;
+        min-height: 600px;
     }
 
     .resource-text-center {
@@ -1942,6 +1947,8 @@
 
     .resource-hero-section {
         padding: 160px 20px;
+        height: auto;
+        min-height: 500px;
     }
 
     .resource-container {
