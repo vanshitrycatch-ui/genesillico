@@ -530,7 +530,7 @@
 }
 
 .platform-container .main-header h1 span {
-  color: #54bff6;
+  color: var(--color-aqua);
   font-family: "TeX Gyre Pagella", serif;
 }
 
@@ -574,18 +574,19 @@
   color: #fff;
 }
 
-.nav-pill.active {
+/* .nav-pill.active {
   background: rgba(84, 191, 246, 0.15);
   border-color: #54bff6;
   color: #54bff6;
   font-weight: 600;
-}
+} */
 
 /* The arrow triangle that appears below the active pill */
 .nav-active-arrow {
   display: flex;
-  justify-content: center;
+  /* justify-content: center; */
   padding: 8px 0 0;
+  padding-left: 35%;
   /* Use JS or a fixed offset — for the static "Providers" active state, align to 2nd pill roughly */
 }
 
@@ -596,7 +597,7 @@
   height: 0;
   border-left: 12px solid transparent;
   border-right: 12px solid transparent;
-  border-bottom: 14px solid #54bff6;
+  border-bottom: 14px solid var(--color-green);
 }
 
 /* ---- DASHBOARD GRID ---- */
@@ -676,7 +677,7 @@
   border: 1.5px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 18px 16px;
-  min-height: 90px;
+  /* min-height: 90px; */
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -688,7 +689,7 @@
 .block-card:hover {
   transform: translateY(-3px);
   background: rgba(5, 28, 90, 0.85);
-  min-height: 120px;
+  /* min-height: 120px; */
 }
 
 .border-green:hover {
@@ -707,7 +708,7 @@
   font-size: 15px;
   font-weight: 600;
   color: #ffffff;
-  margin-bottom: 15px;
+  /* margin-bottom: 15px; */
   font-family: "Manrope", sans-serif;
   transition: margin-bottom 0.3s ease;
 }
@@ -736,40 +737,42 @@
 /* ---- BADGES ---- */
 .badge {
   display: inline-block;
-  padding: 10px 20px;
+  /* padding: 10px 20px; */
   border-radius: 999px;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-top: 5px;
+  /* margin-bottom: 8px; */
 }
 
 .badge-green {
 
-  background: rgba(0, 212, 168, 0.18);
+  /* background: rgba(0, 212, 168, 0.18); */
   color: var(--color-green);
-  border: 1px solid rgba(0, 212, 168, 0.35);
+  /* border: 1px solid rgba(0, 212, 168, 0.35); */
 }
 
 .badge-purple {
-  background: rgba(156, 107, 255, 0.18);
+  /* background: rgba(156, 107, 255, 0.18); */
   color: var(--color-lavender);
-  border: 1px solid rgba(156, 107, 255, 0.35);
+  /* border: 1px solid rgba(156, 107, 255, 0.35); */
 }
 
 .badge-blue {
-  background: rgba(84, 191, 246, 0.18);
+  /* background: rgba(84, 191, 246, 0.18); */
   color: var(--color-aqua);
-  border: 1px solid rgba(84, 191, 246, 0.35);
+  /* border: 1px solid rgba(84, 191, 246, 0.35); */
 }
 
 /* ---- LAYER CONNECTOR / ARROWS ---- */
 .layer-connector {
   display: flex;
-  justify-content: center;
+  /* justify-content: center; */
   align-items: center;
-  padding: 6px 0;
+  padding: 8px 0 0;
+  padding-left: 45%;
 }
 
 .big-arrow-up {
@@ -779,18 +782,26 @@
   border-right: 18px solid transparent;
 }
 
+.bg-aqua {
+  border-bottom: 20px solid var(--color-aqua);
+}
+
 .bg-green {
   border-bottom: 20px solid var(--color-green);
 }
 
 .bg-blue {
-  border-bottom: 20px solid var(--color-aqua);
+  border-bottom: 20px solid var(--color-periwinkle);
 }
 
 .bg-purple {
   border-bottom: 20px solid var(--color-lavender);
 }
 
+.purArrow{
+  padding-left: 37% !important;
+  padding-bottom: 0px;
+}
 /* ---- PROCESS ROW (arrows between cards) ---- */
 .process-row {
   position: relative;
@@ -856,7 +867,7 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: #54bff6;
+  color: var(--color-aqua);
   text-transform: uppercase;
   margin-bottom: 16px;
   line-height: 1.5;
@@ -895,7 +906,7 @@
   border-radius: 14px;
   padding: 14px 20px;
   background: rgba(5, 10, 40, 0.5);
-  margin-top: 8px;
+  /* margin-top: 8px; */
   flex-wrap: wrap;
 }
 
@@ -935,7 +946,9 @@
     gap: 8px;
     justify-content: center;
   }
-
+  .layer-block{
+    padding: 10px;
+  }
   .nav-pill {
     padding: 8px 14px;
     font-size: 12px;
@@ -948,7 +961,10 @@
 
   .sidebar-column {
     position: static;
-    order: -1;
+    /* order: -1; */
+  }
+  .purArrow{
+    padding-left: 45% !important;
   }
 
   .layer-row {
@@ -1677,15 +1693,16 @@
 }
 
 .platform-page-card-05::before {
-  background: linear-gradient(90deg, #69e6e6, #53b6c3);
-  border-left: 7px solid var(--color-dark-aqua);
-  border-right: 7px solid var(--color-dark-aqua);
+    background: linear-gradient(90deg, #d9ffff, #8ef2ff);
+  border-left: 7px solid var(--color-aqua);
+  border-right: 7px solid var(--color-aqua);
 }
 
 .platform-page-card-04::before {
-  background: linear-gradient(90deg, #d9ffff, #8ef2ff);
-  border-left: 7px solid var(--color-aqua);
-  border-right: 7px solid var(--color-aqua);
+  background: linear-gradient(90deg, #69e6e6, #53b6c3);
+
+  border-left: 7px solid var(--color-dark-aqua);
+  border-right: 7px solid var(--color-dark-aqua);
 }
 
 .platform-page-card-03::before {
@@ -1728,11 +1745,11 @@
 }
 
 .platform-page-card-05 .platform-page-number {
-  color: var(--color-dark-aqua);
+  color: var(--color-aqua);
 }
 
 .platform-page-card-04 .platform-page-number {
-  color: var(--color-aqua);
+  color: var(--color-dark-aqua);
 }
 
 .platform-page-card-03 .platform-page-number {
@@ -2034,7 +2051,7 @@
 
   .platform-page-section3-agent-top-right {
     top: 70px;
-    right: -12px;
+    right: -13px;
   }
 
   .platform-page-section3-agent-bottom-right {
@@ -2052,7 +2069,7 @@
   }
 
   .platform-page-section3-agent-top-left {
-    left: 0;
+    left: -12px;
     top: 70px;
   }
 
@@ -2450,11 +2467,11 @@
 }
 
 .blue1-heading {
-  color: var(--color-dark-aqua) !important;
+  color: var(--color-aqua) !important;
 }
 
 .aqua-heading {
-  color: var(--color-aqua) !important;
+  color: var(--color-dark-aqua) !important;
 }
 
 .blue2-heading {

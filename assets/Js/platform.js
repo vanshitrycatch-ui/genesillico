@@ -43,8 +43,8 @@ function platformPageInit() {
   }
 
   /* ====================================
-     PLATFORM SECTION 3 ACCORDION
-  ==================================== */
+    PLATFORM SECTION 3 ACCORDION
+ ==================================== */
   const platformSection3Items = document.querySelectorAll(".platform-page-section3-item");
 
   platformSection3Items.forEach(item => {
@@ -61,15 +61,6 @@ function platformPageInit() {
           content.style.maxHeight = null;
           icon.textContent = "+";
         } else {
-          // Close other items
-          platformSection3Items.forEach(otherItem => {
-            otherItem.classList.remove("active");
-            const otherContent = otherItem.querySelector(".platform-page-section3-content");
-            const otherIcon = otherItem.querySelector(".platform-page-section3-icon");
-            if (otherContent) otherContent.style.maxHeight = null;
-            if (otherIcon) otherIcon.textContent = "+";
-          });
-
           item.classList.add("active");
           content.style.maxHeight = content.scrollHeight + "px";
           icon.textContent = "−";
