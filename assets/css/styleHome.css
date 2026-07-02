@@ -1633,17 +1633,22 @@ label {
      Media Query 
 ======================================*/
 @media screen and (max-width: 500px) {
+
   /* HERO */
+  .home-page-section5-card-top p {
+    text-align: right;
+  }
 
   .home-page-hero {
     height: auto;
     min-height: 500px;
+    padding: 150px 20px;
   }
 
   .home-page-heroContent {
     height: auto;
     min-height: 500px;
-    padding: 120px 20px 60px;
+    /* padding: 120px 20px 60px; */
     max-width: 100%;
   }
 
@@ -1986,14 +1991,10 @@ label {
 
 @media screen and (min-width: 501px) and (max-width: 800px) {
   .home-page-hero {
-    height: auto;
-    min-height: 600px;
+    padding: 160px 40px;
   }
 
   .home-page-heroContent {
-    height: auto;
-    min-height: 600px;
-    padding-left: 40px;
     max-width: 85%;
   }
 

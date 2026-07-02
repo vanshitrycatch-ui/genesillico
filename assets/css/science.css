@@ -60,7 +60,7 @@
 } */
 
 .science-page-hero-inner {
-    max-width: 1200px;
+
     margin: 0 auto;
     width: 100%;
     display: grid;
@@ -106,7 +106,7 @@
     color: #fff;
     opacity: 0.85;
     margin-bottom: 2rem;
-    max-width: 480px;
+    /* max-width: 480px; */
 }
 
 .science-page-right-hero {
@@ -347,7 +347,7 @@
 }
 
 .science-page-flow-inner {
-    max-width: 1200px;
+
     margin: 0 auto;
 }
 
@@ -380,7 +380,7 @@
 }
 
 .science-page-flow-col-title {
-    font-size: 0.65rem;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -2325,12 +2325,12 @@
 
 .science-page-bottom-banner-content h3 {
     color: #fff;
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 600;
     line-height: 1.2;
     font-family: "Manrope", sans-serif !important;
     padding-bottom: 10px;
-    margin-bottom: 18px;
+
     border-bottom: 1px solid #B3F7FF;
     width: fit-content;
 }
