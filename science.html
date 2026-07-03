@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/science.css?v=6">
+  <link rel="stylesheet" href="assets/css/science.css?v=10">
   <link rel="stylesheet" href="assets/css/header.css">
   <link rel="stylesheet" href="assets/css/footer.css">
   <link rel="stylesheet" href="assets/css/ctaHome.css">
@@ -803,6 +803,84 @@
           </div>
         </div>
 
+      </div>
+
+      <!-- Mobile/Tablet Timeline View (Visible only on screen widths <= 800px) -->
+      <div class="science-pathway-timeline-wrapper science-page-fade-up">
+        <div class="timeline-container">
+
+          <!-- Item 1: GATE -->
+          <div class="timeline-item timeline-gate">
+            <div class="timeline-node">
+              <span class="node-dot dot-lavender"></span>
+              <span class="node-label text-lavender">GATE</span>
+            </div>
+            <div class="timeline-content">
+              <div class="pathway-card card-gate">
+                <h4 class="card-title">Confirm PIK3CA activating mutation</h4>
+                <p class="card-subtitle">tumor or ctDNA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Branches -->
+          <div class="timeline-branches">
+            <!-- Branch: Confirmed -->
+            <div class="timeline-branch-item branch-confirmed">
+              <div class="branch-header">
+                <span class="branch-pill-label pill-lavender">CONFIRMED</span>
+              </div>
+              <div class="branch-content">
+                <div class="pathway-card card-act">
+                  <h4 class="card-title">PI3K-targeted therapy + endocrine backbone</h4>
+                  <p class="card-subtitle">biomarker-matched, on-label after progression</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Branch: Not Confirmed -->
+            <div class="timeline-branch-item branch-not-confirmed">
+              <div class="branch-header">
+                <span class="branch-pill-label pill-lavender">NOT CONFIRMED</span>
+              </div>
+              <div class="branch-content">
+                <div class="pathway-card card-act">
+                  <h4 class="card-title">Guideline endocrine-based alternative</h4>
+                  <p class="card-subtitle">next-line option per current guidelines</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: ON PROGRESSION / NEXT -->
+          <div class="timeline-item timeline-next">
+            <div class="timeline-node">
+              <span class="node-dot dot-blue"></span>
+              <span class="node-label text-blue">ON PROGRESSION</span>
+            </div>
+            <div class="timeline-content">
+              <div class="pathway-card card-next">
+                <h4 class="card-title">Re-biopsy; reassess for ESR1 and resistance</h4>
+                <p class="card-subtitle">plan the following line before it is needed</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: THROUGHOUT / WATCH -->
+          <div class="timeline-item timeline-watch">
+            <div class="timeline-node">
+              <span class="node-dot dot-green"></span>
+              <span class="node-label text-green">THROUGHOUT</span>
+            </div>
+            <div class="timeline-content">
+              <div class="pathway-card card-watch">
+                <h4 class="card-title">Monitor tolerance against comorbidities</h4>
+                <p class="card-subtitle">safety tracked as the line proceeds</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
     </div>
   </section>
