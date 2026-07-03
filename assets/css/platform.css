@@ -669,6 +669,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
+  align-items: start;
 }
 
 /* ---- BLOCK CARD ---- */
@@ -677,19 +678,19 @@
   border: 1.5px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 18px 16px;
-  /* min-height: 90px; */
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease, min-height 0.3s ease;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
   overflow: hidden;
+  box-sizing: border-box;
 }
 
 .block-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-4px);
   background: rgba(5, 28, 90, 0.85);
-  /* min-height: 120px; */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
 
 .border-green:hover {
@@ -708,16 +709,11 @@
   font-size: 15px;
   font-weight: 600;
   color: #ffffff;
-  /* margin-bottom: 15px; */
   font-family: "Manrope", sans-serif;
-  transition: margin-bottom 0.3s ease;
+  margin-bottom: 6px;
 }
 
-.block-card:hover .card-title {
-  margin-bottom: 8px;
-}
-
-/* Description: hidden by default, fades in on hover */
+/* Description: hidden by default, slides up and fades in on hover */
 .block-card .description {
   font-size: 12px;
   line-height: 1.5;
@@ -726,12 +722,13 @@
   max-height: 0;
   opacity: 0;
   overflow: hidden;
-  transition: max-height 0.35s ease, opacity 0.3s ease 0.05s;
+  transition: max-height 0.3s ease, opacity 0.3s ease, margin-top 0.3s ease;
 }
 
 .block-card:hover .description {
   max-height: 100px;
   opacity: 1;
+  margin-top: 8px;
 }
 
 /* ---- BADGES ---- */
@@ -798,10 +795,11 @@
   border-bottom: 20px solid var(--color-lavender);
 }
 
-.purArrow{
+.purArrow {
   padding-left: 37% !important;
   padding-bottom: 0px;
 }
+
 /* ---- PROCESS ROW (arrows between cards) ---- */
 .process-row {
   position: relative;
@@ -850,8 +848,7 @@
 
 /* ---- SIDEBAR (cross-cutting governance) ---- */
 .sidebar-column {
-  position: sticky;
-  top: 100px;
+  position: relative;
   align-self: start;
 }
 
@@ -861,6 +858,7 @@
   padding: 20px 18px;
   background: rgba(5, 28, 70, 0.6);
   backdrop-filter: blur(8px);
+  margin-top: 29px;
 }
 
 .governance-title {
@@ -946,9 +944,11 @@
     gap: 8px;
     justify-content: center;
   }
-  .layer-block{
+
+  .layer-block {
     padding: 10px;
   }
+
   .nav-pill {
     padding: 8px 14px;
     font-size: 12px;
@@ -963,13 +963,24 @@
     position: static;
     /* order: -1; */
   }
-  .purArrow{
+
+  .purArrow {
     padding-left: 45% !important;
   }
 
   .layer-row {
     grid-template-columns: 1fr;
     gap: 10px;
+  }
+
+  .block-card {
+    min-height: auto !important;
+  }
+
+  .block-card .description {
+    opacity: 1 !important;
+    transform: none !important;
+    margin-top: 8px !important;
   }
 
   .process-arrow {
@@ -1021,6 +1032,7 @@
   .layer-row {
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
+    align-items: start;
   }
 
   .process-arrow {
@@ -1044,6 +1056,7 @@
   .layer-row {
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
+    align-items: start;
   }
 
   .block-card {
@@ -1693,7 +1706,7 @@
 }
 
 .platform-page-card-05::before {
-    background: linear-gradient(90deg, #d9ffff, #8ef2ff);
+  background: linear-gradient(90deg, #d9ffff, #8ef2ff);
   border-left: 7px solid var(--color-aqua);
   border-right: 7px solid var(--color-aqua);
 }

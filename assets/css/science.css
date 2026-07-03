@@ -131,15 +131,40 @@
     align-items: center;
 }
 
-.science-page-tumor-wrap {
+/* .science-page-tumor-wrap {
     position: relative;
-    width: 380px;
-    height: 450px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.science-page-tumor-wrap img {
+    width: 100%;
+    height: 100%;
+    display: block;
+} */
+.science-page-tumor-wrap {
+    width: 100%;
+    max-width: 900px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.science-page-tumor-wrap img {
+    width: 130%;
+    max-width: none;
+    height: auto;
+    display: block;
+
+    transform: scale(1);
+    transform-origin: center;
 }
 
 .science-page-tumor-svg {
     width: 100%;
-    height: 100%;
+    height: auto;
 }
 
 .science-page-diagram-labels {
@@ -372,6 +397,7 @@
     opacity: 1;
     filter: blur(0);
     transform: translateY(0);
+    text-align: left;
 }
 
 /* AI Core Styling */
@@ -1409,8 +1435,7 @@
     line-height: 1.6;
     margin-bottom: 4rem;
     max-width: 720px;
-    margin-left: auto;
-    margin-right: auto;
+
 }
 
 /* Section Layout */
@@ -2238,6 +2263,7 @@
 .science-page-fade-up.science-page-visible {
     opacity: 1;
     transform: translateY(0);
+    text-align: left;
 }
 
 /* ─── RESPONSIVE: 801–1204 ─── */
@@ -2258,8 +2284,9 @@
     }
 
     .science-page-tumor-wrap {
-        width: 300px;
-        height: 360px;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
     }
 
     .science-page-d-label.science-page-top-left {
@@ -2582,8 +2609,9 @@
     }
 
     .science-page-tumor-wrap {
-        width: 160px;
-        height: 200px;
+        width: 100%;
+        max-width: 440px;
+        height: auto;
         margin: 0 auto;
         position: relative;
     }
@@ -3394,7 +3422,7 @@
 }
 
 /* ─── REDESIGNED FLOW SECTION MOBILE STYLES (<768px) ─── */
-@media (max-width: 767px) {
+@media screen and (min-width:501px) and (max-width: 800px) {
     .science-page-flow-diagram {
         display: flex !important;
         flex-direction: column !important;
@@ -3458,3 +3486,181 @@
 }
 
 /*=========================================== Section 9 css end========================================== */
+
+/* ---- S8: PATHWAY MOBILE TIMELINE VIEW ---- */
+.science-pathway-timeline-wrapper {
+    display: none;
+    /* Hidden on desktop by default */
+}
+
+@media screen and (max-width: 800px) {
+
+    /* Hide desktop diagram */
+    .science-pathway-diagram-wrapper {
+        display: none !important;
+    }
+
+    /* Show mobile timeline */
+    .science-pathway-timeline-wrapper {
+        display: block;
+        margin: 2rem auto 0;
+        max-width: 580px;
+        box-sizing: border-box;
+        padding: 0 20px;
+    }
+
+    .timeline-container {
+        position: relative;
+        padding-left: 36px;
+        box-sizing: border-box;
+    }
+
+    /* Continuous vertical line */
+    .timeline-container::before {
+        content: '';
+        position: absolute;
+        top: 12px;
+        bottom: 12px;
+        left: 16px;
+        width: 1.5px;
+        background: rgba(104, 142, 251, 0.3);
+        /* Periwinkle vertical line */
+    }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 36px;
+    }
+
+    .timeline-item:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Timeline node dot + label */
+    .timeline-node {
+        position: relative;
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .node-dot {
+        position: absolute;
+        left: -20px;
+        /* Aligns dot on the vertical timeline line */
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #ffffff;
+        /* Clean white background */
+        border: 2.5px solid;
+        z-index: 2;
+    }
+
+    .dot-lavender {
+        border-color: #b89ce8;
+    }
+
+    .dot-blue {
+        border-color: #688efb;
+    }
+
+    .dot-green {
+        border-color: #10b981;
+    }
+
+    .node-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        margin-left: 6px;
+    }
+
+    .text-lavender {
+        color: #b89ce8;
+    }
+
+    .text-blue {
+        color: #688efb;
+    }
+
+    .text-green {
+        color: #10b981;
+    }
+
+    /* Timeline Content */
+    .timeline-content {
+        padding-left: 0;
+    }
+
+    /* Branches */
+    .timeline-branches {
+        position: relative;
+        margin-bottom: 36px;
+        padding-left: 0;
+    }
+
+    .timeline-branch-item {
+        position: relative;
+        padding-left: 28px;
+        margin-bottom: 28px;
+    }
+
+    .timeline-branch-item:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Branch Connector Lines (├── and └──) */
+    .timeline-branch-item::before {
+        content: '';
+        position: absolute;
+        left: -18px;
+        /* Aligns with the main timeline line */
+        top: 11px;
+        width: 46px;
+        height: 1.5px;
+        background: rgba(104, 142, 251, 0.3);
+    }
+
+    .branch-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .branch-status {
+        font-size: 14px;
+        font-weight: bold;
+        margin-right: 6px;
+        line-height: 1;
+    }
+
+    .check-green {
+        color: #10b981;
+    }
+
+    .cross-red {
+        color: #ef4444;
+    }
+
+    .branch-pill-label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        padding: 4px;
+        border-radius: 13px;
+    }
+
+    .branch-content {
+        padding-left: 0;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .science-pathway-timeline-wrapper {
+        margin: 1.5rem auto 0;
+        padding: 0 16px;
+    }
+}
