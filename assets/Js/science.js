@@ -49,3 +49,37 @@ window.addEventListener('scroll', function () {
         if (window.scrollY >= s.offsetTop - 120) current = s.id;
     });
 });
+
+// ─── Connector line fill observer & logic ───
+(function () {
+    var flowSection = document.querySelector('.science-page-flow');
+    var flowInView = false;
+
+    if (flowSection) {
+        var sectionObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                flowInView = e.isIntersecting;
+            });
+        }, { threshold: 0 });
+        sectionObserver.observe(flowSection);
+
+        window.addEventListener('scroll', function () {
+            if (!flowInView) return;
+            var connectors = document.querySelectorAll('.science-flow-connector');
+            var viewportHeight = window.innerHeight;
+            connectors.forEach(function (conn) {
+                var rect = conn.getBoundingClientRect();
+                // Start filling when the connector top enters 90% of the viewport height
+                // Fully filled when the connector top reaches 40% of the viewport height
+                var start = viewportHeight * 0.9;
+                var end = viewportHeight * 0.4;
+                var progress = (start - rect.top) / (start - end);
+                progress = Math.max(0, Math.min(1, progress));
+                var fill = conn.querySelector('.science-flow-line-fill');
+                if (fill) {
+                    fill.style.transform = 'scaleY(' + progress + ')';
+                }
+            });
+        });
+    }
+})();

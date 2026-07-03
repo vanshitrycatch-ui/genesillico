@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/science.css">
+  <link rel="stylesheet" href="assets/css/science.css?v=4">
   <link rel="stylesheet" href="assets/css/header.css">
   <link rel="stylesheet" href="assets/css/footer.css">
   <link rel="stylesheet" href="assets/css/ctaHome.css">
@@ -233,9 +233,9 @@
       <p class="science-page-flow-desc science-page-fade-up">Every modality a patient has is integrated into a single
         in-silico model to be read,
         questioned, and acted on.</p>
-      <div class="science-page-flow-diagram science-page-fade-up">
+      <div class="science-page-flow-diagram">
         <!-- Input col -->
-        <div class="science-page-flow-col">
+        <div class="science-page-flow-col science-flow-card science-page-fade-up">
           <div style="color: var(--color-green);" class="science-page-flow-col-title">Patient Data In</div>
           <div class="science-page-flow-in-item">Genomics <span class="science-page-flow-sub">· variants, CNV</span>
           </div>
@@ -260,10 +260,23 @@
             <path d="M 0,216 Q 30,216 60,120" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.4" fill="none" />
           </svg>
         </div>
+
+        <!-- Mobile Connector 1 -->
+        <div class="science-flow-connector science-flow-connector-1">
+          <div class="science-flow-line">
+            <div class="science-flow-line-fill"></div>
+          </div>
+          <div class="science-flow-arrow">▼</div>
+        </div>
+
         <!-- Examine col -->
-        <div class="science-page-flow-col">
+        <div class="science-page-flow-col science-flow-card science-page-fade-up">
           <div style="color: var(--color-dark-lavender); text-align: center;" class="science-page-flow-col-title">What
             We Examine</div>
+
+          <!-- AI Core Element -->
+
+
           <div class="science-page-flow-examine-container">
             <div class="science-page-flow-ex-item">Drivers &amp; alterations</div>
             <div class="science-page-flow-ex-item">Pathway activity</div>
@@ -288,8 +301,17 @@
             <polygon points="54,116 60,120 54,124" fill="#3b82f6" />
           </svg>
         </div>
+
+        <!-- Mobile Connector 2 -->
+        <div class="science-flow-connector science-flow-connector-2">
+          <div class="science-flow-line">
+            <div class="science-flow-line-fill"></div>
+          </div>
+          <div class="science-flow-arrow">▼</div>
+        </div>
+
         <!-- Output col -->
-        <div class="science-page-flow-col">
+        <div class="science-page-flow-col science-flow-card science-page-fade-up">
           <div class="science-page-flow-col-title">What the Clinician Receives</div>
           <div class="science-page-flow-out-item">
             <div class="science-page-dot"></div>
@@ -495,6 +517,8 @@
           <div class="science-page-rank-block">
             <div class="science-page-rank-label">Rank</div>
             <div class="science-page-rank-num">01</div>
+            <div class="science-page-therapy-name science-page-therapy-name-mobile">Alpelisib + fulvestrant</div>
+
           </div>
           <div>
             <div class="science-page-therapy-name">Alpelisib + fulvestrant</div>
@@ -517,6 +541,8 @@
           <div class="science-page-rank-block">
             <div class="science-page-rank-label">Rank</div>
             <div class="science-page-rank-num">02</div>
+            <div class="science-page-therapy-name science-page-therapy-name-mobile">Everolimus + exemestane</div>
+
           </div>
           <div>
             <div class="science-page-therapy-name">Everolimus + exemestane</div>
@@ -539,6 +565,8 @@
           <div class="science-page-rank-block">
             <div class="science-page-rank-label">Rank</div>
             <div class="science-page-rank-num">03</div>
+            <div class="science-page-therapy-name science-page-therapy-name-mobile">Capivasertib + fulvestrant</div>
+
           </div>
           <div>
             <div class="science-page-therapy-name">Capivasertib + fulvestrant</div>
@@ -573,17 +601,15 @@
     </div>
   </section>
 
-  <!-- ─── S8: PATHWAY ─── -->
+  <!-- ─── S8: PATHWAY (COMMENTED OUT) ───
   <section class="science-page-pathway">
     <div class="science-page-pathway-inner">
-      <!-- <div class="science-page-section-eyebrow" style="color:#1971c2">Decision Logic</div> -->
       <h2 class="science-page-fade-up">A pathway, <span class="science-page-highlight-blue">not just a label.</span>
       </h2>
       <p class="science-page-pathway-desc science-page-fade-up">For Jane, the report does not stop at “PIK3CA mutated.”
         It lays out
         the actionable flow: gate on the result, branch, act, and plan the next move.</p>
       <div class="science-page-pathway-diagram science-page-fade-up">
-        <!-- Curved dotted lines backdrop -->
         <svg class="science-page-pw-svg-background" viewBox="0 0 700 500"
           style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:1; overflow:visible;">
           <path d="M 60,185 C 20,220 20,420 160,455" stroke="#10b981" stroke-width="3" stroke-dasharray="1 8"
@@ -647,6 +673,136 @@
           <h4>Monitor tolerance against comorbidities</h4>
           <p>safety tracked as the line proceeds</p>
         </div>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- ─── S8: PATHWAY (RECREATED DESIGN) ─── -->
+  <section class="science-page-pathway-v2">
+    <div class="science-page-pathway-inner">
+      <h2 class="science-page-fade-up">A pathway, <span class="science-page-highlight-blue">not just a label.</span>
+      </h2>
+      <p class="science-page-pathway-desc science-page-fade-up">
+        For Jane, the report does not stop at “PIK3CA mutated.” It lays out the actionable flow:<br>gate on the result,
+        branch, act, and plan the next move.
+      </p>
+
+      <div class="science-pathway-diagram-wrapper science-page-fade-up">
+        <!-- SVG Curved Dotted Lines & Connectors Overlay -->
+        <svg class="pathway-svg-overlay" viewBox="0 0 860 610" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="curveGradientLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#688efb" />
+              <stop offset="100%" stop-color="#10b981" />
+            </linearGradient>
+            <linearGradient id="curveGradientRight" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#688efb" />
+              <stop offset="100%" stop-color="#10b981" />
+            </linearGradient>
+          </defs>
+
+          <!-- Top Split Paths (Lavender, with smooth rounded corners) -->
+          <path d="M 430,90 L 430,110 Q 430,125 415,125 L 230,125 Q 215,125 215,140 L 215,160" stroke="#b89ce8"
+            stroke-width="1.8" fill="none" />
+          <path d="M 430,90 L 430,110 Q 430,125 445,125 L 630,125 Q 645,125 645,140 L 645,160" stroke="#b89ce8"
+            stroke-width="1.8" fill="none" />
+
+          <!-- Bottom Merge Paths (Blue, with smooth rounded corners) -->
+          <path d="M 215,260 L 215,280 Q 215,295 230,295 L 415,295 Q 430,295 430,310 L 430,335" stroke="#688efb"
+            stroke-width="1.8" fill="none" />
+          <path d="M 645,260 L 645,280 Q 645,295 630,295 L 445,295 Q 430,295 430,310 L 430,335" stroke="#688efb"
+            stroke-width="1.8" fill="none" />
+
+          <!-- Throughout Segment Top (Blue) -->
+          <line x1="430" y1="435" x2="430" y2="472.5" stroke="#688efb" stroke-width="1.8" />
+          <!-- Throughout Segment Bottom (Green) -->
+          <line x1="430" y1="472.5" x2="430" y2="510" stroke="#10b981" stroke-width="1.8" />
+
+          <!-- Left Curve (Gradient) -->
+          <path d="M 115,260 C 45,310 45,510 236,560" stroke="url(#curveGradientLeft)" stroke-width="3.5"
+            stroke-dasharray="1 12" stroke-linecap="round" fill="none" />
+          <polygon points="236,560 228,555 228,565" fill="#10b981" />
+
+          <!-- Right Curve (Gradient) -->
+          <path d="M 745,260 C 815,310 815,510 624,560" stroke="url(#curveGradientRight)" stroke-width="3.5"
+            stroke-dasharray="1 12" stroke-linecap="round" fill="none" />
+          <polygon points="624,560 632,555 632,565" fill="#10b981" />
+        </svg>
+
+        <!-- Cards inside row containers -->
+        <!-- Row 1: Gate -->
+        <div class="pw-row pw-row-1">
+          <div class="pathway-card card-gate">
+            <span class="card-label">GATE</span>
+            <h4 class="card-title">Confirm PIK3CA activating mutation</h4>
+            <p class="card-subtitle">tumor or ctDNA</p>
+          </div>
+        </div>
+
+        <!-- Row 2: Split Connector Pill Space -->
+        <div class="pw-row pw-row-2">
+          <div class="pw-pill-container-split">
+            <span class="pill-label pill-lavender pill-left">CONFIRMED</span>
+            <span class="pill-label pill-lavender pill-right">NOT CONFIRMED</span>
+          </div>
+        </div>
+
+        <!-- Row 3: Act Branch Row -->
+        <div class="pw-row pw-row-3">
+          <!-- Left Card -->
+          <div class="pw-node-act left-branch">
+            <div class="pathway-card card-act">
+              <span class="card-label">ACT</span>
+              <h4 class="card-title">PI3K-targeted therapy + endocrine backbone</h4>
+              <p class="card-subtitle">biomarker-matched, on-label after progression</p>
+            </div>
+          </div>
+
+          <!-- Mobile Branch Connector -->
+          <div class="pw-connector-mobile-branch">
+            <div class="straight-vertical-line"></div>
+            <span class="pill-label pill-lavender">NOT CONFIRMED</span>
+          </div>
+
+          <!-- Right Card -->
+          <div class="pw-node-act right-branch">
+            <div class="pathway-card card-act">
+              <span class="card-label">ACT</span>
+              <h4 class="card-title">Guideline endocrine-based alternative</h4>
+              <p class="card-subtitle">next-line option per current guidelines</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 4: Merge Connector Pill Space -->
+        <div class="pw-row pw-row-4">
+          <span class="pill-label pill-blue pill-center">ON PROGRESSION</span>
+        </div>
+
+        <!-- Row 5: Next Node -->
+        <div class="pw-row pw-row-5">
+          <div class="pathway-card card-next">
+            <span class="card-label">NEXT</span>
+            <h4 class="card-title">Re-biopsy; reassess for ESR1 and resistance</h4>
+            <p class="card-subtitle">plan the following line before it is needed</p>
+          </div>
+        </div>
+
+        <!-- Row 6: Throughout Connector Pill Space -->
+        <div class="pw-row pw-row-6">
+          <span class="pill-label pill-green pill-center">THROUGHOUT</span>
+        </div>
+
+        <!-- Row 7: Watch Node -->
+        <div class="pw-row pw-row-7">
+          <div class="pathway-card card-watch">
+            <span class="card-label">WATCH</span>
+            <h4 class="card-title">Monitor tolerance against comorbidities</h4>
+            <p class="card-subtitle">safety tracked as the line proceeds</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
