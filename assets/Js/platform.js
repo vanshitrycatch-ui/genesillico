@@ -222,4 +222,58 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // Flywheel Accordion-Diagram Interaction
+  const flywheelAccordionItems = document.querySelectorAll(".flywheel-accordion-item");
+  const flywheelCapsules = document.querySelectorAll(".flywheel-diagram-container .capsule");
+
+  flywheelAccordionItems.forEach(item => {
+    const header = item.querySelector(".flywheel-accordion-header");
+    const icon = item.querySelector(".flywheel-accordion-icon");
+    const stepNum = item.dataset.step;
+
+    if (header) {
+      header.addEventListener("click", () => {
+        const isActive = item.classList.contains("active");
+
+        // Close all items
+        flywheelAccordionItems.forEach(i => {
+          i.classList.remove("active");
+          const ic = i.querySelector(".flywheel-accordion-icon");
+          if (ic) ic.textContent = "+";
+        });
+
+        // Deactivate all capsules
+        flywheelCapsules.forEach(cap => {
+          cap.classList.remove("active");
+        });
+
+        // Open clicked item if it wasn't already active
+        if (!isActive) {
+          item.classList.add("active");
+          if (icon) icon.textContent = "−";
+
+          // Activate corresponding diagram capsule
+          const activeCapsule = document.querySelector(`.flywheel-diagram-container .capsule[data-step="${stepNum}"]`);
+          if (activeCapsule) {
+            activeCapsule.classList.add("active");
+          }
+        }
+      });
+    }
+  });
+
+  // Capsule click highlights corresponding accordion item
+  flywheelCapsules.forEach(capsule => {
+    capsule.addEventListener("click", () => {
+      const stepNum = capsule.dataset.step;
+      const targetItem = document.querySelector(`.flywheel-accordion-item[data-step="${stepNum}"]`);
+      if (targetItem) {
+        const header = targetItem.querySelector(".flywheel-accordion-header");
+        if (header) {
+          header.click();
+        }
+      }
+    });
+  });
 });
