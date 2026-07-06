@@ -704,12 +704,11 @@ textarea {
 
 .product-page-section4_title {
     font-family: "TeX Gyre Pagella", serif;
-
     font-size: var(--h-main);
     font-weight: 300;
     line-height: 1.05;
     color: var(--text-dark);
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 .product-page-section4_description {
@@ -887,7 +886,8 @@ textarea {
 }
 
 .product-page-section4_card_title {
-    font-size: 18px;
+    font-size: 15px;
+    font-weight: 800;
     margin-bottom: 7px;
     font-family: "Manrope", sans-serif !important;
 
@@ -896,6 +896,7 @@ textarea {
 .product-page-section4_card_text {
     font-size: 14px;
     line-height: 1.5;
+    font-weight: 500;
     color: #586171;
     flex-grow: 1;
     font-family: "Manrope", sans-serif !important;
