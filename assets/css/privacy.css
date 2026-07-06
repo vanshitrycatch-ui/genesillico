@@ -259,3 +259,113 @@
     white-space: nowrap;
   }
 }
+
+
+
+.privacy-list{
+  padding: 0px 100px;
+  padding-top: 0;
+}
+
+.privacy-list-card{
+  padding: 4px;
+  width: fit-content;
+  margin-bottom:10px ;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.privacy-list-card h3{
+  position: relative;
+  overflow: hidden;
+  font-family: "Manrope", sans-serif !important;
+}
+
+.privacy-list a{
+  color : black;
+}
+
+.privacy-list-card h3::before{
+  content: "";
+  width: 100%;
+  height: 2px;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+  transform: translate(-100%);
+  transition: all 0.3s;
+}
+
+.privacy-list-card:hover h3::before{
+  transform: translate(0);
+}
+
+.privacy-list-card:hover{
+  cursor: pointer;
+}
+
+
+.privacy-dot{
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background-color: black;
+}
+
+.privacy-list-card.periwinkle .privacy-dot, .privacy-list-card.periwinkle h3::before{
+  background-color: var(--color-periwinkle);
+}
+/* .privacy-list-card.periwinkle p{
+  color: var(--color-periwinkle);
+} */
+
+.privacy-list-card.lavender .privacy-dot, .privacy-list-card.lavender h3::before{
+  background-color: var(--color-dark-lavender);
+}
+/* .privacy-list-card.lavender p{
+  color: var(--color-dark-lavender);
+} */
+
+.privacy-list-card.navy .privacy-dot, .privacy-list-card.navy h3::before{
+  background-color: var(--color-navy);
+}
+/* .privacy-list-card.navy p{
+  color: var(--color-navy);
+} */
+
+.privacy-list p{
+  display: none;
+}
+
+
+@media screen and (max-width: 900px){
+  .privacy-list{
+    padding: 20px;
+  }
+  .privacy-list-card h3{
+    font-size: 22px !important;
+  }
+
+  .privacy-list p{
+    display: block;
+    font-size: 14px;
+    align-self: flex-end;
+  }
+}
+
+
+.privacy-content h3{
+  font-size: 20px;
+  margin-top: 20px;
+  font-family: "Manrope", sans-serif !important;
+  font-weight: 600;
+}
+
+.privacy-section section p{
+  margin-bottom: 0;
+}
+
+.privacy-section section ul{
+  margin-top: 0;
+}
