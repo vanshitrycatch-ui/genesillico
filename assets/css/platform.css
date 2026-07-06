@@ -147,14 +147,14 @@
 }
 
 .platform-hero-features {
-  margin-top: 25px;
+  margin-top: 12px;
   display: flex;
   align-items: center;
   gap: 8px;
   font-family: "Manrope", sans-serif !important;
   font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.1em;
   color: var(--color-aqua);
   text-transform: uppercase;
 }
@@ -1544,7 +1544,7 @@
 }
 
 .platform-page-trust-stack-header h2 span {
-  color: #4a8deb;
+  color: var(--color-aqua);
   display: inline;
 }
 
@@ -1552,17 +1552,17 @@
   font-family: "Manrope", sans-serif !important;
   font-size: 16px;
   line-height: 1.7;
-  color: #94a3b8;
+  color: white;
   max-width: 850px;
 }
 
 /* Tagline */
 .trust-tagline {
   font-family: "Manrope", sans-serif !important;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: #54bff6;
+  color: var(--color-aqua);
   text-transform: uppercase;
   margin-bottom: 24px;
 }
@@ -1631,20 +1631,20 @@
   margin-bottom: 14px;
 }
 
-.val-card-1 .card-number {
-  color: var(--color-green);
+.val-card-1 .card-number , .val-card-1 .card-heading {
+  color: var(--color-green) !important;
 }
 
-.val-card-2 .card-number {
-  color: var(--color-aqua);
+.val-card-2 .card-number , .val-card-2 .card-heading {
+  color: var(--color-aqua) !important;
 }
 
-.val-card-3 .card-number {
-  color: var(--color-periwinkle);
+.val-card-3 .card-number , .val-card-3 .card-heading{
+  color: var(--color-periwinkle) !important;
 }
 
-.val-card-4 .card-number {
-  color: var(--color-lavender);
+.val-card-4 .card-number , .val-card-4 .card-heading{
+  color: var(--color-lavender) !important;
 }
 
 .validation-card .card-heading {
@@ -1657,9 +1657,9 @@
 
 .validation-card .card-text {
   font-family: "Manrope", sans-serif !important;
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.5;
-  color: #94a3b8;
+  color: white;
 }
 
 /* Horizontal line with moving dot */
@@ -1768,21 +1768,27 @@
 }
 
 .dot-green {
-  background: #10b981;
+  background: var(--color-green);
   box-shadow:
     0 0 6px #10b981,
     0 0 14px rgba(16, 185, 129, 0.6);
   animation: pulseGreen 2s infinite;
 }
 
+.dot-green~h3{
+color: var(--color-green);
+}
+
 .dot-blue {
-  background: #3b82f6;
+  background: var(--color-aqua);
   box-shadow:
-    0 0 6px #3b82f6,
+    0 0 6px var(--color-aqua),
     0 0 14px rgba(59, 130, 246, 0.6);
   animation: pulseBlue 2s infinite;
 }
-
+.dot-blue ~ h3{
+  color: var(--color-aqua);
+}
 @keyframes pulseGreen {
   0% {
     transform: scale(0.95);
@@ -1821,7 +1827,7 @@
   font-family: "Manrope", sans-serif !important;
   font-size: 14px;
   line-height: 1.6;
-  color: #94a3b8;
+  color: white;
 }
 
 /* Mobile/Tablet vertical line styles (initially hidden) */
@@ -2934,7 +2940,7 @@
    ========================================================================== */
 
 .orchestration-section {
-  background: linear-gradient(135deg, #182b52 0%, #0a1324 100%);
+  background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   padding: 100px 20px;
   display: flex;
   justify-content: center;
@@ -2964,7 +2970,7 @@
   text-align: center;
   font-size: 15px;
   line-height: 1.6;
-  color: #d1d5db;
+  color: white;
   max-width: 800px;
   margin: 0 auto 60px auto;
   font-weight: 300;
@@ -3100,7 +3106,9 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-
+.layer-card span{
+  font-size: 14px !important;
+}
 .platform-layer .layer-cards {
   display: grid;
   gap: 14px;
@@ -3140,10 +3148,11 @@
 
 .platform-layer .layer-card h4 {
   font-size: 13.5px;
-  font-weight: 400;
-  color: #1e293b;
+  font-weight: 700;
+  color: #000;
   margin-bottom: 4px;
   line-height: 1.35;
+  font-family: "Manrope", sans-serif;
 }
 
 .platform-layer .layer-card h4 strong {
@@ -3180,27 +3189,38 @@
 }
 
 .layer-connector-label.light-purple-text {
-  color: #a855f7;
+  color: var(--color-lavender);
 }
 
 /* Layer Themes */
 
+.layer-dark-aqua{
+  color: var(--color-dark-aqua);
+}
+.layer-aqua{
+  color: white;
+}
+
+
+
+
 /* Layer 1: Blue theme */
 .platform-layer.layer-1 {
-  background: rgba(224, 242, 254, 0.3);
+  background: rgba(179, 247, 255, 0.5);
   border-color: rgba(14, 165, 233, 0.15);
 }
 
 .platform-layer.layer-1 .layer-title {
-  color: #0284c7;
+  color: black;
+  font-size: 15px;
 }
 
 .platform-layer.layer-1 .layer-card {
-  border-color: rgba(14, 165, 233, 0.25);
+  border-color: var(--color-dark-aqua);
 }
 
 .platform-layer.layer-1 .layer-card span {
-  color: #0284c7;
+  color: var(--color-dark-aqua);
 }
 
 /* Layer 2: Dark Navy theme */
@@ -3210,48 +3230,60 @@
 }
 
 .platform-layer.layer-2 .layer-title {
-  color: #ffffff;
+  color: var(--color-aqua);
+  font-size: 15px;
 }
 
 .platform-layer.layer-2 .layer-card {
-  background: #1c3563;
-  border-color: #4a8deb;
+  background: var(--color-aqua);
+  border-color: white;
 }
 
 .platform-layer.layer-2 .layer-card h4 {
-  color: #ffffff;
+  color: black;
 }
 
 .platform-layer.layer-2 .layer-card span {
-  color: #88c0d0;
+  color: black;
 }
 
 /* Layer 3: Light Indigo theme */
 .platform-layer.layer-3 {
-  background: rgba(224, 231, 255, 0.35);
+  /* background: rgba(184, 156, 232, 0.2); */
+  background: rgba(104, 143, 251, 0.4);
   border-color: rgba(99, 102, 241, 0.15);
 }
 
 .platform-layer.layer-3 .layer-title {
-  color: #4f46e5;
+  color: black;
+  font-size: 15px;
 }
 
 .platform-layer.layer-3 .layer-card {
-  border-color: rgba(99, 102, 241, 0.25);
+  border-color: var(--color-periwinkle);
 }
 
 .platform-layer.layer-3 .layer-card span {
-  color: #6366f1;
+  color: var(--color-periwinkle);
 }
-
+.layer-periwinkle{
+  color: var(--color-periwinkle);
+}
+.layer-lavender{
+  color: var(--color-dark-lavender);
+}
+.layer-pink{
+  color: var(--color-pink);
+}
 /* Layer 4: Purple theme */
 .platform-layer.layer-4 {
-  background: rgba(243, 232, 255, 0.35);
+  background: rgba(184, 156, 232, 0.4);
   border-color: rgba(168, 85, 247, 0.15);
 }
 
 .platform-layer.layer-4 .layer-title {
-  color: #7e22ce;
+  color: black;
+  font-size: 15px;
 }
 
 .platform-layer.layer-4 .layer-card {
@@ -3264,12 +3296,13 @@
 
 /* Layer 5: Pink theme */
 .platform-layer.layer-5 {
-  background: rgba(253, 242, 248, 0.4);
+  background: rgba(240, 192, 250, 0.2);
   border-color: rgba(236, 72, 153, 0.15);
 }
 
 .platform-layer.layer-5 .layer-title {
-  color: #be185d;
+  color: black;
+  font-size: 15px;
 }
 
 .platform-layer.layer-5 .layer-card {
@@ -3277,7 +3310,7 @@
 }
 
 .platform-layer.layer-5 .layer-card span {
-  color: #db2777;
+  color: var(--color-pink);
 }
 
 /* Right Column: Trust Stack Sidebar */
@@ -3315,10 +3348,11 @@
 .platform-trust-sidebar .sidebar-card {
   background: #ffffff;
   border-radius: 12px;
-  padding: 14px;
+  padding: 25px;
   border: 1.5px solid #10b981;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
   box-shadow: 0 2px 6px rgba(6, 78, 59, 0.04);
+  font-family: "Manrope", sans-serif;
 }
 
 .platform-trust-sidebar .sidebar-card:hover {
@@ -3327,14 +3361,15 @@
 }
 
 .platform-trust-sidebar .sidebar-card h5 {
-  font-size: 14px;
+  font-size: 18px;
   font-weight: 700;
-  color: #065f46;
+  color: #000;
   margin-bottom: 4px;
+  font-family: "Manrope", sans-serif;
 }
 
 .platform-trust-sidebar .sidebar-card p {
-  font-size: 12px;
+  font-size: 15px;
   color: #047857;
   line-height: 1.45;
 }
@@ -3349,9 +3384,9 @@
 }
 
 .platform-trust-sidebar .sidebar-bullets li {
-  font-size: 13px;
+  font-size: 15px;
   color: #065f46;
-  font-weight: 600;
+  font-weight: 400;
   position: relative;
   padding-left: 16px;
 }
@@ -3422,7 +3457,7 @@
 }
 
 .flywheel-title .highlight {
-  color: #4a8deb;
+  color: var(--color-periwinkle);
 }
 
 .flywheel-description {
@@ -3682,22 +3717,22 @@
 }
 
 .capsule-1.active {
-  border-color: #3b82f6 !important;
+  border-color: var(--color-periwinkle) !important;
   box-shadow: 0 8px 24px rgba(59, 130, 246, 0.35) !important;
 }
 
 .capsule-2.active {
-  border-color: #0ea5e9 !important;
+  border-color: var(--color-periwinkle) !important;
   box-shadow: 0 8px 24px rgba(14, 165, 233, 0.35) !important;
 }
 
 .capsule-3.active {
-  border-color: #6366f1 !important;
+  border-color: var(--color-periwinkle) !important;
   box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35) !important;
 }
 
 .capsule-4.active {
-  border-color: #a855f7 !important;
+  border-color: var(--color-lavender) !important;
   box-shadow: 0 8px 24px rgba(168, 85, 247, 0.35) !important;
 }
 
@@ -4088,7 +4123,7 @@
    ========================================================================== */
 
 .agent-control-section {
-  background: linear-gradient(135deg, #0d1730 0%, #050a16 100%);
+ background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   padding: 100px 60px;
   overflow: hidden;
   position: relative;
@@ -4116,7 +4151,6 @@
 
 .agent-control-header-left h2 {
   font-family: "TeX Gyre Pagella", Georgia, Cambria, serif !important;
-  font-size: 42px;
 
   line-height: 1.2;
   color: #ffffff;
@@ -4124,7 +4158,7 @@
 }
 
 .agent-control-header-left h2 span {
-  color: #4a8deb;
+  color: var(--color-aqua);
   display: inline;
 }
 
@@ -4132,7 +4166,7 @@
   font-family: "Manrope", sans-serif !important;
   font-size: 16px;
   line-height: 1.7;
-  color: #94a3b8;
+  color: white;
 }
 
 .agent-control-header-right {
@@ -4153,7 +4187,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-  height: 4px;
+  height: 9px;
   background: linear-gradient(to right, #a855f7, #3b82f6, #06b6d4);
 }
 
@@ -4177,7 +4211,7 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-radius: 16px;
-  border: 1.5px solid transparent;
+  border: 3px solid transparent;
   padding: 35px 28px;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
 }
@@ -4188,51 +4222,51 @@
 
 /* Border color themes */
 .agent-card-1 {
-  border-color: rgba(168, 85, 247, 0.3);
+  border-color: var(--color-lavender);
 }
 
 .agent-card-1:hover {
-  border-color: rgba(168, 85, 247, 0.85);
+  border-color: var(--color-lavender);
   box-shadow: 0 10px 25px rgba(168, 85, 247, 0.25);
 }
 
 .agent-card-2 {
-  border-color: rgba(59, 130, 246, 0.3);
+  border-color: var(--color-periwinkle);
 }
 
 .agent-card-2:hover {
-  border-color: rgba(59, 130, 246, 0.85);
+  border-color:var(--color-periwinkle) ;
   box-shadow: 0 10px 25px rgba(59, 130, 246, 0.25);
 }
 
 .agent-card-3 {
-  border-color: rgba(6, 182, 212, 0.3);
+  border-color: var(--color-aqua);
 }
 
 .agent-card-3:hover {
-  border-color: rgba(6, 182, 212, 0.85);
+  border-color: var(--color-aqua);
   box-shadow: 0 10px 25px rgba(6, 182, 212, 0.25);
 }
 
 /* Card ID label */
 .card-id-num {
-  font-family: "TeX Gyre Pagella", Georgia, Cambria, serif !important;
-  font-size: 38px;
-  font-weight: 700;
+font-family: "Manrope", sans-serif !important;
+  font-size: 45px;
+  font-weight: 300;
   line-height: 1;
   margin-bottom: 14px;
 }
 
 .text-purple {
-  color: #a855f7;
+  color: var(--color-lavender);
 }
 
 .text-blue {
-  color: #3b82f6;
+  color: var(--color-periwinkle);
 }
 
 .text-cyan {
-  color: #06b6d4;
+  color: var(--color-aqua);
 }
 
 /* Card Title */
@@ -4253,7 +4287,7 @@
   font-family: "Manrope", sans-serif !important;
   font-size: 13.5px;
   line-height: 1.6;
-  color: #cbd5e1;
+  color: white;
 }
 
 .card-bullets li {
@@ -4267,20 +4301,21 @@
   position: absolute;
   left: 0;
   top: 0;
-  font-size: 16px;
+  font-size: 25px;
   line-height: 1;
+  
 }
 
 .agent-card-1 .card-bullets li::before {
-  color: #a855f7;
+  color: var(--color-lavender);
 }
 
 .agent-card-2 .card-bullets li::before {
-  color: #3b82f6;
+  color: var(--color-periwinkle);
 }
 
 .agent-card-3 .card-bullets li::before {
-  color: #06b6d4;
+  color: var(--color-aqua);
 }
 
 /* Horizontal line with moving dot (Desktop) */
@@ -4646,7 +4681,7 @@
 }
 
 .admin-view-header-left h2 span {
-  color: #3b82f6;
+  color: var(--color-periwinkle);
   display: inline;
 }
 
@@ -4659,12 +4694,13 @@
 
 .admin-illustrative-tag {
   font-family: "Manrope", sans-serif !important;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.15em;
-  color: #6366f1;
-  margin-top: 24px;
+  color: var(--color-periwinkle);
+
   text-transform: uppercase;
+  margin-bottom: 20px;
 }
 
 .admin-view-header-right {
@@ -4685,7 +4721,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-  height: 4px;
+  height: 9px;
   background: linear-gradient(to right, #a855f7, #3b82f6, #06b6d4);
 }
 
@@ -4743,7 +4779,7 @@
 
 /* Stat card themes */
 .stat-card-purple {
-  border-color: rgba(168, 85, 247, 0.4);
+  border-color: var(--color-lavender);
   background: #FAF5FF;
 }
 
@@ -4753,11 +4789,11 @@
 }
 
 .stat-card-purple .stat-number {
-  color: #8b5cf6;
+  color: var(--color-lavender);
 }
 
 .stat-card-purple .stat-label {
-  color: #6d28d9;
+  color: var(--color-lavender);
 }
 
 .stat-card-blue {
@@ -4771,11 +4807,11 @@
 }
 
 .stat-card-blue .stat-number {
-  color: #3b82f6;
+  color: var(--color-periwinkle);
 }
 
 .stat-card-blue .stat-label {
-  color: #1d4ed8;
+  color: var(--color-periwinkle);
 }
 
 .stat-card-green {
@@ -4789,11 +4825,11 @@
 }
 
 .stat-card-green .stat-number {
-  color: #10b981;
+  color: var(--color-green);
 }
 
 .stat-card-green .stat-label {
-  color: #047857;
+  color: var(--color-green);
 }
 
 .stat-card-cyan {
@@ -4807,18 +4843,18 @@
 }
 
 .stat-card-cyan .stat-number {
-  color: #06b6d4;
+  color: var(--color-dark-aqua);
 }
 
 .stat-card-cyan .stat-label {
-  color: #0891b2;
+  color: var(--color-dark-aqua);
 }
 
 /* Feature Cards */
 .admin-feature-card {
   background: #ffffff;
   border-radius: 16px;
-  border: 1.5px solid transparent;
+  border: 3px solid;
   padding: 35px 28px;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
 }
@@ -4831,7 +4867,7 @@
   font-family: "Manrope", sans-serif !important;
   font-size: 17px;
   font-weight: 700;
-  margin-bottom: 10px;
+  /* margin-bottom: 10px; */
   line-height: 1.4;
 }
 
@@ -4853,7 +4889,7 @@
 }
 
 .feature-card-purple .feature-title {
-  color: #6d28d9;
+  color: var(--color-lavender);
 }
 
 .feature-card-blue {
@@ -4866,7 +4902,7 @@
 }
 
 .feature-card-blue .feature-title {
-  color: #1d4ed8;
+  color: var(--color-periwinkle);
 }
 
 .feature-card-cyan {
@@ -4879,7 +4915,7 @@
 }
 
 .feature-card-cyan .feature-title {
-  color: #0891b2;
+  color: var(--color-dark-aqua);
 }
 
 /* Quote */
@@ -5305,7 +5341,7 @@
 /* Header */
 .pp-card-section-new-header {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 30px;
 }
 
 .pp-card-section-new-title {
@@ -5422,6 +5458,8 @@
   text-transform: uppercase;
   margin: 0;
   font-family: "Manrope", sans-serif !important;
+  border-bottom: 2px solid var(--color-lavender);
+  padding-bottom: 15px;
 }
 
 .pp-card-section-new-banner-desc {
