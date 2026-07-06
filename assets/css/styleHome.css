@@ -423,6 +423,7 @@ label {
   cursor: pointer;
   transition: 0.35s ease;
   overflow: visible;
+  margin-left: 20px;
 }
 
 /* Hover */
@@ -2359,7 +2360,7 @@ label {
 }
 
 .home-page-validation-section .validation-description {
-  color: #94a3b8;
+  color: white;
   max-width: 40rem;
   font-size: 15px;
   line-height: 1.6;
@@ -2457,6 +2458,8 @@ label {
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 12px;
+  font-family: "Manrope", sans-serif !important;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0,0.5);
 }
 
 .home-page-validation-section .validation-card-text {
@@ -2513,7 +2516,7 @@ label {
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 
-  border: 1px solid var(--color-aqua);
+  border: 1px solid var(--color-periwinkle);
   border-radius: 20px;
 
   box-shadow:
@@ -2620,7 +2623,7 @@ label {
 }
 
 .home-page-validation-section .validation-flow-arrow:nth-of-type(2) {
-  color: #a855f7;
+  color: var(--color-periwinkle);
 }
 
 .home-page-validation-section .validation-flow-arrow:nth-of-type(3) {
@@ -2831,4 +2834,23 @@ label {
   .home-page-validation-section .validation-compliance-footer {
     font-size: 12px;
   }
+}
+
+.validation-main-heading span{
+  color: var(--color-aqua);
+}
+.home-section-grid{
+  display: inline;
+
+}
+
+.home-section-grid p{
+  margin-top: 0;
+}
+.home-section-grid button{
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.home-section-new{
+  display: inline !important;
 }
