@@ -191,3 +191,27 @@ particles.forEach((particle, index) => {
     particle.style.animationDelay = `${index * 0.3}s`;
 
 });
+
+// Validation Section JS
+document.addEventListener("DOMContentLoaded", () => {
+    // Initialize Lucide icons if the library is loaded
+    if (typeof lucide !== "undefined") {
+        lucide.createIcons();
+    }
+
+    // Handlers for validation section CTA buttons
+    const btnHowItWorks = document.getElementById("btn-how-it-works");
+    const btnRequestDemo = document.getElementById("btn-request-demo");
+
+    if (btnHowItWorks) {
+        btnHowItWorks.addEventListener("click", () => {
+            alert("Opening validation playbook breakdown sequence.");
+        });
+    }
+
+    if (btnRequestDemo) {
+        btnRequestDemo.addEventListener("click", () => {
+            alert("Directing to live demo scheduler pipeline.");
+        });
+    }
+});

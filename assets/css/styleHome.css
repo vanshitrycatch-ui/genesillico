@@ -2302,3 +2302,533 @@ label {
     flex-wrap: wrap;
   }
 }
+
+/* ==========================================================================
+   Validation Section Styles
+   ========================================================================== */
+
+.home-page-validation-section {
+  background: linear-gradient(90deg, #081d4f 0%, #1f3774 45%, #5365b7 80%, #b29be8 100%);
+  color: #ffffff;
+  padding: 100px;
+  overflow-x: hidden;
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Layout Structural Containers */
+.home-page-validation-section .validation-content-container {
+  max-width: 1152px;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+/* Top Tagline Label */
+.home-page-validation-section .validation-tagline {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--color-aqua);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.home-page-validation-section .validation-tagline .divider {
+  margin: 0 8px;
+  color: white;
+}
+
+/* Heading & Typography Rules */
+.home-page-validation-section .validation-main-heading {
+  font-size: 55px;
+  font-family: "TeX Gyre Pagella", Georgia, Cambria, serif !important;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  max-width: 45rem;
+  margin-bottom: 24px;
+  line-height: 1.2;
+  background: linear-gradient(to right, #ffffff, #e2e8f0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #ffffff;
+  /* fallback */
+}
+
+.home-page-validation-section .validation-description {
+  color: #94a3b8;
+  max-width: 40rem;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 48px;
+}
+
+/* Outer Scroll Wrapper to protect narrow screens without stacking */
+.home-page-validation-section .validation-process-wrapper {
+  width: 100%;
+  margin-bottom: 48px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.home-page-validation-section .validation-process-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* Continuous Side-by-Side Flex Layout Row */
+.home-page-validation-section .validation-process-flow {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 16px;
+
+}
+
+/* Standalone Card Blueprint */
+.home-page-validation-section .validation-card {
+  flex: 1;
+  min-height: 230px;
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.home-page-validation-section .validation-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  overflow: hidden;
+}
+
+.home-page-validation-section .validation-card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.home-page-validation-section .validation-icon-wrapper {
+  padding: 12px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+}
+
+.home-page-validation-section .validation-icon-wrapper img,
+.home-page-validation-section .validation-icon-wrapper i {
+  width: 60px;
+  height: 60px;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.home-page-validation-section .validation-card:hover .validation-icon-wrapper img,
+.home-page-validation-section .validation-card:hover .validation-icon-wrapper i {
+  transform: scale(1.1);
+}
+
+.home-page-validation-section .validation-step-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.home-page-validation-section .validation-step-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.home-page-validation-section .validation-card-text {
+  font-size: 14px;
+  color: white;
+  line-height: 1.6;
+  max-width: 190px;
+}
+
+/* Customized Theme Profiles for Cards */
+.home-page-validation-section .card-molecule {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid var(--color-green);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.home-page-validation-section .card-molecule:hover {
+  border-color: rgba(16, 185, 129, 0.8);
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 12px 40px rgba(16, 185, 129, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.home-page-validation-section .card-molecule .validation-icon-wrapper {
+
+  background: transparent;
+
+  color: #10b981;
+}
+
+.home-page-validation-section .card-molecule .validation-step-label,
+.home-page-validation-section .card-twin .validation-step-label,
+.home-page-validation-section .card-trial .validation-step-label,
+.home-page-validation-section .card-efficacy .validation-step-label {
+  color: white !important;
+  font-size: 12px;
+}
+
+.home-page-validation-section .card-molecule .validation-step-title {
+  color: var(--color-green);
+  font-size: 22px;
+}
+
+.home-page-validation-section .card-twin {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid var(--color-aqua);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.home-page-validation-section .card-twin:hover {
+  border-color: rgba(59, 130, 246, 0.8);
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 12px 40px rgba(59, 130, 246, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.home-page-validation-section .card-twin .validation-icon-wrapper {
+  background-color: rgba(59, 130, 246, 0.08);
+  background: transparent;
+
+  color: #3b82f6;
+}
+
+.home-page-validation-section .card-twin .validation-step-title {
+  color: var(--color-periwinkle);
+  font-size: 22px;
+}
+
+.home-page-validation-section .card-trial {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid var(--color-lavender);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.home-page-validation-section .card-trial:hover {
+  border-color: rgba(168, 85, 247, 0.8);
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 12px 40px rgba(168, 85, 247, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.home-page-validation-section .card-trial .validation-icon-wrapper {
+  background-color: rgba(168, 85, 247, 0.08);
+  color: var(--color-lavender);
+}
+
+.home-page-validation-section .card-trial .validation-step-title {
+  color: var(--color-lavender);
+  font-size: 22px;
+}
+
+.home-page-validation-section .card-efficacy {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1.5px solid var(--color-aqua);
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.home-page-validation-section .card-efficacy:hover {
+  border-color: rgba(99, 102, 241, 0.8);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 12px 40px rgba(99, 102, 241, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.home-page-validation-section .card-efficacy .validation-icon-wrapper {
+  background-color: rgba(99, 102, 241, 0.08);
+  color: #6366f1;
+}
+
+
+
+.home-page-validation-section .card-efficacy .validation-step-title {
+  color: var(--color-aqua);
+  font-size: 22px;
+}
+
+/* Mid-Step Structural Grid Connecting Arrows */
+.home-page-validation-section .validation-flow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3b82f6;
+  opacity: 0.6;
+}
+
+.home-page-validation-section .validation-flow-arrow i {
+  width: 18px;
+  height: 18px;
+}
+
+.home-page-validation-section .validation-flow-arrow:nth-of-type(2) {
+  color: #a855f7;
+}
+
+.home-page-validation-section .validation-flow-arrow:nth-of-type(3) {
+  color: #6366f1;
+}
+
+/* Call-to-Action Buttons Styling */
+.home-page-validation-section .validation-button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.home-page-validation-section .validation-cta-button {
+  background: transparent;
+  padding: 12px 28px;
+  border-radius: 9999px;
+  border: 1px solid #334155;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #cbd5e1;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home-page-validation-section .validation-cta-button:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Compliance Footer Subtext */
+.home-page-validation-section .validation-compliance-footer {
+  font-size: 14px;
+  color: white;
+  max-width: 50rem;
+  line-height: 1.6;
+}
+
+/* Immersive Decorative Background Radial Gradient Flare */
+.home-page-validation-section .validation-ambient-glow {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50vw;
+  height: 100%;
+  background: linear-gradient(to left, rgba(147, 51, 234, 0.07), transparent, transparent);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Media Queries for Validation Section */
+
+/* 801px to 1024px Screen: Adapt the horizontal flow row to fit */
+@media screen and (min-width: 801px) and (max-width: 1024px) {
+  .home-page-validation-section {
+    padding: 80px 40px;
+  }
+
+  .home-page-validation-section .validation-main-heading {
+    font-size: 45px;
+  }
+
+  .home-page-validation-section .validation-process-flow {
+    min-width: 100%;
+    gap: 8px;
+  }
+
+  .home-page-validation-section .validation-card {
+    padding: 16px 12px;
+    min-height: 210px;
+  }
+
+  .home-page-validation-section .validation-card-text {
+    font-size: 13px;
+    max-width: 100%;
+  }
+
+  .home-page-validation-section .card-molecule .validation-step-title,
+  .home-page-validation-section .card-twin .validation-step-title,
+  .home-page-validation-section .card-trial .validation-step-title,
+  .home-page-validation-section .card-efficacy .validation-step-title {
+    font-size: 18px;
+  }
+
+  .home-page-validation-section .validation-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 12px;
+  }
+
+  .home-page-validation-section .validation-icon-wrapper img,
+  .home-page-validation-section .validation-icon-wrapper i {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* 501px to 800px Screen: Stack cards vertically, arrows point down */
+@media screen and (min-width: 501px) and (max-width: 800px) {
+  .home-page-validation-section .validation-button-group {
+    justify-content: center !important;
+  }
+
+  .home-page-validation-section {
+    padding: 80px 30px;
+  }
+
+  .home-page-validation-section .validation-main-heading {
+    font-size: 40px;
+  }
+
+  .home-page-validation-section .validation-process-flow {
+    flex-direction: column;
+    align-items: center;
+    min-width: 100%;
+    gap: 12px;
+  }
+
+  .home-page-validation-section .validation-card {
+    width: 89%;
+    max-width: 500px;
+    min-height: 180px;
+    padding: 24px;
+  }
+
+  .home-page-validation-section .validation-card-text {
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .home-page-validation-section .validation-flow-arrow {
+    margin: 6px 0;
+  }
+
+  .home-page-validation-section .validation-flow-arrow i,
+  .home-page-validation-section .validation-flow-arrow svg {
+    transform: rotate(90deg);
+  }
+}
+
+/* 0px to 500px Screen: Mobile stack, scaled down fonts and padding */
+@media screen and (max-width: 500px) {
+  .home-page-validation-section .validation-button-group {
+    justify-content: center !important;
+  }
+
+  .home-page-validation-section {
+    padding: 50px 16px;
+  }
+
+  .home-page-validation-section .validation-tagline {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    margin-bottom: 12px;
+  }
+
+  .home-page-validation-section .validation-main-heading {
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+
+  .home-page-validation-section .validation-description {
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  .home-page-validation-section .validation-process-flow {
+    flex-direction: column;
+    align-items: center;
+    min-width: 100%;
+    gap: 8px;
+  }
+
+  .home-page-validation-section .validation-card {
+    width: 89%;
+
+    min-height: 180px;
+    padding: 20px 16px;
+  }
+
+  .home-page-validation-section .validation-card-text {
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .home-page-validation-section .card-molecule .validation-step-title,
+  .home-page-validation-section .card-twin .validation-step-title,
+  .home-page-validation-section .card-trial .validation-step-title,
+  .home-page-validation-section .card-efficacy .validation-step-title {
+    font-size: 20px;
+  }
+
+  .home-page-validation-section .validation-flow-arrow {
+    margin: 4px 0;
+  }
+
+  .home-page-validation-section .validation-flow-arrow i,
+  .home-page-validation-section .validation-flow-arrow svg {
+    transform: rotate(90deg);
+  }
+
+  .home-page-validation-section .validation-compliance-footer {
+    font-size: 12px;
+  }
+}
