@@ -39,7 +39,7 @@
 }
 
 .contact-container {
-    max-width: 1200px;
+    /* max-width: 1200px; */
     margin: 0 auto;
     padding: 0 5%;
 }
@@ -198,7 +198,8 @@
 }
 
 .form-group input,
-.form-group textarea {
+.form-group textarea,
+.form-group select {
     background: var(--contact-input-bg);
     border: 1px solid rgba(10, 33, 64, 0.14);
     border-radius: 10px;
@@ -208,6 +209,32 @@
     font-size: 15px;
     transition: all 0.25s ease;
     outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Custom Dropdown Styling */
+.select-wrapper {
+    position: relative;
+}
+
+.select-wrapper::after {
+    content: '▾';
+    font-size: 16px;
+    color: var(--contact-text-muted);
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 40px;
+    cursor: pointer;
 }
 
 .form-group input::placeholder,
@@ -216,7 +243,8 @@
 }
 
 .form-group input:focus,
-.form-group textarea:focus {
+.form-group textarea:focus,
+.form-group select:focus {
     border-color: var(--contact-cyan);
     background: #fff;
     box-shadow: 0 0 0 3px rgba(6, 140, 193, 0.12);
