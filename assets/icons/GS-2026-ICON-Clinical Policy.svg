@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48.04 60.01">
+  <!-- Generator: Adobe Illustrator 30.6.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 109)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Gradients_18);
+      }
+
+      .st1 {
+        fill: url(#Gradients_12);
+      }
+
+      .st2 {
+        fill: url(#Gradients_13);
+      }
+
+      .st3 {
+        fill: url(#Gradients_1);
+      }
+
+      .st4 {
+        fill: url(#Gradients_15);
+      }
+
+      .st5 {
+        fill: url(#Gradients_14);
+      }
+
+      .st6 {
+        fill: url(#Gradients_17);
+      }
+
+      .st7 {
+        fill: url(#Gradients_19);
+      }
+
+      .st8 {
+        fill: url(#Gradients_11);
+      }
+
+      .st9 {
+        fill: url(#Gradients_110);
+      }
+
+      .st10 {
+        fill: url(#Gradients_16);
+      }
+    </style>
+    <linearGradient id="Gradients_1" data-name="Gradients 1" x1="54.74" y1="-11.66" x2="-11.57" y2="56.72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#69e6f7"/>
+      <stop offset=".46" stop-color="#6893fa"/>
+      <stop offset=".49" stop-color="#688efb"/>
+      <stop offset=".92" stop-color="#b89ce8"/>
+    </linearGradient>
+    <linearGradient id="Gradients_11" data-name="Gradients 1" x1="59.73" y1="-6.82" x2="-6.58" y2="61.55" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_12" data-name="Gradients 1" x1="54.74" y1="-11.66" x2="-11.56" y2="56.72" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_13" data-name="Gradients 1" x1="55.7" y1="-10.73" x2="-10.6" y2="57.64" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_14" data-name="Gradients 1" x1="64.76" y1="-1.94" x2="-1.54" y2="66.43" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_15" data-name="Gradients 1" x1="58.31" y1="-8.19" x2="-7.99" y2="60.18" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_16" data-name="Gradients 1" x1="67.37" y1=".59" x2="1.07" y2="68.97" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_17" data-name="Gradients 1" x1="60.92" y1="-5.66" x2="-5.38" y2="62.71" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_18" data-name="Gradients 1" x1="69.98" y1="3.12" x2="3.68" y2="71.5" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_19" data-name="Gradients 1" x1="63.53" y1="-3.13" x2="-2.77" y2="65.24" xlink:href="#Gradients_1"/>
+    <linearGradient id="Gradients_110" data-name="Gradients 1" x1="72.59" y1="5.66" x2="6.29" y2="74.03" xlink:href="#Gradients_1"/>
+  </defs>
+  <path class="st3" d="M20.2,27.93c0,.55.45,1,1,1h5.64c.55,0,1-.45,1-1v-4.09h4.09c.55,0,1-.45,1-1v-5.64c0-.55-.45-1-1-1h-4.09v-4.09c0-.55-.45-1-1-1h-5.64c-.55,0-1,.45-1,1v4.09h-4.09c-.55,0-1,.45-1,1v5.64c0,.55.45,1,1,1h4.09v4.09ZM17.11,21.84v-3.64h4.09c.55,0,1-.45,1-1v-4.09h3.64v4.09c0,.55.45,1,1,1h4.09v3.64h-4.09c-.55,0-1,.45-1,1v4.09h-3.64v-4.09c0-.55-.45-1-1-1h-4.09Z"/>
+  <path class="st8" d="M1,60.01h46.04c.55,0,1-.45,1-1V10.21c0-.27-.11-.52-.29-.71L38.54.3c-.08-.08-.18-.15-.29-.2-.03-.01-.07-.03-.1-.04-.08-.03-.17-.04-.25-.05-.02,0-.04-.01-.06-.01H1C.45,0,0,.45,0,1v58.01c0,.55.45,1,1,1ZM44.64,9.23h-5.81V3.42l5.81,5.81ZM2,2.01h34.83v8.22c0,.55.45,1,1,1h8.21v46.78H2V2.01Z"/>
+  <path class="st1" d="M24.02,32.97c7.15,0,12.95-5.8,12.95-12.95s-5.8-12.95-12.95-12.95-12.95,5.8-12.95,12.95h0c0,7.15,5.8,12.95,12.95,12.95ZM24.02,9.07c6.05,0,10.95,4.9,10.95,10.95s-4.9,10.95-10.95,10.95-10.95-4.9-10.95-10.95h0c0-6.05,4.91-10.95,10.95-10.95Z"/>
+  <path class="st2" d="M10.63,35.88h-2.19c-.55,0-1,.45-1,1s.45,1,1,1h2.19c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st5" d="M39.6,35.88H14.63c-.55,0-1,.45-1,1s.45,1,1,1h24.97c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st4" d="M10.63,41.1h-2.19c-.55,0-1,.45-1,1s.45,1,1,1h2.19c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st10" d="M39.6,41.1H14.63c-.55,0-1,.45-1,1s.45,1,1,1h24.97c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st6" d="M10.63,46.33h-2.19c-.55,0-1,.45-1,1s.45,1,1,1h2.19c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st0" d="M39.6,46.33H14.63c-.55,0-1,.45-1,1s.45,1,1,1h24.97c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st7" d="M10.63,51.55h-2.19c-.55,0-1,.45-1,1s.45,1,1,1h2.19c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+  <path class="st9" d="M39.6,51.55H14.63c-.55,0-1,.45-1,1s.45,1,1,1h24.97c.55,0,1-.45,1-1s-.45-1-1-1Z"/>
+</svg>

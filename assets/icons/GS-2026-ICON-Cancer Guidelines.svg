@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="svg9" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 528.91 682.67">
+  <!-- Generator: Adobe Illustrator 30.6.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 109)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+        stroke: url(#Gradients_1);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 20px;
+      }
+    </style>
+    <linearGradient id="Gradients_1" data-name="Gradients 1" x1="0" y1="341.34" x2="528.91" y2="341.34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#69e6f7"/>
+      <stop offset=".46" stop-color="#6893fa"/>
+      <stop offset=".49" stop-color="#688efb"/>
+      <stop offset=".92" stop-color="#b89ce8"/>
+    </linearGradient>
+  </defs>
+  <g id="g15">
+    <g id="g17">
+      <g id="g19">
+        <g id="g25">
+          <path id="path27" class="st0" d="M354.32,153.81c-24.31-13.03-54.9-21.15-89.86-21.15s-65.59,8.13-89.91,21.17M364.88,60.34c16.52,26.66,50.34,139.88,50.34,178.88,0,47.98-20.54,99.9-56.61,156.29M237.07,548.27c-36.09,39.56-76.45,80.98-119.9,124.39l-107.17-107.28c60.87-60.8,114.52-116.14,160.67-166.17M265.94,290.33c71.71-87.88,109.01-152.81,109.01-196.28,0-23.42-14-44.6-35-59.84M301.24,15.39c-11.82-3.49-24.29-5.39-36.79-5.39-55.5,0-110.49,37.63-110.49,84.04s46.13,123.23,134.41,226.71M317.99,354.76c54.22,61.12,121.42,131.21,200.92,210.63l-107.17,107.28C237.96,499.06,113.69,357.23,113.69,239.22c0-39,33.82-152.22,50.34-178.88"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
