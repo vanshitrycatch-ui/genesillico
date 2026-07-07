@@ -71,14 +71,16 @@
 ========================= */
 
 .platform-page-hero {
-  padding: 160px 100px 100px;
+  padding: 130px 80px 80px 100px;
   background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   position: relative;
   overflow: hidden;
-  /* height: 700px; */
   box-sizing: border-box;
   display: flex;
   align-items: center;
+  gap: 40px;
+  min-height: 100vh;
+  max-height: 780px;
 }
 
 /* .platform-page-hero::before {
@@ -119,15 +121,22 @@
   background: #42ff9e;
 }
 
+/* LEFT CONTENT COLUMN */
+
+.platform-page-hero-content {
+  flex: 0 0 45%;
+  /* max-width: 560px; */
+  min-width: 0;
+}
+
 /* HEADING */
 
 .platform-page-hero h1 {
-  font-size: 55px;
-  margin-top: 20px;
-  line-height: 1.05;
+  font-size: 48px;
+  margin-top: 0;
+  line-height: 1.1;
   color: white;
   font-weight: 100;
-  /* max-width: 700px; */
 }
 
 .platform-page-hero h1 span {
@@ -237,6 +246,201 @@
 }
 
 /* HERO SECTION END */
+
+/* =============================================
+   PLATFORM HERO V2 — AI TRUST STACK VISUAL
+   ============================================= */
+
+/* NEW ARTWORK badge */
+.platform-hero-artwork-badge {
+  position: absolute;
+  top: 90px;
+  right: 200px;
+  background: #f5d400;
+  color: #0a1a3a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  padding: 5px 12px;
+  border-radius: 4px;
+  z-index: 10;
+}
+
+/* Trust Stack Visual Container — three-column layout */
+.platform-trust-stack-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* ── LEFT LABEL (AI TRUST STACK) ── */
+.pts-left-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  flex-shrink: 0;
+  width: 72px;
+}
+
+.pts-left-title {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.95);
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+
+.pts-left-sub {
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.4;
+}
+
+/* ── CENTER IMAGE ── */
+.pts-image-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pts-hero-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 6px 30px rgba(77, 140, 255, 0.2));
+}
+
+/* ── RIGHT LABELS ── */
+.pts-right-labels {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  flex-shrink: 0;
+  width: 190px;
+  height: 100%;
+  min-height: 320px;
+  padding: 10px 0;
+}
+
+.pts-right-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pts-right-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pts-dot-1 {
+  background: #4dd9f8;
+  box-shadow: 0 0 6px #4dd9f8;
+}
+
+.pts-dot-2 {
+  background: #4d9ef8;
+  box-shadow: 0 0 6px #4d9ef8;
+}
+
+.pts-dot-3 {
+  background: #7d7ef8;
+  box-shadow: 0 0 6px #7d7ef8;
+}
+
+.pts-dot-4 {
+  background: #aa7ef8;
+  box-shadow: 0 0 6px #aa7ef8;
+}
+
+.pts-dot-5 {
+  background: #f86ec8;
+  box-shadow: 0 0 6px #f86ec8;
+}
+
+.pts-right-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pts-right-title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.pts-right-sub {
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.4;
+}
+
+/* Hero right panel override */
+.platform-hero-v2 .paltform-page-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .pts-right-labels {
+    width: 160px;
+  }
+
+  .pts-hero-image {
+    max-width: 240px;
+  }
+
+  .pts-left-label {
+    width: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .platform-hero-v2 {
+    flex-direction: column;
+    padding: 120px 30px 60px;
+    gap: 40px;
+  }
+
+  .platform-hero-artwork-badge {
+    top: 75px;
+    right: 30px;
+  }
+
+  .pts-hero-image {
+    max-width: 200px;
+  }
+
+  .pts-right-labels {
+    width: 140px;
+    min-height: 260px;
+  }
+
+  .pts-left-label {
+    width: 55px;
+  }
+}
 
 /* =============PLATFORM HERO CARDS START ==================== */
 .platform-page-hero-cards-section {
@@ -1538,7 +1742,7 @@
 .platform-page-trust-stack-header h2 {
   font-family: "TeX Gyre Pagella", Georgia, Cambria, serif !important;
   font-size: 42px;
-  
+
   line-height: 1.2;
   color: #ffffff;
   margin-bottom: 20px;
@@ -1632,19 +1836,23 @@
   margin-bottom: 14px;
 }
 
-.val-card-1 .card-number , .val-card-1 .card-heading {
+.val-card-1 .card-number,
+.val-card-1 .card-heading {
   color: var(--color-green) !important;
 }
 
-.val-card-2 .card-number , .val-card-2 .card-heading {
+.val-card-2 .card-number,
+.val-card-2 .card-heading {
   color: var(--color-aqua) !important;
 }
 
-.val-card-3 .card-number , .val-card-3 .card-heading{
+.val-card-3 .card-number,
+.val-card-3 .card-heading {
   color: var(--color-periwinkle) !important;
 }
 
-.val-card-4 .card-number , .val-card-4 .card-heading{
+.val-card-4 .card-number,
+.val-card-4 .card-heading {
   color: var(--color-lavender) !important;
 }
 
@@ -1776,8 +1984,8 @@
   animation: pulseGreen 2s infinite;
 }
 
-.dot-green~h3{
-color: var(--color-green);
+.dot-green~h3 {
+  color: var(--color-green);
 }
 
 .dot-blue {
@@ -1787,9 +1995,11 @@ color: var(--color-green);
     0 0 14px rgba(59, 130, 246, 0.6);
   animation: pulseBlue 2s infinite;
 }
-.dot-blue ~ h3{
+
+.dot-blue~h3 {
   color: var(--color-aqua);
 }
+
 @keyframes pulseGreen {
   0% {
     transform: scale(0.95);
@@ -2124,13 +2334,31 @@ color: var(--color-green);
   }
 
   .platform-page-hero {
-    padding: 150px 20px;
+    padding: 120px 20px 60px;
     height: auto;
-    min-height: 500px;
+    min-height: auto;
+    max-height: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .platform-page-hero-content {
+    flex: none;
+    max-width: 100%;
+  }
+
+  .paltform-page-right {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .paltform-page-right img {
+    max-width: 100% !important;
   }
 
   .platform-page-hero h1 {
-    font-size: 38px;
+    font-size: 32px;
   }
 
   .platform-page-hero p {
@@ -2365,8 +2593,7 @@ color: var(--color-green);
 
   .platform-page-hero {
     padding: 160px 40px;
-    height: auto;
-    min-height: 600px;
+    flex-direction: column;
   }
 
   .platform-page-hero-cards-section {
@@ -3107,9 +3334,11 @@ color: var(--color-green);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.layer-card span{
+
+.layer-card span {
   font-size: 14px !important;
 }
+
 .platform-layer .layer-cards {
   display: grid;
   gap: 14px;
@@ -3195,10 +3424,11 @@ color: var(--color-green);
 
 /* Layer Themes */
 
-.layer-dark-aqua{
+.layer-dark-aqua {
   color: var(--color-dark-aqua);
 }
-.layer-aqua{
+
+.layer-aqua {
   color: white;
 }
 
@@ -3267,15 +3497,19 @@ color: var(--color-green);
 .platform-layer.layer-3 .layer-card span {
   color: var(--color-periwinkle);
 }
-.layer-periwinkle{
+
+.layer-periwinkle {
   color: var(--color-periwinkle);
 }
-.layer-lavender{
+
+.layer-lavender {
   color: var(--color-dark-lavender);
 }
-.layer-pink{
+
+.layer-pink {
   color: var(--color-darkPink);
 }
+
 /* Layer 4: Purple theme */
 .platform-layer.layer-4 {
   background: rgba(184, 156, 232, 0.4);
@@ -4124,7 +4358,7 @@ color: var(--color-green);
    ========================================================================== */
 
 .agent-control-section {
- background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
+  background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   padding: 100px 60px;
   overflow: hidden;
   position: relative;
@@ -4236,7 +4470,7 @@ color: var(--color-green);
 }
 
 .agent-card-2:hover {
-  border-color:var(--color-periwinkle) ;
+  border-color: var(--color-periwinkle);
   box-shadow: 0 10px 25px rgba(59, 130, 246, 0.25);
 }
 
@@ -4251,7 +4485,7 @@ color: var(--color-green);
 
 /* Card ID label */
 .card-id-num {
-font-family: "Manrope", sans-serif !important;
+  font-family: "Manrope", sans-serif !important;
   font-size: 45px;
   font-weight: 300;
   line-height: 1;
@@ -4304,7 +4538,7 @@ font-family: "Manrope", sans-serif !important;
   top: 0;
   font-size: 25px;
   line-height: 1;
-  
+
 }
 
 .agent-card-1 .card-bullets li::before {
@@ -5444,7 +5678,7 @@ font-family: "Manrope", sans-serif !important;
 /* Banner */
 .pp-card-section-new-banner {
   width: 100%;
- background: linear-gradient(90deg, #081d4f 0%, #1f3774 45%, #5365b7 80%, #9e80e1 100%);
+  background: linear-gradient(90deg, #081d4f 0%, #1f3774 45%, #5365b7 80%, #9e80e1 100%);
   border-radius: 16px;
   padding: 40px;
   color: white;
@@ -5551,4 +5785,21 @@ font-family: "Manrope", sans-serif !important;
   .pp-card-section-new-banner-desc {
     font-size: 14px;
   }
+}
+
+.paltform-page-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  /* overflow: hidden; */
+}
+
+.paltform-page-right img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
