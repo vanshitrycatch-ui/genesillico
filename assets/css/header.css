@@ -35,7 +35,7 @@ body {
 }
 
 .gs_nav_container {
-    max-width: 1500px;
+    /* max-width: 1500px; */
     margin: 0 auto;
     padding: 0 80px;
     display: flex;

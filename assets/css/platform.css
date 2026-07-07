@@ -1518,7 +1518,8 @@
 =================================== */
 
 .platform-page-trust-stack {
-  background: linear-gradient(135deg, #0f1c3f 0%, #060e22 100%);
+  /* background: linear-gradient(135deg, #0f1c3f 0%, #060e22 100%); */
+  background: linear-gradient(110deg, rgb(13, 43, 87) 0%, rgb(18, 54, 109) 40%, rgb(40, 73, 141) 100%);
   padding: 100px;
   overflow: hidden;
   position: relative;
@@ -2968,7 +2969,7 @@ color: var(--color-green);
 
 .orchestration-subtitle {
   text-align: center;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   color: white;
   max-width: 800px;
@@ -3225,7 +3226,7 @@ color: var(--color-green);
 
 /* Layer 2: Dark Navy theme */
 .platform-layer.layer-2 {
-  background: #0B1F3B;
+  background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
   border-color: #0B1F3B;
 }
 
@@ -3273,7 +3274,7 @@ color: var(--color-green);
   color: var(--color-dark-lavender);
 }
 .layer-pink{
-  color: var(--color-pink);
+  color: var(--color-darkPink);
 }
 /* Layer 4: Purple theme */
 .platform-layer.layer-4 {
@@ -3296,7 +3297,7 @@ color: var(--color-green);
 
 /* Layer 5: Pink theme */
 .platform-layer.layer-5 {
-  background: rgba(240, 192, 250, 0.2);
+  background: rgba(240, 192, 250, 0.512);
   border-color: rgba(236, 72, 153, 0.15);
 }
 
@@ -3310,7 +3311,7 @@ color: var(--color-green);
 }
 
 .platform-layer.layer-5 .layer-card span {
-  color: var(--color-pink);
+  color: var(--color-darkPink);
 }
 
 /* Right Column: Trust Stack Sidebar */
@@ -5362,7 +5363,8 @@ font-family: "Manrope", sans-serif !important;
 
 .pp-card-section-new-subtitle {
   font-size: 18px;
-  color: var(--pp-text-grey);
+  /* color: var(--pp-text-grey); */
+  color: var(--text-dark);
   line-height: 1.6;
   max-width: 800px;
   margin: 0 auto;
@@ -5435,14 +5437,14 @@ font-family: "Manrope", sans-serif !important;
 .pp-card-section-new-card-desc {
   font-size: 15px;
   line-height: 1.6;
-  color: var(--pp-text-grey);
+  color: var(--text-dark);
   font-family: "Manrope", sans-serif !important;
 }
 
 /* Banner */
 .pp-card-section-new-banner {
   width: 100%;
-  background: linear-gradient(135deg, var(--pp-gradient-start) 0%, var(--pp-gradient-end) 100%);
+ background: linear-gradient(90deg, #081d4f 0%, #1f3774 45%, #5365b7 80%, #9e80e1 100%);
   border-radius: 16px;
   padding: 40px;
   color: white;
