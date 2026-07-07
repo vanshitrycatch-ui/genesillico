@@ -912,13 +912,13 @@ label {
   font-size: 16px;
   letter-spacing: 1px;
   font-weight: 500;
-text-align: center;
+  text-align: center;
 
   color: var(--color-aqua);
 }
 
 .home-page-banner-content h3 {
-text-align: center;
+  text-align: center;
 
   font-size: 35px;
   font-weight: 300;
@@ -2466,7 +2466,7 @@ text-align: center;
   font-weight: 700;
   margin-bottom: 12px;
   font-family: "Manrope", sans-serif !important;
-  text-shadow: 3px 3px 6px rgba(0, 0, 0,0.5);
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
 
 .home-page-validation-section .validation-card-text {
@@ -2843,21 +2843,211 @@ text-align: center;
   }
 }
 
-.validation-main-heading span{
+.validation-main-heading span {
   color: var(--color-aqua);
 }
-.home-section-grid{
+
+.home-section-grid {
   display: inline;
 
 }
 
-.home-section-grid p{
+.home-section-grid p {
   margin-top: 0;
 }
-.home-section-grid button{
+
+.home-section-grid button {
   margin-top: 10px;
   margin-left: 10px;
 }
-.home-section-new{
+
+.home-section-new {
   display: inline !important;
+}
+
+/* ===================================================================
+   BETTER DECISIONS. BETTER CARE. — Platform Section
+   =================================================================== */
+
+.bdc-platform-section {
+  position: relative;
+  overflow: hidden;
+  padding: 100px;
+  background: linear-gradient(90deg, #081d4f 0%, #1f3774 45%, #5365b7 80%, #b29be8 100%);
+}
+
+/* Subtle radial glow like in the screenshot */
+.bdc-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 60% at 75% 50%, rgba(120, 60, 200, 0.25) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 80% at 95% 30%, rgba(80, 40, 180, 0.2) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bdc-content {
+  position: relative;
+  z-index: 1;
+  /* max-width: 1200px; */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* ---- Heading block ---- */
+.bdc-text-block {
+  max-width: 1100px;
+}
+
+.bdc-heading {
+
+  font-weight: 300;
+  line-height: 1.15;
+  color: #ffffff;
+  margin: 0 0 20px;
+  font-family: "TeX Gyre Pagella", serif !important;
+}
+
+.bdc-green {
+  border-color: var(--color-green) !important;
+}
+
+.bdc-lavender {
+  border-color: var(--color-lavender) !important;
+}
+
+.bdc-periwinkle {
+  border-color: var(--color-periwinkle) !important;
+}
+
+.bdc-aqua {
+  border-color: var(--color-aqua) !important;
+}
+
+.bdc-heading-span {
+  display: block;
+  color: var(--color-aqua);
+  font-style: italic;
+  font-size: 40px;
+  margin-top: 30px;
+}
+
+.bdc-subtext {
+  font-size: 15px;
+  color: rgba(255, 255, 255);
+  line-height: 1.7;
+  margin: 0;
+  font-family: "Manrope", sans-serif !important;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.bdc-subtext em {
+  font-style: normal;
+  font-size: 15px;
+  font-family: "Manrope", sans-serif !important;
+}
+
+/* ---- Pill tabs ---- */
+.bdc-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.bdc-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 22px;
+  border: 1px solid;
+  border-radius: 100px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  font-family: "Manrope", sans-serif !important;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  background: rgb(10, 34, 80);
+  backdrop-filter: blur(6px);
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.2s ease;
+  cursor: pointer;
+}
+
+.bdc-pill:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(160, 120, 255, 0.7);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* ---- CTA Button ---- */
+.bdc-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  /* padding: 14px 36px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 13px;
+  font-family: "Manrope", sans-serif !important;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  background: transparent;
+  width: fit-content;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.2s ease; */
+}
+
+.bdc-heading sup {
+  font-size: 20px;
+}
+
+/* ---- Responsive ---- */
+@media screen and (min-width:501px) and (max-width: 800px) {
+  .bdc-heading-span {
+    font-size: 30px;
+  }
+
+  .bdc-platform-section {
+    padding: 70px 30px 60px;
+  }
+
+  .bdc-heading {
+    font-size: 36px;
+  }
+
+  .bdc-pills {
+    gap: 10px;
+  }
+
+  .bdc-pill {
+    font-size: 12px;
+    padding: 9px 18px;
+  }
+}
+
+@media screen and (min-width:0) and (max-width: 500px) {
+  .bdc-heading-span {
+    font-size: 22px;
+  }
+
+  .bdc-platform-section {
+    padding: 60px 20px 50px;
+  }
+
+  .bdc-heading {
+    font-size: 30px;
+  }
 }
