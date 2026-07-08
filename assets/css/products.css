@@ -979,7 +979,7 @@ textarea {
     }
 
     .product-page-section4_title {
-        font-size: 29px !important;
+        /* font-size: 29px !important; */
         line-height: 1.1;
         margin-bottom: 20px;
     }
@@ -1457,6 +1457,7 @@ textarea {
     font-size: 32px;
     line-height: 1.1;
     margin-bottom: 20px;
+    text-align: left;
 }
 
 .product-page-section2_panel_title_accent {

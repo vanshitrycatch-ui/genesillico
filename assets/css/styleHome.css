@@ -2328,7 +2328,7 @@ label {
 
 /* Layout Structural Containers */
 .home-page-validation-section .validation-content-container {
-  max-width: 1152px;
+  /* max-width: 1152px; */
   width: 100%;
   position: relative;
   z-index: 10;

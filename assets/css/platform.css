@@ -1731,7 +1731,7 @@
 }
 
 .platform-page-trust-stack-container {
-  max-width: 1152px;
+  /* max-width: 1152px; */
   margin: 0 auto;
 }
 
@@ -2334,7 +2334,7 @@
   }
 
   .platform-page-hero {
-    padding: 120px 20px 60px;
+    padding: 150px 20px;
     height: auto;
     min-height: auto;
     max-height: none;
@@ -2532,7 +2532,7 @@
   }
 
   .platform-page-section6-quote {
-    font-size: 28px;
+    font-size: 25px;
     line-height: 1.4;
   }
 
@@ -2681,7 +2681,7 @@
   }
 
   .platform-page-section6-quote {
-    font-size: 40px;
+    font-size: 29px;
   }
 }
 
@@ -3146,6 +3146,7 @@
 
 /* Responsive – stack on mobile */
 @media screen and (max-width: 800px) {
+ 
 
   .platform-page-section6-container {
     flex-direction: column;
@@ -3278,12 +3279,12 @@
 .platform-container {
   background: #ffffff !important;
   color: #0f172a !important;
-  padding: 100px !important;
+  padding: 100px;
 }
 
 .platform-container .main-header h1 {
   color: #0f172a !important;
-  font-size: 55px !important;
+  font-size: 55px ;
 
   margin-bottom: 12px !important;
 
@@ -4006,7 +4007,7 @@
   }
 
   .platform-flywheel-section {
-    padding: 60px 24px;
+    padding: 80px 40px;
   }
 }
 
@@ -4359,14 +4360,14 @@
 
 .agent-control-section {
   background: linear-gradient(110deg, #0d2b57 0%, #12366d 40%, #28498d 100%);
-  padding: 100px 60px;
+  padding: 100px;
   overflow: hidden;
   position: relative;
   width: 100%;
 }
 
 .agent-control-container {
-  max-width: 1152px;
+  max-width: 1500px;
   margin: 0 auto;
   width: 100%;
 }
@@ -4882,14 +4883,14 @@
 
 .admin-view-section {
   background: #ffffff;
-  padding: 100px 60px;
+  padding: 100px;
   overflow: hidden;
   position: relative;
   width: 100%;
 }
 
 .admin-view-container {
-  max-width: 1152px;
+  max-width: 1500px;
   margin: 0 auto;
   width: 100%;
 }
@@ -5312,6 +5313,9 @@
 
 /* 2. 501px to 800px Breakpoint (Small Tablet / Portrait) */
 @media screen and (min-width: 501px) and (max-width: 800px) {
+   .platform-container{
+    padding: 80px 40px !important;
+  }
   .admin-view-section {
     padding: 80px 40px;
   }
@@ -5559,14 +5563,14 @@
 
 /* Section Wrapper */
 .pp-card-section-new-wrapper {
-  padding: 80px 60px;
+  padding: 100px;
   display: flex;
   justify-content: center;
   background-color: #ffffff;
 }
 
 .pp-card-section-new-container {
-  max-width: 1100px;
+  max-width: 1500px;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -5728,7 +5732,7 @@
 /* 2. 501px to 800px (Portrait / Small Tablet) */
 @media screen and (min-width: 501px) and (max-width: 800px) {
   .pp-card-section-new-wrapper {
-    padding: 60px 32px;
+    padding: 80px 40px;
   }
 
   .pp-card-section-new-grid {
