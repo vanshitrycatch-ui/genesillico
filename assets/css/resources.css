@@ -1054,33 +1054,32 @@
 /* navyyy */
 
 .resource-theme-navy-award {
-    background-color: #f8fafc;
+    background-color: #eff4ff;
     border-color: rgba(11, 31, 59, 0.12);
-    border-top-color: var(--color-navy);
+    border-top-color: var(--color-periwinkle);
 }
 
 .resource-theme-navy-award::after {
-    background: radial-gradient(circle,
-            rgba(11, 31, 59, 0.4) 0%,
-            transparent 70%);
+       background: radial-gradient(circle, #60a5fa 0%, transparent 70%);
+
 }
 
 .resource-theme-navy-award .resource-glow-icon-wrapper {
     background-color: #eaf0f8;
-    color: var(--color-navy);
+    color: #1a6fff;
 }
 
 .resource-theme-navy-award .resource-glow-year {
     background-color: #eaf0f8;
-    color: var(--color-navy);
+    color: #1a6fff;
 }
 
 .resource-theme-navy-award h3 {
-    color: var(--color-navy);
+    color: #1a6fff;
 }
 
 .resource-theme-navy-award p {
-    color: #475569;
+    color: #1a6fff;
 }
 
 .resource-theme-navy-award:hover {
@@ -1179,11 +1178,11 @@
 }
 
 .resource-theme-royalblue-award h3 {
-    color: #1e3a8a;
+    color: #1a6fff;
 }
 
 .resource-theme-royalblue-award p {
-    color: #1e40af;
+    color: #1a6fff;
 }
 
 .resource-theme-royalblue-award:hover {
@@ -1225,35 +1224,39 @@
 
 /* Purple Variant */
 .resource-theme-purple-award {
-    background-color: #faf5ff;
-    border-color: rgba(192, 132, 252, 0.487);
+    background-color: #faf7ff;
+      border-color: rgba(184, 156, 232, 0.15);
+
     border-top-color: var(--color-lavender);
 }
 
 .resource-theme-purple-award::after {
-    background: radial-gradient(circle, #c084fc 0%, transparent 70%);
+   background: radial-gradient(circle,
+            var(--color-lavender) 0%,
+            transparent 70%);
 }
 
 .resource-theme-purple-award .resource-glow-icon-wrapper {
-    background-color: #f3e8ff;
+    background-color: #f3ecff;
     color: var(--color-dark-lavender);
 }
 
 .resource-theme-purple-award .resource-glow-year {
-    background-color: #f3e8ff;
+    background-color: #f3ecff;
     color: var(--color-dark-lavender);
 }
 
 .resource-theme-purple-award h3 {
-    color: var(--color-dark-lavender);
+    color: #5f3ca0;
 }
 
 .resource-theme-purple-award p {
-    color: var(--color-dark-lavender);
+    color: #7552b4;
 }
 
 .resource-theme-purple-award:hover {
-    box-shadow: 0 20px 40px rgba(124, 58, 237, 0.12);
+    box-shadow: 0 20px 40px rgba(158, 116, 231, 0.15);
+
 }
 
 /* Green Variant */
