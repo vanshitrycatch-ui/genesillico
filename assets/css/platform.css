@@ -79,7 +79,7 @@
   display: flex;
   align-items: center;
   gap: 40px;
-  min-height: 100vh;
+  /* min-height: 100vh; */
   max-height: 780px;
 }
 
@@ -2592,8 +2592,10 @@
   }
 
   .platform-page-hero {
+    min-height: 100vh;
     padding: 160px 40px;
     flex-direction: column;
+    
   }
 
   .platform-page-hero-cards-section {
